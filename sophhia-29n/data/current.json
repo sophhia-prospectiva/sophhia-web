@@ -19,7 +19,7 @@
   "micmac_modificada": false,
   "validacion": "Interpretación y codificación D-054 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "publicada_pendiente_verificacion",
+  "estado_publicacion": "publicada_verificada",
   "resumen": "La franja oficial de votación comenzó a las 09:00. Al corte de las 09:30 aún no corresponde incorporar el parte oficial de constitución de mesas, previsto para las 10:30, ni avances de participación o resultados.",
   "resumen_ciudadana": "Desde las nueve de la mañana está abierta la franja general para votar. A las 09:30 todavía no hay un parte oficial sobre todas las mesas, participación o resultados, y SOPHHIA no los anticipa.",
   "senal_principal": "La votación entra en su horario oficial sin datos todavía sobre mesas, participación ni resultados",
@@ -206,5 +206,27 @@
     "Registrar en D-055 los datos oficiales posteriores a las 09:30 respetando sus horas efectivas de publicación.",
     "Distinguir constitución de mesas, participación, escrutinio provisional y proclamación definitiva.",
     "No inferir composición de Gobierno ni recalibrar escenarios sin evidencia y validación humana."
-  ]
+  ],
+  "verificacion_publicacion": {
+    "estado": "verificada_canonica",
+    "commit_publicacion": "8f3d609cfc77811b27551bf0d64dc94f7fe37f70",
+    "workflow_run_id": null,
+    "workflow_conclusion": "no_expuesto_por_conexion; despliegue verificado por bytes canónicos",
+    "verificada_el": "2026-11-29T09:53:00+01:00",
+    "urls": {
+      "basica": "https://sophhia.com/sophhia-29n/",
+      "ciudadana": "https://sophhia.com/sophhia-29n/ciudadana/",
+      "diario_basico": "https://sophhia.com/sophhia-29n/diario/2026-11-29.html",
+      "diario_ciudadano": "https://sophhia.com/sophhia-29n/ciudadana/diario/2026-11-29.html"
+    },
+    "landing_sha256": {
+      "basica": "d99d277c5ebd94ddf54fcd6815112b16c693d1d816485b1c4327d345fa7c7e35",
+      "ciudadana": "6aee378430acb2c19f4229621f9be2713460d3adbe71f07bc27a071e82b5d327"
+    },
+    "integridad": "HTTP 200, text/html UTF-8 y bytes canónicos idénticos a las copias locales validadas; cinco grupos gráficos, 54 entradas y datos D-054 comprobados.",
+    "portada_privada": {
+      "html": "https://chatgpt.com/library?file_id=libfile_fde3_f-c69bfa0a7bb48191a5b9fab6e3abe0de_be6693f9711c819194d3cdf6c250a86f&account_id=personal",
+      "pdf": "https://chatgpt.com/library?file_id=libfile_fde3_f-57049717f87c8191bbc24a77764a6f97_be6693f9711c819194d3cdf6c250a86f&account_id=personal"
+    }
+  }
 }
