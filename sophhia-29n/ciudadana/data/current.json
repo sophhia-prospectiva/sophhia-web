@@ -9,83 +9,94 @@
     "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
   ],
   "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
-  "codigo": "D-053",
-  "fecha": "2026-11-28",
-  "fecha_legible": "28 de noviembre de 2026",
+  "codigo": "D-054",
+  "fecha": "2026-11-29",
+  "fecha_legible": "29 de noviembre de 2026",
   "hora_corte": "09:30",
   "timezone": "Europe/Madrid",
-  "titulo": "La jornada de reflexión desplaza la atención desde la campaña hacia las garantías de la votación",
+  "titulo": "La votación entra en su horario oficial sin datos todavía sobre mesas, participación ni resultados",
   "recalibracion": false,
   "micmac_modificada": false,
-  "validacion": "Interpretación y codificación D-053 pendientes de validación humana",
+  "validacion": "Interpretación y codificación D-054 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "publicada_verificada",
-  "resumen": "La campaña concluyó a medianoche y el sábado 28 es jornada de reflexión. El dispositivo oficial supera los 100.000 agentes y la votación está prevista el domingo de 09:00 a 20:00. SOPHHIA registra el cambio de fase sin inferir participación, incidentes ni resultado.",
-  "resumen_ciudadana": "La campaña ya ha terminado. Hoy es jornada de reflexión y mañana se votará entre las nueve de la mañana y las ocho de la tarde. Más de 100.000 agentes forman parte del dispositivo de seguridad; eso no significa que haya incidentes.",
-  "senal_principal": "La jornada de reflexión desplaza la atención desde la campaña hacia las garantías de la votación",
-  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=null (ausencia revisada); Participación=3; Bloqueo=null (ausencia revisada).",
+  "estado_publicacion": "publicada_pendiente_verificacion",
+  "resumen": "La franja oficial de votación comenzó a las 09:00. Al corte de las 09:30 aún no corresponde incorporar el parte oficial de constitución de mesas, previsto para las 10:30, ni avances de participación o resultados.",
+  "resumen_ciudadana": "Desde las nueve de la mañana está abierta la franja general para votar. A las 09:30 todavía no hay un parte oficial sobre todas las mesas, participación o resultados, y SOPHHIA no los anticipa.",
+  "senal_principal": "La votación entra en su horario oficial sin datos todavía sobre mesas, participación ni resultados",
+  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=null (ausencia revisada); Participación=2; Bloqueo=null (ausencia revisada).",
   "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=null (ausencia revisada); Agendas territoriales complementarias=null (ausencia revisada).",
-  "decision": "D-053 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
-  "url": "diario/2026-11-28.html",
+  "decision": "D-054 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-11-29.html",
   "fuentes_temporales": [
     {
       "id": "boe_convocatoria_29n",
       "medio": "BOE",
       "titulo": "Real Decreto 806/2026, de convocatoria de elecciones generales",
-      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-20742",
+      "url": "https://www.boe.es/boe/dias/2026/10/06/pdfs/BOE-A-2026-20742.pdf",
       "fecha_publicacion": "2026-10-06",
-      "fecha_consulta_real": "2026-11-28",
-      "evidencia_temporal": "Norma publicada y vigente antes del corte: la campaña terminó a las 24:00 del viernes 27 y la votación se celebra el domingo 29.",
-      "reserva_temporal": "El calendario legal no acredita movilización, participación ni resultado electoral.",
+      "fecha_consulta_real": "2026-11-29",
+      "evidencia_temporal": "Norma publicada y vigente antes del corte; convoca la votación para el domingo 29 de noviembre.",
+      "reserva_temporal": "La convocatoria no acredita apertura efectiva de todas las mesas, participación ni resultado.",
       "admitida_como_hecho_al_corte": true
     },
     {
-      "id": "boe_loreg_69_7",
-      "medio": "BOE",
-      "titulo": "Ley Orgánica 5/1985, artículo 69.7",
-      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#asesentaynueve",
-      "fecha_publicacion": "2024-02-02",
-      "fecha_consulta_real": "2026-11-28",
-      "evidencia_temporal": "Norma vigente consultada al corte; prohíbe publicar, difundir o reproducir sondeos durante los cinco días anteriores a la votación.",
-      "reserva_temporal": "La prohibición no borra encuestas ya publicadas ni autoriza reconstruir o divulgar datos nuevos ocultos.",
+      "id": "moncloa_guia_29n",
+      "medio": "La Moncloa / Ministerio del Interior",
+      "titulo": "29N: guía básica sobre las elecciones generales y el proceso electoral",
+      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/guia-dudas-elecciones-generales-29n.aspx?mode=Light",
+      "fecha_publicacion": "2026-11-27",
+      "fecha_consulta_real": "2026-11-29",
+      "evidencia_temporal": "Guía oficial publicada antes del corte: la votación comienza a las 09:00 y termina a las 20:00.",
+      "reserva_temporal": "El horario general no demuestra la constitución efectiva de cada mesa ni aporta participación.",
       "admitida_como_hecho_al_corte": true
     },
     {
-      "id": "interior_seguridad_29n",
+      "id": "interior_logistica_29n",
       "medio": "Ministerio del Interior",
-      "titulo": "Un dispositivo policial de más de 100.000 agentes garantizará el normal desarrollo de las elecciones del 29-N",
-      "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Un-dispositivo-policial-de-mas-de-100.000-agentes-garantizara-el-normal-desarrollo-de-las-elecciones-del-29-N/",
-      "fecha_publicacion": "2026-11-24",
-      "fecha_consulta_real": "2026-11-28",
-      "evidencia_temporal": "Comunicado oficial publicado antes del corte; la fase crítica comenzó el 27 a las 20:00 y cubre jornada de reflexión, votación, escrutinio y traslado de documentación.",
-      "reserva_temporal": "El despliegue preventivo no acredita incidentes, fraude ni alteración del proceso.",
+      "titulo": "Logística informativa para las Elecciones Generales del 29N",
+      "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Logistica-informativa-para-las-Elecciones-Generales-del-29N/",
+      "fecha_publicacion": "2026-11-25",
+      "fecha_consulta_real": "2026-11-29",
+      "evidencia_temporal": "Programa oficial disponible antes del corte: la primera comparecencia sobre apertura y constitución de mesas está fijada a las 10:30.",
+      "reserva_temporal": "La comparecencia es posterior al corte de D-054 y sus datos no se anticipan.",
       "admitida_como_hecho_al_corte": true
     },
     {
-      "id": "interior_calendario_29n",
+      "id": "interior_resultados_29n",
       "medio": "Ministerio del Interior",
-      "titulo": "Calendario electoral de las elecciones a Cortes Generales de 29 de noviembre de 2026",
-      "url": "https://infoelectoral.interior.gob.es/export/sites/default/pdf/procesos_electorales/Elecciones-Generales-29-N/Calendario-mural-elecciones-Cortes-Generales-2026.pdf",
-      "fecha_publicacion": "2026-10-06",
-      "fecha_consulta_real": "2026-11-28",
-      "evidencia_temporal": "Documento oficial disponible antes del corte; la votación se desarrollará el domingo 29 entre las 09:00 y las 20:00.",
-      "reserva_temporal": "El horario previsto no acredita constitución efectiva de mesas, participación ni resultado.",
+      "titulo": "Una web y una app facilitarán el seguimiento en tiempo real de los resultados electorales del 29N",
+      "url": "https://www.interior.gob.es/opencms/gl/detalle/articulo/Una-web-y-una-app-facilitaran-el-seguimiento-en-tiempo-real-de-los-resultados-electorales-del-29N/",
+      "fecha_publicacion": "2026-11-26",
+      "fecha_consulta_real": "2026-11-29",
+      "evidencia_temporal": "Comunicado oficial previo al corte: prevé información sobre mesas a las 10:30 y avances de participación a las 14:30 y 18:30.",
+      "reserva_temporal": "Ninguno de esos datos estaba programado para publicarse antes de las 09:30.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "infoelectoral_voto_mesa",
+      "medio": "Ministerio del Interior / Infoelectoral",
+      "titulo": "Voto presencial (voto en mesa)",
+      "url": "https://infoelectoral.interior.gob.es/es/proceso-electoral/preguntas-frecuentes/como-votar/voto-presencial-voto-en-mesa",
+      "fecha_publicacion": "2026-11-29",
+      "fecha_consulta_real": "2026-11-29",
+      "evidencia_temporal": "Información oficial consultada al corte: la votación comienza a las 09:00 y termina a las 20:00.",
+      "reserva_temporal": "Describe el procedimiento general; no certifica por sí sola la apertura de una mesa concreta.",
       "admitida_como_hecho_al_corte": true
     }
   ],
-  "sync_version": "2026-11-28-D053",
+  "sync_version": "2026-11-29-D054",
   "ventana_novedades": {
-    "desde_exclusivo": "2026-11-27T09:30:00+01:00",
-    "hasta_inclusivo": "2026-11-28T09:30:00+01:00",
+    "desde_exclusivo": "2026-11-28T09:30:00+01:00",
+    "hasta_inclusivo": "2026-11-29T09:30:00+01:00",
     "timezone": "Europe/Madrid"
   },
   "anterior": {
-    "codigo": "D-052",
-    "fecha": "2026-11-27",
-    "fecha_legible": "27 de noviembre de 2026",
-    "titulo": "El debate a cuatro expone alianzas, distancias y discrepancias antes del cierre de campaña",
-    "url": "diario/2026-11-27.html",
-    "estado": "Interpretación y codificación D-052 pendientes de validación humana"
+    "codigo": "D-053",
+    "fecha": "2026-11-28",
+    "fecha_legible": "28 de noviembre de 2026",
+    "titulo": "La jornada de reflexión desplaza la atención desde la campaña hacia las garantías de la votación",
+    "url": "diario/2026-11-28.html",
+    "estado": "Interpretación y codificación D-053 pendientes de validación humana"
   },
   "demoscopia": {
     "estudios_de_voto_incorporados_hoy": 0,
@@ -103,8 +114,8 @@
       "Sondeos internos citados sin ficha técnica pública completa"
     ],
     "modelos_secundarios_revisados": [],
-    "fecha_revision": "2026-11-28",
-    "hora_revision": "09:46:49 CET",
+    "fecha_revision": "2026-11-29",
+    "hora_revision": "09:47:15 CET",
     "nuevas_encuestas_nacionales_admitidas": 0,
     "exclusiones": [
       "Ikerfel · País Vasco · ámbito territorial",
@@ -114,67 +125,70 @@
   "codificacion": {
     "metodo": "REG-SERIES-29N-001",
     "version_regla": "1.0",
-    "estado": "codificacion_D053_pendiente_IH",
-    "ultima_fecha_codificada": "2026-11-28",
+    "estado": "codificacion_D054_pendiente_IH",
+    "ultima_fecha_codificada": "2026-11-29",
     "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. Sin recalibración."
   },
-  "corte_iso": "2026-11-28T09:30:00+01:00",
+  "corte_iso": "2026-11-29T09:30:00+01:00",
   "zona_corte": "CET",
   "cambios": [
-    "La campaña figura ya cerrada al corte; D-052 aún se elaboró antes de su final oficial.",
-    "La agenda documental pasa de los mensajes de campaña a las garantías y la logística de la votación.",
-    "Participación recibe atención alta por el calendario y el dispositivo, pero todavía no existe participación efectiva.",
+    "La fecha editorial coincide con la jornada de votación y la franja oficial comenzó a las 09:00.",
+    "El primer parte oficial sobre apertura y constitución de mesas está previsto a las 10:30, una hora posterior al corte de D-054.",
+    "Los avances de participación previstos para las 14:30 y las 18:30 quedan fuera de esta entrega.",
     "No hay novedad admisible al corte sobre PP–Vox, fragmentación de la izquierda, vivienda, coste de vida o dimensión territorial: se registran como null, no como cero.",
-    "Continúa la prohibición del artículo 69.7 de la LOREG y la ventana semanal pasa a 22–28 de noviembre sin arrastrar valores."
+    "La ventana semanal pasa a 23–29 de noviembre; el 29 se codifica sin arrastrar valores de los seis factores políticos."
   ],
   "senales": [
     {
-      "id": "D053-F01",
+      "id": "D054-F01",
       "tipo": "Confirmatoria",
-      "tema": "La campaña ha terminado y comienza la jornada de reflexión",
-      "alcance": "El Real Decreto 806/2026 fija el final de la campaña a las 24:00 del viernes 27. Al corte de las 09:30 del sábado 28 ya no está abierta la campaña; este cambio de fase no acredita movimientos de voto ni participación.",
+      "tema": "La franja oficial de votación ha comenzado a las 09:00",
+      "alcance": "La guía y el procedimiento oficiales sitúan la votación entre las 09:00 y las 20:00 del domingo 29. Al corte de las 09:30 ha comenzado la franja general de votación, pero no se acredita desde estas fuentes la apertura efectiva de todas las mesas.",
       "fuentes": [
+        "moncloa_guia_29n",
+        "infoelectoral_voto_mesa",
         "boe_convocatoria_29n"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D053-F02",
+      "id": "D054-F02",
       "tipo": "Vigilancia",
-      "tema": "Más de 100.000 agentes integran el dispositivo de seguridad electoral",
-      "alcance": "Interior informa de un despliegue superior a 100.000 agentes y de una fase crítica iniciada el 27 a las 20:00 que cubre reflexión, votación, escrutinio y traslado de documentación. Es una medida preventiva, no evidencia de incidentes.",
+      "tema": "La información oficial sobre constitución de mesas queda fuera del corte",
+      "alcance": "Interior programó para las 10:30 la primera comparecencia sobre apertura de colegios y constitución de mesas. D-054 cierra a las 09:30 y no anticipa ese dato posterior.",
       "fuentes": [
-        "interior_seguridad_29n"
+        "interior_logistica_29n",
+        "interior_resultados_29n"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D053-F03",
+      "id": "D054-F03",
       "tipo": "Confirmatoria",
-      "tema": "La votación está prevista mañana entre las 09:00 y las 20:00",
-      "alcance": "El calendario oficial sitúa la jornada electoral el domingo 29 y fija la votación entre las 09:00 y las 20:00. A las 09:30 del sábado no se ha abierto ningún colegio ni existe dato de participación de la jornada electoral.",
+      "tema": "Todavía no existe un avance oficial de participación admisible",
+      "alcance": "Los avances oficiales de participación están programados para las 14:30 y las 18:30. Al corte de D-054 no se incorpora ninguna cifra de participación ni se confunde apertura prevista con participación efectiva.",
       "fuentes": [
-        "interior_calendario_29n",
-        "boe_convocatoria_29n"
+        "interior_resultados_29n"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D053-F04",
+      "id": "D054-F04",
       "tipo": "Confirmatoria",
-      "tema": "Continúa la prohibición de publicar o reproducir sondeos",
-      "alcance": "El artículo 69.7 de la LOREG mantiene la prohibición durante los cinco días anteriores a la votación. D-053 no incorpora, reconstruye ni prolonga ninguna estimación de voto.",
+      "tema": "Resultados y escrutinio permanecen fuera del horizonte del corte",
+      "alcance": "El dispositivo oficial prevé informar de resultados provisionales una vez avanzado el escrutinio. A las 09:30 no existe resultado electoral admisible, y D-054 no proyecta encuestas históricas ni fabrica estimaciones.",
       "fuentes": [
-        "boe_loreg_69_7"
+        "interior_logistica_29n",
+        "interior_resultados_29n"
       ],
       "validacion": "pendiente_IH"
     }
   ],
   "escenarios_lectura_documental": {
-    "id": "D-053-CTX",
+    "id": "D-054-CTX",
     "type": "context",
     "origin": "D-040",
-    "text": "Se mantiene expresamente la lectura documental heredada de D-040: G1/G2/G4/G5 = 2/2/3/1. La jornada de reflexión y el dispositivo electoral no son probabilidades SOPHHIA ni justifican recalibración. A-000, MICMAC, parámetros y DEC-IH permanecen intactos.",
+    "text": "Se mantiene expresamente la lectura documental heredada de D-040: G1/G2/G4/G5 = 2/2/3/1. El comienzo del horario de votación no es una probabilidad SOPHHIA ni justifica recalibración. A-000, MICMAC, parámetros y DEC-IH permanecen intactos.",
     "scenario_levels": {
       "G1 · PP‑Vox coalición": 2,
       "G2 · PP apoyo Vox": 2,
@@ -184,31 +198,13 @@
   },
   "dimension_territorial": "No se acredita al corte una novedad territorial específica suficiente para codificar agendas catalana o vasca, veto/bisagra, compatibilidad programática-territorial o agendas complementarias. Todos sus valores son null justificado.",
   "incertidumbres": [
-    "El despliegue preventivo no acredita que se hayan producido incidentes.",
-    "El horario previsto no acredita apertura efectiva de mesas ni participación.",
-    "La ausencia de campaña y de sondeos nuevos no permite inferir transferencias de voto ni resultado."
+    "El horario general no acredita que todas las mesas hayan quedado efectivamente constituidas a las 09:30.",
+    "No existe todavía un avance oficial de participación admisible dentro del corte.",
+    "La apertura de la votación no permite inferir resultado, ganador ni coalición postelectoral."
   ],
   "proximas_comprobaciones": [
-    "Comprobar en D-054 la constitución de mesas y la apertura de colegios únicamente cuando exista información oficial posterior al corte propio de esa entrega.",
-    "No incorporar participación ni resultados antes de su publicación oficial y temporalmente acreditada.",
-    "Mantener separadas las previsiones logísticas, los datos efectivos y las interpretaciones postelectorales."
-  ],
-  "verificacion_publicacion": {
-    "estado": "verificada_canonica",
-    "commit_publicacion": "22eebb705aae61e215566c760375b381e5b2023e",
-    "workflow_run_id": null,
-    "workflow_conclusion": "no_expuesto_por_conexion; despliegue verificado por bytes canónicos",
-    "verificada_el": "2026-11-28T10:01:00+01:00",
-    "urls": {
-      "basica": "https://sophhia.com/sophhia-29n/",
-      "ciudadana": "https://sophhia.com/sophhia-29n/ciudadana/",
-      "diario_basico": "https://sophhia.com/sophhia-29n/diario/2026-11-28.html",
-      "diario_ciudadano": "https://sophhia.com/sophhia-29n/ciudadana/diario/2026-11-28.html"
-    },
-    "landing_sha256": {
-      "basica": "6a43e94ae33a6071805c00c53cef3500ad29265b1ed75b18f944c00c929867dd",
-      "ciudadana": "5a3a464127edd237210fe3cfec370ca727e083fbeb42587a3668a3d7a5041ffa"
-    },
-    "integridad": "HTTP 200, text/html UTF-8 y bytes canónicos idénticos a las copias locales validadas; cinco grupos gráficos, 53 entradas y datos D-053 comprobados."
-  }
+    "Registrar en D-055 los datos oficiales posteriores a las 09:30 respetando sus horas efectivas de publicación.",
+    "Distinguir constitución de mesas, participación, escrutinio provisional y proclamación definitiva.",
+    "No inferir composición de Gobierno ni recalibrar escenarios sin evidencia y validación humana."
+  ]
 }
