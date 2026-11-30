@@ -1,25 +1,25 @@
 {
-  "version": "v0.74-D054",
-  "updated": "2026-11-29",
+  "version": "v0.75-D055",
+  "updated": "2026-11-30",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 29 de noviembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 30 de noviembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-054",
+  "current_entry": "D-055",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-054 publicada y verificada canónicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-055 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "El horario general no acredita que todas las mesas hayan quedado efectivamente constituidas a las 09:30.",
-  "watch_variable": "Participación",
+  "main_uncertainty": "El escrutinio provisional no incorpora todavía el voto CERA ni las correcciones del escrutinio general.",
+  "watch_variable": "Fragmentación izquierda; Relación PP‑Vox; Participación",
   "social_axis": "Coordinación electoral, composición de Gobierno y compatibilidad programática bajo seguimiento documental.",
   "current_bullets": [
-    "La fecha editorial coincide con la jornada de votación y la franja oficial comenzó a las 09:00.",
-    "El primer parte oficial sobre apertura y constitución de mesas está previsto a las 10:30, una hora posterior al corte de D-054.",
-    "Los avances de participación previstos para las 14:30 y las 18:30 quedan fuera de esta entrega.",
-    "No hay novedad admisible al corte sobre PP–Vox, fragmentación de la izquierda, vivienda, coste de vida o dimensión territorial: se registran como null, no como cero.",
-    "La ventana semanal pasa a 23–29 de noviembre; el 29 se codifica sin arrastrar valores de los seis factores políticos."
+    "Se incorporan los resultados provisionales difundidos por Interior y actualizados a las 03:12 del 30 de noviembre.",
+    "La participación provisional se sitúa en el 79,52 %, sin voto exterior.",
+    "PP, Vox y UPN suman aritméticamente 186 escaños; no se convierte esa suma en pacto o gobierno confirmado.",
+    "La izquierda y las fuerzas territoriales mantienen representación plural; toda interpretación estratégica queda pendiente de validación humana.",
+    "La ventana semanal pasa a 24–30 de noviembre y conserva los valores históricos sin interpolación ni arrastre."
   ],
   "path": [
     {
@@ -277,6 +277,13 @@
       "title": "La votación entra en su horario oficial sin datos todavía sobre mesas, participación ni resultados",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-055",
+      "date": "2026-11-30",
+      "title": "El escrutinio provisional dibuja una mayoría aritmética PP–Vox–UPN, aún sin valor definitivo",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -324,7 +331,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-054; pendiente IH.",
+    "mode": "Jornada ordinaria D-055; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -332,20 +339,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.74-D054",
-    "cutoff": "2026-11-29",
-    "last_numeric_date": "2026-11-29",
+    "version": "v0.75-D055",
+    "cutoff": "2026-11-30",
+    "last_numeric_date": "2026-11-30",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-054 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-055 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-11-29",
-      "blocks": "2026-11-29",
-      "variables": "2026-11-29",
-      "territorial": "2026-11-29",
-      "signals": "2026-11-29"
+      "scenarios": "2026-11-30",
+      "blocks": "2026-11-30",
+      "variables": "2026-11-30",
+      "territorial": "2026-11-30",
+      "signals": "2026-11-30"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -393,9 +400,9 @@
     "daily_observations": []
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-054; pendiente IH.",
-    "summary": "La franja oficial de votación comenzó a las 09:00. Al corte de las 09:30 aún no corresponde incorporar el parte oficial de constitución de mesas, previsto para las 10:30, ni avances de participación o resultados.",
-    "validation": "Interpretación y codificación D-054 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-055; pendiente IH.",
+    "summary": "Al corte de las 09:30, el Ministerio del Interior había difundido un escrutinio provisional del 99,99 %: PP 132 escaños, PSOE 116 y Vox 52, con participación del 79,52 %. La suma PP–Vox–UPN alcanza 186, pero no acredita por sí sola un acuerdo de gobierno.",
+    "validation": "Interpretación y codificación D-055 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -417,52 +424,53 @@
     "new_government_preference_publications": 0,
     "existing_study_document_extensions": 0
   },
-  "human_validation": "Interpretación y codificación D-054 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-055 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D054-F01",
+      "id": "D055-F01",
       "tipo": "Confirmatoria",
-      "tema": "La franja oficial de votación ha comenzado a las 09:00",
-      "alcance": "La guía y el procedimiento oficiales sitúan la votación entre las 09:00 y las 20:00 del domingo 29. Al corte de las 09:30 ha comenzado la franja general de votación, pero no se acredita desde estas fuentes la apertura efectiva de todas las mesas.",
+      "tema": "El escrutinio provisional alcanza el 99,99 % y la participación el 79,52 %",
+      "alcance": "La actualización oficial de las 03:12, disponible antes del corte, sitúa el escrutinio provisional en el 99,99 % y la participación en el 79,52 %. Son datos sin voto exterior y todavía no definitivos.",
       "fuentes": [
-        "moncloa_guia_29n",
-        "infoelectoral_voto_mesa",
-        "boe_convocatoria_29n"
+        "interior_resultados_portal",
+        "rtve_resultados_29n",
+        "infoelectoral_resultados"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D054-F02",
+      "id": "D055-F02",
       "tipo": "Vigilancia",
-      "tema": "La información oficial sobre constitución de mesas queda fuera del corte",
-      "alcance": "Interior programó para las 10:30 la primera comparecencia sobre apertura de colegios y constitución de mesas. D-054 cierra a las 09:30 y no anticipa ese dato posterior.",
+      "tema": "PP obtiene 132 escaños y Vox 52; la suma aritmética con UPN alcanza 186",
+      "alcance": "El recuento provisional atribuye 132 escaños al PP, 52 a Vox y 2 a UPN. La suma aritmética es 186, diez por encima de la mayoría absoluta, pero el dato electoral no acredita por sí mismo un acuerdo de gobierno.",
       "fuentes": [
-        "interior_logistica_29n",
-        "interior_resultados_29n"
+        "interior_resultados_portal",
+        "rtve_resultados_29n"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D054-F03",
+      "id": "D055-F03",
       "tipo": "Confirmatoria",
-      "tema": "Todavía no existe un avance oficial de participación admisible",
-      "alcance": "Los avances oficiales de participación están programados para las 14:30 y las 18:30. Al corte de D-054 no se incorpora ninguna cifra de participación ni se confunde apertura prevista con participación efectiva.",
+      "tema": "La representación de la izquierda queda distribuida entre varias candidaturas",
+      "alcance": "El escrutinio provisional asigna 116 escaños al PSOE, 10 a Frente Amplio, 11 a ERC, 7 a EH Bildu, 4 a Adelante Andalucía, 3 a Compromís-EUPV-Podem-ERPV y 3 al BNG. La pluralidad se registra como fragmentación documental, no como juicio estratégico.",
       "fuentes": [
-        "interior_resultados_29n"
+        "interior_resultados_portal",
+        "rtve_resultados_29n"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D054-F04",
-      "tipo": "Confirmatoria",
-      "tema": "Resultados y escrutinio permanecen fuera del horizonte del corte",
-      "alcance": "El dispositivo oficial prevé informar de resultados provisionales una vez avanzado el escrutinio. A las 09:30 no existe resultado electoral admisible, y D-054 no proyecta encuestas históricas ni fabrica estimaciones.",
+      "id": "D055-F04",
+      "tipo": "Vigilancia",
+      "tema": "La representación territorial sigue siendo plural, pero no determina la mayoría aritmética principal",
+      "alcance": "Junts obtiene 5 escaños, PNV 3, CC 2, además de ERC, EH Bildu y BNG. La representación territorial continúa presente; con la aritmética provisional publicada, su función de bisagra queda en atención contextual y no se infiere compatibilidad programática.",
       "fuentes": [
-        "interior_logistica_29n",
-        "interior_resultados_29n"
+        "interior_resultados_portal",
+        "rtve_resultados_29n"
       ],
       "validacion": "pendiente_IH"
     }

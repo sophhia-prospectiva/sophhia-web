@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-11-29",
+  "ultima_actualizacion": "2026-11-30",
   "entradas": [
+    {
+      "codigo": "D-055",
+      "fecha": "2026-11-30",
+      "titulo": "El escrutinio provisional dibuja una mayoría aritmética PP–Vox–UPN, aún sin valor definitivo",
+      "url": "diario/2026-11-30.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-054",
       "fecha": "2026-11-29",

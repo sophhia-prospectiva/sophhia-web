@@ -9,94 +9,83 @@
     "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
   ],
   "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
-  "codigo": "D-054",
-  "fecha": "2026-11-29",
-  "fecha_legible": "29 de noviembre de 2026",
+  "codigo": "D-055",
+  "fecha": "2026-11-30",
+  "fecha_legible": "30 de noviembre de 2026",
   "hora_corte": "09:30",
   "timezone": "Europe/Madrid",
-  "titulo": "La votación entra en su horario oficial sin datos todavía sobre mesas, participación ni resultados",
+  "titulo": "El escrutinio provisional dibuja una mayoría aritmética PP–Vox–UPN, aún sin valor definitivo",
   "recalibracion": false,
   "micmac_modificada": false,
-  "validacion": "Interpretación y codificación D-054 pendientes de validación humana",
+  "validacion": "Interpretación y codificación D-055 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "publicada_verificada",
-  "resumen": "La franja oficial de votación comenzó a las 09:00. Al corte de las 09:30 aún no corresponde incorporar el parte oficial de constitución de mesas, previsto para las 10:30, ni avances de participación o resultados.",
-  "resumen_ciudadana": "Desde las nueve de la mañana está abierta la franja general para votar. A las 09:30 todavía no hay un parte oficial sobre todas las mesas, participación o resultados, y SOPHHIA no los anticipa.",
-  "senal_principal": "La votación entra en su horario oficial sin datos todavía sobre mesas, participación ni resultados",
-  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=null (ausencia revisada); Participación=2; Bloqueo=null (ausencia revisada).",
-  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=null (ausencia revisada); Agendas territoriales complementarias=null (ausencia revisada).",
-  "decision": "D-054 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
-  "url": "diario/2026-11-29.html",
+  "estado_publicacion": "publicada_pendiente_verificacion",
+  "resumen": "Al corte de las 09:30, el Ministerio del Interior había difundido un escrutinio provisional del 99,99 %: PP 132 escaños, PSOE 116 y Vox 52, con participación del 79,52 %. La suma PP–Vox–UPN alcanza 186, pero no acredita por sí sola un acuerdo de gobierno.",
+  "resumen_ciudadana": "El recuento provisional disponible antes de las 09:30 reparte 132 escaños al PP, 116 al PSOE y 52 a Vox. Con los 2 de UPN, la suma llega a 186; todavía faltan el voto exterior y el escrutinio definitivo.",
+  "senal_principal": "El escrutinio provisional dibuja una mayoría aritmética PP–Vox–UPN, aún sin valor definitivo",
+  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=3; Relación PP‑Vox=3; Participación=3; Bloqueo=null (ausencia revisada).",
+  "variable_territorial": "Agenda nacionalista catalana=2; Agenda nacionalista vasca=2; Veto/bisagra territorial=1; Compatibilidad programática-territorial=1; Agendas territoriales complementarias=2.",
+  "decision": "D-055 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-11-30.html",
   "fuentes_temporales": [
     {
-      "id": "boe_convocatoria_29n",
-      "medio": "BOE",
-      "titulo": "Real Decreto 806/2026, de convocatoria de elecciones generales",
-      "url": "https://www.boe.es/boe/dias/2026/10/06/pdfs/BOE-A-2026-20742.pdf",
-      "fecha_publicacion": "2026-10-06",
-      "fecha_consulta_real": "2026-11-29",
-      "evidencia_temporal": "Norma publicada y vigente antes del corte; convoca la votación para el domingo 29 de noviembre.",
-      "reserva_temporal": "La convocatoria no acredita apertura efectiva de todas las mesas, participación ni resultado.",
-      "admitida_como_hecho_al_corte": true
-    },
-    {
-      "id": "moncloa_guia_29n",
-      "medio": "La Moncloa / Ministerio del Interior",
-      "titulo": "29N: guía básica sobre las elecciones generales y el proceso electoral",
-      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/guia-dudas-elecciones-generales-29n.aspx?mode=Light",
-      "fecha_publicacion": "2026-11-27",
-      "fecha_consulta_real": "2026-11-29",
-      "evidencia_temporal": "Guía oficial publicada antes del corte: la votación comienza a las 09:00 y termina a las 20:00.",
-      "reserva_temporal": "El horario general no demuestra la constitución efectiva de cada mesa ni aporta participación.",
-      "admitida_como_hecho_al_corte": true
-    },
-    {
-      "id": "interior_logistica_29n",
+      "id": "interior_resultados_portal",
       "medio": "Ministerio del Interior",
-      "titulo": "Logística informativa para las Elecciones Generales del 29N",
-      "url": "https://www.interior.gob.es/opencms/es/detalle/articulo/Logistica-informativa-para-las-Elecciones-Generales-del-29N/",
-      "fecha_publicacion": "2026-11-25",
-      "fecha_consulta_real": "2026-11-29",
-      "evidencia_temporal": "Programa oficial disponible antes del corte: la primera comparecencia sobre apertura y constitución de mesas está fijada a las 10:30.",
-      "reserva_temporal": "La comparecencia es posterior al corte de D-054 y sus datos no se anticipan.",
+      "titulo": "Resultados provisionales de las Elecciones Generales 29N",
+      "url": "https://resultados.29neleccionesgenerales.es",
+      "fecha_publicacion": "2026-11-30T03:12:00+01:00",
+      "fecha_consulta_real": "2026-11-30",
+      "evidencia_temporal": "Portal oficial actualizado antes del corte con el escrutinio provisional del Congreso, participación y distribución de escaños.",
+      "reserva_temporal": "Resultado provisional, sin voto CERA y sin validez jurídica definitiva hasta el escrutinio general.",
       "admitida_como_hecho_al_corte": true
     },
     {
-      "id": "interior_resultados_29n",
-      "medio": "Ministerio del Interior",
-      "titulo": "Una web y una app facilitarán el seguimiento en tiempo real de los resultados electorales del 29N",
-      "url": "https://www.interior.gob.es/opencms/gl/detalle/articulo/Una-web-y-una-app-facilitaran-el-seguimiento-en-tiempo-real-de-los-resultados-electorales-del-29N/",
-      "fecha_publicacion": "2026-11-26",
-      "fecha_consulta_real": "2026-11-29",
-      "evidencia_temporal": "Comunicado oficial previo al corte: prevé información sobre mesas a las 10:30 y avances de participación a las 14:30 y 18:30.",
-      "reserva_temporal": "Ninguno de esos datos estaba programado para publicarse antes de las 09:30.",
+      "id": "rtve_resultados_29n",
+      "medio": "RTVE",
+      "titulo": "Resultados Elecciones Generales 2026 al Congreso",
+      "url": "https://resultados-elecciones.rtve.es/generales/2026/congreso",
+      "fecha_publicacion": "2026-11-30",
+      "fecha_consulta_real": "2026-11-30",
+      "evidencia_temporal": "Servicio público consultado antes del corte que reproduce los datos del Ministerio del Interior: 79,5 % de participación y reparto completo de los 350 escaños.",
+      "reserva_temporal": "RTVE redondea algunos porcentajes a una décima; para cifras exactas se conserva la referencia del portal oficial.",
       "admitida_como_hecho_al_corte": true
     },
     {
-      "id": "infoelectoral_voto_mesa",
+      "id": "infoelectoral_resultados",
       "medio": "Ministerio del Interior / Infoelectoral",
-      "titulo": "Voto presencial (voto en mesa)",
-      "url": "https://infoelectoral.interior.gob.es/es/proceso-electoral/preguntas-frecuentes/como-votar/voto-presencial-voto-en-mesa",
-      "fecha_publicacion": "2026-11-29",
-      "fecha_consulta_real": "2026-11-29",
-      "evidencia_temporal": "Información oficial consultada al corte: la votación comienza a las 09:00 y termina a las 20:00.",
-      "reserva_temporal": "Describe el procedimiento general; no certifica por sí sola la apertura de una mesa concreta.",
+      "titulo": "Resultados electorales: diferencia entre provisionales y definitivos",
+      "url": "https://infoelectoral.interior.gob.es/es/proceso-electoral/preguntas-frecuentes/resultados-electorales/",
+      "fecha_publicacion": "2026-11-30",
+      "fecha_consulta_real": "2026-11-30",
+      "evidencia_temporal": "Explicación institucional disponible antes del corte: la difusión de la noche electoral es provisional y los resultados definitivos se publican después del escrutinio general.",
+      "reserva_temporal": "La explicación metodológica no añade votos ni escaños al recuento de la noche.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "interior_dispositivo_resultados",
+      "medio": "Ministerio del Interior",
+      "titulo": "Dispositivo de recepción de resultados provisionales para las Elecciones Generales del 29 de noviembre de 2026",
+      "url": "https://www.interior.gob.es/opencms/en/detail-pages/article/Dispositivo-de-recepcion-de-resultados-provisionales-para-las-Elecciones-Generales-del-29-de-noviembre-de-2026/",
+      "fecha_publicacion": "2026-10-21",
+      "fecha_consulta_real": "2026-11-30",
+      "evidencia_temporal": "Describe el repositorio oficial, sus avances de participación y el recuento provisional de Congreso y Senado.",
+      "reserva_temporal": "Es documentación del dispositivo; no sustituye los datos publicados por el portal de resultados.",
       "admitida_como_hecho_al_corte": true
     }
   ],
-  "sync_version": "2026-11-29-D054",
+  "sync_version": "2026-11-30-D055",
   "ventana_novedades": {
-    "desde_exclusivo": "2026-11-28T09:30:00+01:00",
-    "hasta_inclusivo": "2026-11-29T09:30:00+01:00",
+    "desde_exclusivo": "2026-11-29T09:30:00+01:00",
+    "hasta_inclusivo": "2026-11-30T09:30:00+01:00",
     "timezone": "Europe/Madrid"
   },
   "anterior": {
-    "codigo": "D-053",
-    "fecha": "2026-11-28",
-    "fecha_legible": "28 de noviembre de 2026",
-    "titulo": "La jornada de reflexión desplaza la atención desde la campaña hacia las garantías de la votación",
-    "url": "diario/2026-11-28.html",
-    "estado": "Interpretación y codificación D-053 pendientes de validación humana"
+    "codigo": "D-054",
+    "fecha": "2026-11-29",
+    "fecha_legible": "29 de noviembre de 2026",
+    "titulo": "La votación entra en su horario oficial sin datos todavía sobre mesas, participación ni resultados",
+    "url": "diario/2026-11-29.html",
+    "estado": "Interpretación y codificación D-054 pendientes de validación humana"
   },
   "demoscopia": {
     "estudios_de_voto_incorporados_hoy": 0,
@@ -106,16 +95,16 @@
     "nuevas_publicaciones_preferencias_gobierno": 0,
     "ampliaciones_documentales_estudios_existentes": 0,
     "ultima_incorporacion_cuantitativa_voto": "2026-11-23",
-    "resultado_busqueda": "No se incorpora ninguna estimación nueva de voto. Continúa la prohibición iniciada el 24 de noviembre conforme al artículo 69.7 de la LOREG; se conserva el archivo histórico con sus fechas y reservas.",
-    "agregacion": "Sin agregación nueva. Los estudios históricos permanecen identificados por casa y publicación; no se prolongan ni reconstruyen durante la prohibición.",
+    "resultado_busqueda": "No se incorpora ninguna estimación de voto: se publican resultados electorales provisionales, una categoría distinta. El archivo demoscópico histórico se conserva sin prolongación ni agregación.",
+    "agregacion": "Sin agregación demoscópica nueva. Los resultados provisionales del 29N se registran separadamente y no se mezclan con encuestas.",
     "limite": "Las estimaciones vigentes pertenecen a sus institutos. NC Report, Data10, Celeste Tel, CIS y el estudio del Senado mantienen reservas específicas.",
     "documentos_excluidos_del_corte": [],
     "documentos_no_incorporados_por_ficha_incompleta": [
       "Sondeos internos citados sin ficha técnica pública completa"
     ],
     "modelos_secundarios_revisados": [],
-    "fecha_revision": "2026-11-29",
-    "hora_revision": "09:47:15 CET",
+    "fecha_revision": "2026-11-30",
+    "hora_revision": "09:43:49 CET",
     "nuevas_encuestas_nacionales_admitidas": 0,
     "exclusiones": [
       "Ikerfel · País Vasco · ámbito territorial",
@@ -125,70 +114,71 @@
   "codificacion": {
     "metodo": "REG-SERIES-29N-001",
     "version_regla": "1.0",
-    "estado": "codificacion_D054_pendiente_IH",
-    "ultima_fecha_codificada": "2026-11-29",
+    "estado": "codificacion_D055_pendiente_IH",
+    "ultima_fecha_codificada": "2026-11-30",
     "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. Sin recalibración."
   },
-  "corte_iso": "2026-11-29T09:30:00+01:00",
+  "corte_iso": "2026-11-30T09:30:00+01:00",
   "zona_corte": "CET",
   "cambios": [
-    "La fecha editorial coincide con la jornada de votación y la franja oficial comenzó a las 09:00.",
-    "El primer parte oficial sobre apertura y constitución de mesas está previsto a las 10:30, una hora posterior al corte de D-054.",
-    "Los avances de participación previstos para las 14:30 y las 18:30 quedan fuera de esta entrega.",
-    "No hay novedad admisible al corte sobre PP–Vox, fragmentación de la izquierda, vivienda, coste de vida o dimensión territorial: se registran como null, no como cero.",
-    "La ventana semanal pasa a 23–29 de noviembre; el 29 se codifica sin arrastrar valores de los seis factores políticos."
+    "Se incorporan los resultados provisionales difundidos por Interior y actualizados a las 03:12 del 30 de noviembre.",
+    "La participación provisional se sitúa en el 79,52 %, sin voto exterior.",
+    "PP, Vox y UPN suman aritméticamente 186 escaños; no se convierte esa suma en pacto o gobierno confirmado.",
+    "La izquierda y las fuerzas territoriales mantienen representación plural; toda interpretación estratégica queda pendiente de validación humana.",
+    "La ventana semanal pasa a 24–30 de noviembre y conserva los valores históricos sin interpolación ni arrastre."
   ],
   "senales": [
     {
-      "id": "D054-F01",
+      "id": "D055-F01",
       "tipo": "Confirmatoria",
-      "tema": "La franja oficial de votación ha comenzado a las 09:00",
-      "alcance": "La guía y el procedimiento oficiales sitúan la votación entre las 09:00 y las 20:00 del domingo 29. Al corte de las 09:30 ha comenzado la franja general de votación, pero no se acredita desde estas fuentes la apertura efectiva de todas las mesas.",
+      "tema": "El escrutinio provisional alcanza el 99,99 % y la participación el 79,52 %",
+      "alcance": "La actualización oficial de las 03:12, disponible antes del corte, sitúa el escrutinio provisional en el 99,99 % y la participación en el 79,52 %. Son datos sin voto exterior y todavía no definitivos.",
       "fuentes": [
-        "moncloa_guia_29n",
-        "infoelectoral_voto_mesa",
-        "boe_convocatoria_29n"
+        "interior_resultados_portal",
+        "rtve_resultados_29n",
+        "infoelectoral_resultados"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D054-F02",
+      "id": "D055-F02",
       "tipo": "Vigilancia",
-      "tema": "La información oficial sobre constitución de mesas queda fuera del corte",
-      "alcance": "Interior programó para las 10:30 la primera comparecencia sobre apertura de colegios y constitución de mesas. D-054 cierra a las 09:30 y no anticipa ese dato posterior.",
+      "tema": "PP obtiene 132 escaños y Vox 52; la suma aritmética con UPN alcanza 186",
+      "alcance": "El recuento provisional atribuye 132 escaños al PP, 52 a Vox y 2 a UPN. La suma aritmética es 186, diez por encima de la mayoría absoluta, pero el dato electoral no acredita por sí mismo un acuerdo de gobierno.",
       "fuentes": [
-        "interior_logistica_29n",
-        "interior_resultados_29n"
+        "interior_resultados_portal",
+        "rtve_resultados_29n"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D054-F03",
+      "id": "D055-F03",
       "tipo": "Confirmatoria",
-      "tema": "Todavía no existe un avance oficial de participación admisible",
-      "alcance": "Los avances oficiales de participación están programados para las 14:30 y las 18:30. Al corte de D-054 no se incorpora ninguna cifra de participación ni se confunde apertura prevista con participación efectiva.",
+      "tema": "La representación de la izquierda queda distribuida entre varias candidaturas",
+      "alcance": "El escrutinio provisional asigna 116 escaños al PSOE, 10 a Frente Amplio, 11 a ERC, 7 a EH Bildu, 4 a Adelante Andalucía, 3 a Compromís-EUPV-Podem-ERPV y 3 al BNG. La pluralidad se registra como fragmentación documental, no como juicio estratégico.",
       "fuentes": [
-        "interior_resultados_29n"
+        "interior_resultados_portal",
+        "rtve_resultados_29n"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D054-F04",
-      "tipo": "Confirmatoria",
-      "tema": "Resultados y escrutinio permanecen fuera del horizonte del corte",
-      "alcance": "El dispositivo oficial prevé informar de resultados provisionales una vez avanzado el escrutinio. A las 09:30 no existe resultado electoral admisible, y D-054 no proyecta encuestas históricas ni fabrica estimaciones.",
+      "id": "D055-F04",
+      "tipo": "Vigilancia",
+      "tema": "La representación territorial sigue siendo plural, pero no determina la mayoría aritmética principal",
+      "alcance": "Junts obtiene 5 escaños, PNV 3, CC 2, además de ERC, EH Bildu y BNG. La representación territorial continúa presente; con la aritmética provisional publicada, su función de bisagra queda en atención contextual y no se infiere compatibilidad programática.",
       "fuentes": [
-        "interior_logistica_29n",
-        "interior_resultados_29n"
+        "interior_resultados_portal",
+        "rtve_resultados_29n"
       ],
       "validacion": "pendiente_IH"
     }
   ],
   "escenarios_lectura_documental": {
-    "id": "D-054-CTX",
+    "id": "D-055-CTX",
     "type": "context",
     "origin": "D-040",
-    "text": "Se mantiene expresamente la lectura documental heredada de D-040: G1/G2/G4/G5 = 2/2/3/1. El comienzo del horario de votación no es una probabilidad SOPHHIA ni justifica recalibración. A-000, MICMAC, parámetros y DEC-IH permanecen intactos.",
+    "text": "Se mantiene expresamente la lectura documental heredada de D-040: G1/G2/G4/G5 = 2/2/3/1. El resultado provisional aporta aritmética parlamentaria, no una nueva probabilidad SOPHHIA ni una validación de coalición. A-000, MICMAC, parámetros y DEC-IH permanecen intactos.",
     "scenario_levels": {
       "G1 · PP‑Vox coalición": 2,
       "G2 · PP apoyo Vox": 2,
@@ -196,37 +186,15 @@
       "G5 · Bloqueo/repetición": 1
     }
   },
-  "dimension_territorial": "No se acredita al corte una novedad territorial específica suficiente para codificar agendas catalana o vasca, veto/bisagra, compatibilidad programática-territorial o agendas complementarias. Todos sus valores son null justificado.",
+  "dimension_territorial": "La representación territorial permanece plural: ERC 11, EH Bildu 7, Junts 5, BNG 3, PNV 3 y CC 2. Se codifica atención documental, no capacidad automática de veto ni compatibilidad programática; el resultado sigue siendo provisional.",
   "incertidumbres": [
-    "El horario general no acredita que todas las mesas hayan quedado efectivamente constituidas a las 09:30.",
-    "No existe todavía un avance oficial de participación admisible dentro del corte.",
-    "La apertura de la votación no permite inferir resultado, ganador ni coalición postelectoral."
+    "El escrutinio provisional no incorpora todavía el voto CERA ni las correcciones del escrutinio general.",
+    "La suma de escaños no demuestra un acuerdo de gobierno, un apoyo de investidura ni su forma jurídica.",
+    "Las nuevas interpretaciones sobre fragmentación, territorialidad y coaliciones siguen pendientes de validación humana."
   ],
   "proximas_comprobaciones": [
-    "Registrar en D-055 los datos oficiales posteriores a las 09:30 respetando sus horas efectivas de publicación.",
-    "Distinguir constitución de mesas, participación, escrutinio provisional y proclamación definitiva.",
-    "No inferir composición de Gobierno ni recalibrar escenarios sin evidencia y validación humana."
-  ],
-  "verificacion_publicacion": {
-    "estado": "verificada_canonica",
-    "commit_publicacion": "8f3d609cfc77811b27551bf0d64dc94f7fe37f70",
-    "workflow_run_id": null,
-    "workflow_conclusion": "no_expuesto_por_conexion; despliegue verificado por bytes canónicos",
-    "verificada_el": "2026-11-29T09:53:00+01:00",
-    "urls": {
-      "basica": "https://sophhia.com/sophhia-29n/",
-      "ciudadana": "https://sophhia.com/sophhia-29n/ciudadana/",
-      "diario_basico": "https://sophhia.com/sophhia-29n/diario/2026-11-29.html",
-      "diario_ciudadano": "https://sophhia.com/sophhia-29n/ciudadana/diario/2026-11-29.html"
-    },
-    "landing_sha256": {
-      "basica": "d99d277c5ebd94ddf54fcd6815112b16c693d1d816485b1c4327d345fa7c7e35",
-      "ciudadana": "6aee378430acb2c19f4229621f9be2713460d3adbe71f07bc27a071e82b5d327"
-    },
-    "integridad": "HTTP 200, text/html UTF-8 y bytes canónicos idénticos a las copias locales validadas; cinco grupos gráficos, 54 entradas y datos D-054 comprobados.",
-    "portada_privada": {
-      "html": "https://chatgpt.com/library?file_id=libfile_fde3_f-c69bfa0a7bb48191a5b9fab6e3abe0de_be6693f9711c819194d3cdf6c250a86f&account_id=personal",
-      "pdf": "https://chatgpt.com/library?file_id=libfile_fde3_f-57049717f87c8191bbc24a77764a6f97_be6693f9711c819194d3cdf6c250a86f&account_id=personal"
-    }
-  }
+    "Seguir el escrutinio general y el voto exterior sin anticipar cambios de escaños.",
+    "Distinguir declaraciones de negociación, acuerdos formales e investidura efectiva.",
+    "Mantener congelados A-000, MICMAC, parámetros y escenarios hasta una validación humana expresa."
+  ]
 }

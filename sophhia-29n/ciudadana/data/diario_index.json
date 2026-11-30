@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-11-29",
+  "ultima_actualizacion": "2026-11-30",
   "entradas": [
+    {
+      "codigo": "D-055",
+      "fecha": "2026-11-30",
+      "titulo": "El recuento provisional deja una mayoría de 186 escaños, todavía no definitiva",
+      "url": "diario/2026-11-30.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-054",
       "fecha": "2026-11-29",
