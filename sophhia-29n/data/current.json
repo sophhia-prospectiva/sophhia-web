@@ -19,7 +19,7 @@
   "micmac_modificada": false,
   "validacion": "Interpretación y codificación D-055 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "publicada_pendiente_verificacion",
+  "estado_publicacion": "publicada_verificada",
   "resumen": "Al corte de las 09:30, el Ministerio del Interior había difundido un escrutinio provisional del 99,99 %: PP 132 escaños, PSOE 116 y Vox 52, con participación del 79,52 %. La suma PP–Vox–UPN alcanza 186, pero no acredita por sí sola un acuerdo de gobierno.",
   "resumen_ciudadana": "El recuento provisional disponible antes de las 09:30 reparte 132 escaños al PP, 116 al PSOE y 52 a Vox. Con los 2 de UPN, la suma llega a 186; todavía faltan el voto exterior y el escrutinio definitivo.",
   "senal_principal": "El escrutinio provisional dibuja una mayoría aritmética PP–Vox–UPN, aún sin valor definitivo",
@@ -196,5 +196,27 @@
     "Seguir el escrutinio general y el voto exterior sin anticipar cambios de escaños.",
     "Distinguir declaraciones de negociación, acuerdos formales e investidura efectiva.",
     "Mantener congelados A-000, MICMAC, parámetros y escenarios hasta una validación humana expresa."
-  ]
+  ],
+  "verificacion_publicacion": {
+    "estado": "verificada_canonica",
+    "commit_publicacion": "e92af8f10af4ed70c24bad8a4792da57f3103a82",
+    "workflow_run_id": null,
+    "workflow_conclusion": "no_expuesto_por_conexion; despliegue verificado por bytes canónicos",
+    "verificada_el": "2026-11-30T09:51:00+01:00",
+    "urls": {
+      "basica": "https://sophhia.com/sophhia-29n/",
+      "ciudadana": "https://sophhia.com/sophhia-29n/ciudadana/",
+      "diario_basico": "https://sophhia.com/sophhia-29n/diario/2026-11-30.html",
+      "diario_ciudadano": "https://sophhia.com/sophhia-29n/ciudadana/diario/2026-11-30.html"
+    },
+    "landing_sha256": {
+      "basica": "79d02d9cbe70b053de48b25d5d84eecd641b6c27c746aa968b79e0b2484dd5a8",
+      "ciudadana": "c7e6749cec6a69e2cf20289b0389b723702af481499ec4e9fd83e22953f9d33c"
+    },
+    "integridad": "HTTP 200, text/html UTF-8 y bytes canónicos idénticos a las copias locales validadas; cinco grupos gráficos, 55 entradas y datos D-055 comprobados.",
+    "portada_privada": {
+      "html": "https://chatgpt.com/library?file_id=libfile_fde3_f-cc4369e9484081918d628d3d63ca4875_be6693f9711c819194d3cdf6c250a86f&account_id=personal",
+      "pdf": "https://chatgpt.com/library?file_id=libfile_fde3_f-d0dcfebb132481919376eaf1a0ad2efb_be6693f9711c819194d3cdf6c250a86f&account_id=personal"
+    }
+  }
 }
