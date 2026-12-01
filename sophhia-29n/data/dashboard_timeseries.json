@@ -2307,4 +2307,447 @@
       "series": "PP‑Vox",
       "before": null,
       "value": 1,
-      "record_ids":
+      "record_ids": [
+        "REC-D024-R01"
+      ],
+      "source_ids": [
+        "R05"
+      ],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Seguimiento de una crítica explícita sobre la continuidad de los actos; no medición de compatibilidad de Gobierno.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-30",
+      "cutoff": "2026-10-30T09:30:00+01:00",
+      "group": "blocks",
+      "series": "PSOE + izquierda",
+      "before": null,
+      "value": 1,
+      "record_ids": [
+        "REC-D024-R03"
+      ],
+      "source_ids": [
+        "R07"
+      ],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "La petición conjunta de Rufián y Belarra y la iniciativa separada de Frente Amplio permiten seguir la coordinación entre fuerzas. No acreditan V12 ni un programa común V16.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-30",
+      "cutoff": "2026-10-30T09:30:00+01:00",
+      "group": "blocks",
+      "series": "Territoriales/bisagra",
+      "before": null,
+      "value": 1,
+      "record_ids": [
+        "REC-D024-R03"
+      ],
+      "source_ids": [
+        "R07"
+      ],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "La petición conjunta de Rufián y Belarra y la iniciativa separada de Frente Amplio permiten seguir la coordinación entre fuerzas. No acreditan V12 ni un programa común V16.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-30",
+      "cutoff": "2026-10-30T09:30:00+01:00",
+      "group": "blocks",
+      "series": "Garantías y procedimiento",
+      "before": null,
+      "value": 0,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Cero unidades codificadas de este grupo o clase en la ficha reconstruida.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-30",
+      "cutoff": "2026-10-30T09:30:00+01:00",
+      "group": "signals",
+      "series": "Confirmatorias",
+      "before": 0,
+      "value": 0,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Cero unidades codificadas de este grupo o clase en la ficha reconstruida.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-30",
+      "cutoff": "2026-10-30T09:30:00+01:00",
+      "group": "signals",
+      "series": "Vigilancia",
+      "before": 0,
+      "value": 4,
+      "record_ids": [
+        "REC-D024-R01",
+        "REC-D024-R02",
+        "REC-D024-R03",
+        "REC-D024-R04"
+      ],
+      "source_ids": [
+        "R05",
+        "R06",
+        "R07",
+        "R08",
+        "R09"
+      ],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Seguimiento de una crítica explícita sobre la continuidad de los actos; no medición de compatibilidad de Gobierno.; Revisión concreta de un pacto de vivienda propuesto por una entidad social; no se atribuye a un partido ni se presenta como acuerdo firmado.; La petición conjunta de Rufián y Belarra y la iniciativa separada de Frente Amplio permiten seguir la coordinación entre fuerzas. No acreditan V12 ni un programa común V16.; Se revisa el dato principal publicado antes del corte. 2 es el nivel de atención, no el valor del IPC; se excluyen añadidos periodísticos posteriores a las 09:30.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-30",
+      "cutoff": "2026-10-30T09:30:00+01:00",
+      "group": "signals",
+      "series": "Disruptivas",
+      "before": 0,
+      "value": 0,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Cero unidades codificadas de este grupo o clase en la ficha reconstruida.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-30",
+      "cutoff": "2026-10-30T09:30:00+01:00",
+      "group": "signals",
+      "series": "Recalibradoras",
+      "before": 0,
+      "value": 0,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Cero unidades codificadas de este grupo o clase en la ficha reconstruida.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "variables",
+      "series": "Vivienda",
+      "before": null,
+      "value": 1,
+      "record_ids": [
+        "REC-D025-R03"
+      ],
+      "source_ids": [
+        "R08",
+        "R10"
+      ],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Seguimiento explícito del coste de vida (2). La referencia a vivienda es sólo contextual (1). Se trata la información del 31, sin arrastrar mecánicamente el valor del 30.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "variables",
+      "series": "Inflación/coste de vida",
+      "before": null,
+      "value": 2,
+      "record_ids": [
+        "REC-D025-R03"
+      ],
+      "source_ids": [
+        "R08",
+        "R10"
+      ],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Seguimiento explícito del coste de vida (2). La referencia a vivienda es sólo contextual (1). Se trata la información del 31, sin arrastrar mecánicamente el valor del 30.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "variables",
+      "series": "Fragmentación izquierda",
+      "before": null,
+      "value": 2,
+      "record_ids": [
+        "REC-D025-R02"
+      ],
+      "source_ids": [
+        "R11",
+        "R12"
+      ],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Se revisan posiciones divergentes y el contenido de las críticas al modelo ferroviario. Codificación heurística de atención 2, no ruptura de coalición ni incompatibilidad calculada; pendiente IH.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "variables",
+      "series": "Relación PP‑Vox",
+      "before": null,
+      "value": null,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Sin evidencia específica admisible en el corpus revisado; no es cero ni prueba de inactividad.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "variables",
+      "series": "Participación",
+      "before": null,
+      "value": null,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Sin evidencia específica admisible en el corpus revisado; no es cero ni prueba de inactividad.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "variables",
+      "series": "Bloqueo",
+      "before": null,
+      "value": null,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Sin evidencia específica admisible en el corpus revisado; no es cero ni prueba de inactividad.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "territorial",
+      "series": "Agenda nacionalista catalana",
+      "before": null,
+      "value": null,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Sin evidencia específica admisible en el corpus revisado; no es cero ni prueba de inactividad.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "territorial",
+      "series": "Agenda nacionalista vasca",
+      "before": null,
+      "value": null,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Sin evidencia específica admisible en el corpus revisado; no es cero ni prueba de inactividad.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "territorial",
+      "series": "Veto/bisagra territorial",
+      "before": null,
+      "value": null,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Sin evidencia específica admisible en el corpus revisado; no es cero ni prueba de inactividad.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "territorial",
+      "series": "Compatibilidad programática-territorial",
+      "before": null,
+      "value": 2,
+      "record_ids": [
+        "REC-D025-R02"
+      ],
+      "source_ids": [
+        "R11",
+        "R12"
+      ],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Se revisan posiciones divergentes y el contenido de las críticas al modelo ferroviario. Codificación heurística de atención 2, no ruptura de coalición ni incompatibilidad calculada; pendiente IH.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "territorial",
+      "series": "Agendas territoriales complementarias",
+      "before": null,
+      "value": null,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Sin evidencia específica admisible en el corpus revisado; no es cero ni prueba de inactividad.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "blocks",
+      "series": "PP‑Vox",
+      "before": null,
+      "value": 0,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Cero unidades codificadas de este grupo o clase en la ficha reconstruida.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "blocks",
+      "series": "PSOE + izquierda",
+      "before": null,
+      "value": 1,
+      "record_ids": [
+        "REC-D025-R02"
+      ],
+      "source_ids": [
+        "R11",
+        "R12"
+      ],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Se revisan posiciones divergentes y el contenido de las críticas al modelo ferroviario. Codificación heurística de atención 2, no ruptura de coalición ni incompatibilidad calculada; pendiente IH.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "blocks",
+      "series": "Territoriales/bisagra",
+      "before": null,
+      "value": 0,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Cero unidades codificadas de este grupo o clase en la ficha reconstruida.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "blocks",
+      "series": "Garantías y procedimiento",
+      "before": 1,
+      "value": 1,
+      "record_ids": [
+        "REC-D025-R01"
+      ],
+      "source_ids": [
+        "O02",
+        "O03"
+      ],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Unidad procedimental conservada de D-025. Cobertura no equivale a escaños ni apoyo.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "signals",
+      "series": "Confirmatorias",
+      "before": 0,
+      "value": 0,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Cero unidades codificadas de este grupo o clase en la ficha reconstruida.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "signals",
+      "series": "Vigilancia",
+      "before": 1,
+      "value": 3,
+      "record_ids": [
+        "REC-D025-R01",
+        "REC-D025-R02",
+        "REC-D025-R03"
+      ],
+      "source_ids": [
+        "O02",
+        "O03",
+        "R08",
+        "R10",
+        "R11",
+        "R12"
+      ],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Unidad procedimental conservada de D-025. Cobertura no equivale a escaños ni apoyo.; Se revisan posiciones divergentes y el contenido de las críticas al modelo ferroviario. Codificación heurística de atención 2, no ruptura de coalición ni incompatibilidad calculada; pendiente IH.; Seguimiento explícito del coste de vida (2). La referencia a vivienda es sólo contextual (1). Se trata la información del 31, sin arrastrar mecánicamente el valor del 30.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "signals",
+      "series": "Disruptivas",
+      "before": 0,
+      "value": 0,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Cero unidades codificadas de este grupo o clase en la ficha reconstruida.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    },
+    {
+      "date": "2026-10-31",
+      "cutoff": "2026-10-31T09:30:00+01:00",
+      "group": "signals",
+      "series": "Recalibradoras",
+      "before": 0,
+      "value": 0,
+      "record_ids": [],
+      "source_ids": [],
+      "rule": "REG-SERIES-29N-001 v1.0",
+      "reason": "Cero unidades codificadas de este grupo o clase en la ficha reconstruida.",
+      "reconstructed_on": "2026-11-01",
+      "validation": "pendiente_IH"
+    }
+  ],
+  "last_numeric_dates": {
+    "scenarios": "2026-11-30",
+    "blocks": "2026-11-30",
+    "variables": "2026-11-30",
+    "territorial": "2026-11-30",
+    "signals": "2026-11-30"
+  }
+}

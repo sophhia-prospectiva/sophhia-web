@@ -396,4 +396,24 @@
     },
     {
       "codigo": "D-003",
- 
+      "fecha": "2026-10-09",
+      "titulo": "Del ruido diario a las señales prospectivas",
+      "url": "diario/2026-10-09.html",
+      "estado": "archivada"
+    },
+    {
+      "codigo": "D-002",
+      "fecha": "2026-10-08",
+      "titulo": "Primer día de rutina: señales, no sobresaltos",
+      "url": "diario/2026-10-08.html",
+      "estado": "archivada"
+    },
+    {
+      "codigo": "D-001",
+      "fecha": "2026-10-07",
+      "titulo": "Apertura del observatorio público",
+      "url": "diario/2026-10-07.html",
+      "estado": "archivada"
+    }
+  ]
+}

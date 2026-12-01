@@ -414,4 +414,61 @@
   },
   "demoscopy": {
     "quantitative_references": 9,
-    "historical_stu
+    "historical_studies": 33,
+    "new_quantitative_observations": 0,
+    "pending_primary_records": [
+      "Celeste Tel / Onda Cero 2026-11-06",
+      "F-D020-07"
+    ],
+    "pending_record_scope": "Celeste Tel nacional y Senado; excluidos de la serie hasta completar ficha",
+    "new_government_preference_publications": 0,
+    "existing_study_document_extensions": 0
+  },
+  "human_validation": "Interpretación y codificación D-056 pendientes de validación humana",
+  "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
+  "rectification": "REG-RECT-29N-20261016-001",
+  "human_validation_record": null,
+  "qualitative_signals": [
+    {
+      "id": "D056-F01",
+      "tipo": "Confirmatoria",
+      "tema": "El Gobierno entra formalmente en funciones tras las elecciones",
+      "alcance": "El Real Decreto 1084/2026 declara el cese de Pedro Sánchez como presidente y establece que continuará en funciones hasta la toma de posesión del nuevo presidente.",
+      "fuentes": [
+        "boe_cese_presidente"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D056-F02",
+      "tipo": "Confirmatoria",
+      "tema": "Sánchez deja la dirección del PSOE y no recogerá su acta",
+      "alcance": "El PSOE comunica la renuncia de Sánchez a la secretaría general y a la presidencia de la Internacional Socialista, así como su decisión de no recoger el acta de diputado. Una gestora asumirá la dirección del partido.",
+      "fuentes": [
+        "psoe_dimision_sanchez"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D056-F03",
+      "tipo": "Vigilancia",
+      "tema": "Vox evita anticipar la fórmula de investidura",
+      "alcance": "Vox informa de que Abascal no entra todavía en hipótesis, escenarios ni fórmulas de investidura y pide respetar los tiempos. La declaración no acredita pacto, apoyo ni ruptura con el PP.",
+      "fuentes": [
+        "vox_posicion_investidura"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D056-F04",
+      "tipo": "Confirmatoria",
+      "tema": "La sesión constitutiva de las Cortes será el 23 de diciembre",
+      "alcance": "La guía institucional fija la reunión de las nuevas Cámaras para el 23 de diciembre a las 10:00. Hasta entonces se mantiene la continuidad institucional y no se infiere un calendario cerrado de investidura.",
+      "fuentes": [
+        "moncloa_guia_29n",
+        "infoelectoral_resultados"
+      ],
+      "validacion": "pendiente_IH"
+    }
+  ]
+}
