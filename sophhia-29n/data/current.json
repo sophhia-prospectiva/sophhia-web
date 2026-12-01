@@ -19,7 +19,7 @@
   "micmac_modificada": false,
   "validacion": "Interpretación y codificación D-056 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "publicada_pendiente_verificacion",
+  "estado_publicacion": "publicada_verificada",
   "resumen": "Antes del corte, el BOE declaró el cese de Pedro Sánchez como presidente tras las elecciones y su continuidad en funciones hasta la toma de posesión del nuevo presidente. El PSOE comunicó además su dimisión como secretario general y que no recogerá el acta; Vox evitó anticipar una fórmula de investidura. El resultado continúa siendo provisional.",
   "resumen_ciudadana": "Pedro Sánchez continúa como presidente en funciones tras el cese formal ligado a las elecciones. También deja la secretaría general del PSOE y no recogerá su acta. Vox no adelantó una fórmula de investidura: todavía no hay un acuerdo de gobierno acreditado y el resultado sigue siendo provisional.",
   "senal_principal": "La salida de Sánchez abre una transición institucional y orgánica, mientras la investidura sigue sin fórmula acreditada",
@@ -203,5 +203,27 @@
     "Seguir sólo comunicaciones formales de negociación o apoyo, separándolas de declaraciones generales.",
     "Comprobar el escrutinio general y el voto exterior sin anticipar cambios de escaños.",
     "Mantener A-000, MICMAC, parámetros y escenarios sin recalibración hasta validación humana expresa."
-  ]
+  ],
+  "verificacion_publicacion": {
+    "estado": "verificada_canonica",
+    "commit_publicacion": "cde1ff349446144d52ddc15a51988b64246ac8b0",
+    "workflow_run_id": null,
+    "workflow_conclusion": "no_expuesto_por_conexion; despliegue verificado por bytes canónicos",
+    "verificada_el": "2026-12-01T10:04:00+01:00",
+    "urls": {
+      "basica": "https://sophhia.com/sophhia-29n/",
+      "ciudadana": "https://sophhia.com/sophhia-29n/ciudadana/",
+      "diario_basico": "https://sophhia.com/sophhia-29n/diario/2026-12-01.html",
+      "diario_ciudadano": "https://sophhia.com/sophhia-29n/ciudadana/diario/2026-12-01.html"
+    },
+    "landing_sha256": {
+      "basica": "4be0dd7a3ee8c1c8ff39fe64cac81b36afbe28ff66febbbe3fed324f661d2e52",
+      "ciudadana": "aaf436c0c981ae95d6fb346807b8569659e169d328e6ffae2287b39e173aecd6"
+    },
+    "integridad": "HTTP 200, text/html UTF-8 y bytes canónicos idénticos a las copias locales validadas; cinco grupos gráficos, 56 entradas, ambas bitácoras embebidas y datos D-056 comprobados.",
+    "portada_privada": {
+      "html": "https://chatgpt.com/library?file_id=libfile_fde3_f-8f70d8407898819186a4218408cfd30a_be6693f9711c819194d3cdf6c250a86f&account_id=personal",
+      "pdf": "https://chatgpt.com/library?file_id=libfile_fde3_f-6696fea84edc81918a260f4d87947aff_be6693f9711c819194d3cdf6c250a86f&account_id=personal"
+    }
+  }
 }
