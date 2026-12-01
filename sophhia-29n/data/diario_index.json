@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-11-30",
+  "ultima_actualizacion": "2026-12-01",
   "entradas": [
+    {
+      "codigo": "D-056",
+      "fecha": "2026-12-01",
+      "titulo": "La salida de Sánchez abre una transición institucional y orgánica, mientras la investidura sigue sin fórmula acreditada",
+      "url": "diario/2026-12-01.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-055",
       "fecha": "2026-11-30",
@@ -389,24 +396,4 @@
     },
     {
       "codigo": "D-003",
-      "fecha": "2026-10-09",
-      "titulo": "Del ruido diario a las señales prospectivas",
-      "url": "diario/2026-10-09.html",
-      "estado": "archivada"
-    },
-    {
-      "codigo": "D-002",
-      "fecha": "2026-10-08",
-      "titulo": "Primer día de rutina: señales, no sobresaltos",
-      "url": "diario/2026-10-08.html",
-      "estado": "archivada"
-    },
-    {
-      "codigo": "D-001",
-      "fecha": "2026-10-07",
-      "titulo": "Apertura del observatorio público",
-      "url": "diario/2026-10-07.html",
-      "estado": "archivada"
-    }
-  ]
-}
+ 

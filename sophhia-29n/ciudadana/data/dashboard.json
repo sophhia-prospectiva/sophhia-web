@@ -1,25 +1,25 @@
 {
-  "version": "v0.75-D055",
-  "updated": "2026-11-30",
+  "version": "v0.76-D056",
+  "updated": "2026-12-01",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 30 de noviembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 1 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-055",
+  "current_entry": "D-056",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-055 publicada y verificada canónicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-056 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "El escrutinio provisional no incorpora todavía el voto CERA ni las correcciones del escrutinio general.",
+  "main_uncertainty": "No existe al corte un acuerdo de investidura acreditado ni una fórmula de relación PP–Vox confirmada.",
   "watch_variable": "Fragmentación izquierda; Relación PP‑Vox; Participación",
   "social_axis": "Coordinación electoral, composición de Gobierno y compatibilidad programática bajo seguimiento documental.",
   "current_bullets": [
-    "Se incorporan los resultados provisionales difundidos por Interior y actualizados a las 03:12 del 30 de noviembre.",
-    "La participación provisional se sitúa en el 79,52 %, sin voto exterior.",
-    "PP, Vox y UPN suman aritméticamente 186 escaños; no se convierte esa suma en pacto o gobierno confirmado.",
-    "La izquierda y las fuerzas territoriales mantienen representación plural; toda interpretación estratégica queda pendiente de validación humana.",
-    "La ventana semanal pasa a 24–30 de noviembre y conserva los valores históricos sin interpolación ni arrastre."
+    "El BOE formaliza el cese del presidente como consecuencia de las elecciones y su continuidad en funciones hasta que tome posesión el nuevo presidente.",
+    "Pedro Sánchez deja la secretaría general del PSOE, renuncia a la presidencia de la Internacional Socialista y anuncia que no recogerá el acta de diputado.",
+    "Vox declara que no entra todavía en hipótesis ni fórmulas de investidura y pide respetar los tiempos; no se acredita un acuerdo PP–Vox.",
+    "Las Cortes elegidas se reunirán el 23 de diciembre a las 10:00; se separan transición institucional, dirección partidaria y futura investidura.",
+    "El escrutinio de Interior continúa siendo provisional: el voto CERA, las reclamaciones y las correcciones pertenecen al escrutinio general."
   ],
   "path": [
     {
@@ -400,9 +400,9 @@
     "daily_observations": []
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-055; pendiente IH.",
-    "summary": "El recuento provisional disponible antes de las 09:30 reparte 132 escaños al PP, 116 al PSOE y 52 a Vox. Con los 2 de UPN, la suma llega a 186; todavía faltan el voto exterior y el escrutinio definitivo.",
-    "validation": "Interpretación y codificación D-055 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-056; pendiente IH.",
+    "summary": "Pedro Sánchez continúa como presidente en funciones tras el cese formal ligado a las elecciones. También deja la secretaría general del PSOE y no recogerá su acta. Vox no adelantó una fórmula de investidura: todavía no hay un acuerdo de gobierno acreditado y el resultado sigue siendo provisional.",
+    "validation": "Interpretación y codificación D-056 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -414,65 +414,4 @@
   },
   "demoscopy": {
     "quantitative_references": 9,
-    "historical_studies": 33,
-    "new_quantitative_observations": 0,
-    "pending_primary_records": [
-      "Celeste Tel / Onda Cero 2026-11-06",
-      "F-D020-07"
-    ],
-    "pending_record_scope": "Celeste Tel nacional y Senado; excluidos de la serie hasta completar ficha",
-    "new_government_preference_publications": 0,
-    "existing_study_document_extensions": 0
-  },
-  "human_validation": "Interpretación y codificación D-055 pendientes de validación humana",
-  "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
-  "rectification": "REG-RECT-29N-20261016-001",
-  "human_validation_record": null,
-  "qualitative_signals": [
-    {
-      "id": "D055-F01",
-      "tipo": "Confirmatoria",
-      "tema": "El escrutinio provisional alcanza el 99,99 % y la participación el 79,52 %",
-      "alcance": "La actualización oficial de las 03:12, disponible antes del corte, sitúa el escrutinio provisional en el 99,99 % y la participación en el 79,52 %. Son datos sin voto exterior y todavía no definitivos.",
-      "fuentes": [
-        "interior_resultados_portal",
-        "rtve_resultados_29n",
-        "infoelectoral_resultados"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D055-F02",
-      "tipo": "Vigilancia",
-      "tema": "PP obtiene 132 escaños y Vox 52; la suma aritmética con UPN alcanza 186",
-      "alcance": "El recuento provisional atribuye 132 escaños al PP, 52 a Vox y 2 a UPN. La suma aritmética es 186, diez por encima de la mayoría absoluta, pero el dato electoral no acredita por sí mismo un acuerdo de gobierno.",
-      "fuentes": [
-        "interior_resultados_portal",
-        "rtve_resultados_29n"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D055-F03",
-      "tipo": "Confirmatoria",
-      "tema": "La representación de la izquierda queda distribuida entre varias candidaturas",
-      "alcance": "El escrutinio provisional asigna 116 escaños al PSOE, 10 a Frente Amplio, 11 a ERC, 7 a EH Bildu, 4 a Adelante Andalucía, 3 a Compromís-EUPV-Podem-ERPV y 3 al BNG. La pluralidad se registra como fragmentación documental, no como juicio estratégico.",
-      "fuentes": [
-        "interior_resultados_portal",
-        "rtve_resultados_29n"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D055-F04",
-      "tipo": "Vigilancia",
-      "tema": "La representación territorial sigue siendo plural, pero no determina la mayoría aritmética principal",
-      "alcance": "Junts obtiene 5 escaños, PNV 3, CC 2, además de ERC, EH Bildu y BNG. La representación territorial continúa presente; con la aritmética provisional publicada, su función de bisagra queda en atención contextual y no se infiere compatibilidad programática.",
-      "fuentes": [
-        "interior_resultados_portal",
-        "rtve_resultados_29n"
-      ],
-      "validacion": "pendiente_IH"
-    }
-  ]
-}
+    "historical_stu
