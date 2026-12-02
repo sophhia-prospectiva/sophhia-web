@@ -19,7 +19,7 @@
   "micmac_modificada": false,
   "validacion": "Interpretación y codificación D-057 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "publicada_pendiente_verificacion",
+  "estado_publicacion": "publicada_verificada",
   "resumen": "El PP presentó el 1 de diciembre su objetivo de formar un Gobierno estable y una guía postelectoral que incluye vivienda, salarios y alivio fiscal. No acreditó un acuerdo con Vox ni una fórmula de investidura. El escrutinio general no comenzará hasta el 4 de diciembre y el Gobierno continúa en funciones.",
   "resumen_ciudadana": "El PP dice que trabajará por un Gobierno estable y enumera prioridades como vivienda, salarios y alivio fiscal. Aún no se ha acreditado un acuerdo con Vox ni una fórmula de investidura. Los resultados siguen siendo provisionales y el Gobierno continúa en funciones.",
   "senal_principal": "El PP fija el objetivo de un Gobierno estable y abre la agenda postelectoral sin fórmula de investidura acreditada",
@@ -192,5 +192,23 @@
     "Comprobar a partir del 4 de diciembre el inicio y la evolución del escrutinio general sólo mediante fuentes oficiales.",
     "Vigilar si PP y Vox hacen pública una fórmula de apoyo, coalición, abstención o negociación programática.",
     "Mantener separadas las posiciones partidarias, los acuerdos acreditados y las decisiones institucionales efectivas."
-  ]
+  ],
+  "verificacion_publicacion": {
+    "estado": "verificada_canonica",
+    "commit_publicacion": "44c658b3727696376a00ae34df880f649200e48b",
+    "workflow_run_id": null,
+    "workflow_conclusion": "no_expuesto_por_conexion; despliegue verificado por bytes canónicos",
+    "verificada_el": "2026-12-02T09:58:40+01:00",
+    "urls": {
+      "basica": "https://sophhia.com/sophhia-29n/",
+      "ciudadana": "https://sophhia.com/sophhia-29n/ciudadana/",
+      "diario_basico": "https://sophhia.com/sophhia-29n/diario/2026-12-02.html",
+      "diario_ciudadano": "https://sophhia.com/sophhia-29n/ciudadana/diario/2026-12-02.html"
+    },
+    "landing_sha256": {
+      "basica": "71172aa208779548202862d13a9583ac819bb94b7f4ea57cdce9e808eaac23a7",
+      "ciudadana": "52bec91eabf0fc5032ab75d78f005d0042758b11faea642083be25ebe910ac9f"
+    },
+    "integridad": "HTTP 200, text/html UTF-8 y bytes canónicos idénticos a las copias locales validadas; cinco grupos gráficos, 57 entradas, ambas bitácoras embebidas y datos D-057 comprobados."
+  }
 }
