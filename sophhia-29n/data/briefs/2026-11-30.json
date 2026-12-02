@@ -213,10 +213,6 @@
       "basica": "79d02d9cbe70b053de48b25d5d84eecd641b6c27c746aa968b79e0b2484dd5a8",
       "ciudadana": "c7e6749cec6a69e2cf20289b0389b723702af481499ec4e9fd83e22953f9d33c"
     },
-    "integridad": "HTTP 200, text/html UTF-8 y bytes canónicos idénticos a las copias locales validadas; cinco grupos gráficos, 55 entradas y datos D-055 comprobados.",
-    "portada_privada": {
-      "html": "https://chatgpt.com/library?file_id=libfile_fde3_f-cc4369e9484081918d628d3d63ca4875_be6693f9711c819194d3cdf6c250a86f&account_id=personal",
-      "pdf": "https://chatgpt.com/library?file_id=libfile_fde3_f-d0dcfebb132481919376eaf1a0ad2efb_be6693f9711c819194d3cdf6c250a86f&account_id=personal"
-    }
+    "integridad": "HTTP 200, text/html UTF-8 y bytes canónicos idénticos a las copias locales validadas; cinco grupos gráficos, 55 entradas y datos D-055 comprobados."
   }
 }

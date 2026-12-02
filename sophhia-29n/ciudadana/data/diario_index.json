@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-01",
+  "ultima_actualizacion": "2026-12-02",
   "entradas": [
+    {
+      "codigo": "D-057",
+      "fecha": "2026-12-02",
+      "titulo": "El PP anuncia que buscará un Gobierno estable, pero todavía no hay fórmula de investidura acreditada",
+      "url": "diario/2026-12-02.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-056",
       "fecha": "2026-12-01",

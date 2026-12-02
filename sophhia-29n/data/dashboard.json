@@ -1,25 +1,25 @@
 {
-  "version": "v0.76-D056",
-  "updated": "2026-12-01",
+  "version": "v0.77-D057",
+  "updated": "2026-12-02",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 1 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 2 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-056",
+  "current_entry": "D-057",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-056 publicada y verificada canónicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-057 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "No existe al corte un acuerdo de investidura acreditado ni una fórmula de relación PP–Vox confirmada.",
-  "watch_variable": "Fragmentación izquierda; Relación PP‑Vox; Participación",
+  "main_uncertainty": "El objetivo de Gobierno estable no acredita acuerdo, apoyo, abstención ni entrada de Vox en el Ejecutivo.",
+  "watch_variable": "Vivienda; Inflación/coste de vida; Relación PP‑Vox",
   "social_axis": "Coordinación electoral, composición de Gobierno y compatibilidad programática bajo seguimiento documental.",
   "current_bullets": [
-    "El BOE formaliza el cese del presidente como consecuencia de las elecciones y su continuidad en funciones hasta que tome posesión el nuevo presidente.",
-    "Pedro Sánchez deja la secretaría general del PSOE, renuncia a la presidencia de la Internacional Socialista y anuncia que no recogerá el acta de diputado.",
-    "Vox declara que no entra todavía en hipótesis ni fórmulas de investidura y pide respetar los tiempos; no se acredita un acuerdo PP–Vox.",
-    "Las Cortes elegidas se reunirán el 23 de diciembre a las 10:00; se separan transición institucional, dirección partidaria y futura investidura.",
-    "El escrutinio de Interior continúa siendo provisional: el voto CERA, las reclamaciones y las correcciones pertenecen al escrutinio general."
+    "El PP convierte la victoria electoral en un objetivo explícito de Gobierno estable, sin concretar todavía apoyos ni fórmula parlamentaria.",
+    "La vivienda y el alivio fiscal entran en su guía postelectoral; se registran como prioridades declaradas, no como políticas aprobadas.",
+    "La relación PP–Vox recibe seguimiento explícito por la aritmética y el objetivo de gobierno, pero la ausencia de un acuerdo se mantiene como reserva central.",
+    "El calendario oficial confirma que el escrutinio general comenzará el 4 de diciembre; los resultados disponibles siguen siendo provisionales.",
+    "La ventana semanal pasa a 26 de noviembre–2 de diciembre sin interpolar ni arrastrar valores."
   ],
   "path": [
     {
@@ -284,6 +284,13 @@
       "title": "El escrutinio provisional dibuja una mayoría aritmética PP–Vox–UPN, aún sin valor definitivo",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-057",
+      "date": "2026-12-02",
+      "title": "El PP fija el objetivo de un Gobierno estable y abre la agenda postelectoral sin fórmula de investidura acreditada",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -331,7 +338,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-055; pendiente IH.",
+    "mode": "Jornada ordinaria D-057; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -339,20 +346,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.75-D055",
-    "cutoff": "2026-11-30",
-    "last_numeric_date": "2026-11-30",
+    "version": "v0.77-D057",
+    "cutoff": "2026-12-02",
+    "last_numeric_date": "2026-12-02",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-055 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-057 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-11-30",
-      "blocks": "2026-11-30",
-      "variables": "2026-11-30",
-      "territorial": "2026-11-30",
-      "signals": "2026-11-30"
+      "scenarios": "2026-12-02",
+      "blocks": "2026-12-02",
+      "variables": "2026-12-02",
+      "territorial": "2026-12-02",
+      "signals": "2026-12-02"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -400,9 +407,9 @@
     "daily_observations": []
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-056; pendiente IH.",
-    "summary": "Antes del corte, el BOE declaró el cese de Pedro Sánchez como presidente tras las elecciones y su continuidad en funciones hasta la toma de posesión del nuevo presidente. El PSOE comunicó además su dimisión como secretario general y que no recogerá el acta; Vox evitó anticipar una fórmula de investidura. El resultado continúa siendo provisional.",
-    "validation": "Interpretación y codificación D-056 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-057; pendiente IH.",
+    "summary": "El PP presentó el 1 de diciembre su objetivo de formar un Gobierno estable y una guía postelectoral que incluye vivienda, salarios y alivio fiscal. No acreditó un acuerdo con Vox ni una fórmula de investidura. El escrutinio general no comenzará hasta el 4 de diciembre y el Gobierno continúa en funciones.",
+    "validation": "Interpretación y codificación D-057 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -424,49 +431,49 @@
     "new_government_preference_publications": 0,
     "existing_study_document_extensions": 0
   },
-  "human_validation": "Interpretación y codificación D-056 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-057 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D056-F01",
-      "tipo": "Confirmatoria",
-      "tema": "El Gobierno entra formalmente en funciones tras las elecciones",
-      "alcance": "El Real Decreto 1084/2026 declara el cese de Pedro Sánchez como presidente y establece que continuará en funciones hasta la toma de posesión del nuevo presidente.",
-      "fuentes": [
-        "boe_cese_presidente"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D056-F02",
-      "tipo": "Confirmatoria",
-      "tema": "Sánchez deja la dirección del PSOE y no recogerá su acta",
-      "alcance": "El PSOE comunica la renuncia de Sánchez a la secretaría general y a la presidencia de la Internacional Socialista, así como su decisión de no recoger el acta de diputado. Una gestora asumirá la dirección del partido.",
-      "fuentes": [
-        "psoe_dimision_sanchez"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D056-F03",
+      "id": "D057-F01",
       "tipo": "Vigilancia",
-      "tema": "Vox evita anticipar la fórmula de investidura",
-      "alcance": "Vox informa de que Abascal no entra todavía en hipótesis, escenarios ni fórmulas de investidura y pide respetar los tiempos. La declaración no acredita pacto, apoyo ni ruptura con el PP.",
+      "tema": "El PP formula como objetivo un Gobierno estable, pero no acredita todavía su fórmula parlamentaria",
+      "alcance": "En su Junta Directiva Nacional, Feijóo afirmó que el PP trabajará por un Gobierno estable y presentó una guía política para la siguiente etapa. El comunicado no identifica un acuerdo con Vox, una fecha de investidura ni una composición de Gobierno.",
       "fuentes": [
-        "vox_posicion_investidura"
+        "pp_gobierno_estable"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D056-F04",
+      "id": "D057-F02",
       "tipo": "Confirmatoria",
-      "tema": "La sesión constitutiva de las Cortes será el 23 de diciembre",
-      "alcance": "La guía institucional fija la reunión de las nuevas Cámaras para el 23 de diciembre a las 10:00. Hasta entonces se mantiene la continuidad institucional y no se infiere un calendario cerrado de investidura.",
+      "tema": "La vivienda entra en la guía postelectoral del PP",
+      "alcance": "El comunicado del PP sitúa la vivienda entre los principales objetivos, junto con salarios, alivio fiscal, pensiones, servicios públicos, inmigración, seguridad y política exterior. Son prioridades declaradas, no medidas aprobadas.",
       "fuentes": [
-        "moncloa_guia_29n",
-        "infoelectoral_resultados"
+        "pp_gobierno_estable"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D057-F03",
+      "tipo": "Confirmatoria",
+      "tema": "El escrutinio general aún no ha comenzado",
+      "alcance": "El calendario oficial sitúa el escrutinio general de las juntas provinciales entre el 4 y el 7 de diciembre y la proclamación de electos entre el 8 y el 16. Al corte de D-057 sigue siendo improcedente tratar el recuento de la noche electoral como definitivo.",
+      "fuentes": [
+        "interior_calendario_escrutinio",
+        "interior_resultados_definitivos"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D057-F04",
+      "tipo": "Confirmatoria",
+      "tema": "El Gobierno continúa en funciones",
+      "alcance": "El BOE declaró el cese de los miembros del Gobierno tras las elecciones y dispuso su continuidad en funciones hasta la toma de posesión del nuevo Gobierno. Esta situación institucional no acredita por sí sola una investidura.",
+      "fuentes": [
+        "boe_cese_gobierno"
       ],
       "validacion": "pendiente_IH"
     }
