@@ -8,7 +8,7 @@
   "current_entry": "D-058",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-058 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-058 publicada y verificada canónicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
   "main_uncertainty": "La búsqueda de una fórmula no acredita que exista negociación formal, acuerdo, coalición, apoyo o abstención.",
@@ -494,5 +494,11 @@
       ],
       "validacion": "pendiente_IH"
     }
-  ]
+  ],
+  "publication_verification": {
+    "status": "verified",
+    "verified_at": "2026-12-03T10:00:32+01:00",
+    "editorial_commit": "3fa36c2185504caa661ddcdb5a527249a0b60ed8",
+    "canonical_bytes_match": true
+  }
 }

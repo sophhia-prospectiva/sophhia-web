@@ -19,7 +19,7 @@
   "micmac_modificada": false,
   "validacion": "Interpretación y codificación D-058 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "publicada_pendiente_verificacion",
+  "estado_publicacion": "publicada_verificada",
   "resumen": "El PP afirma que PP y Vox deben buscar una fórmula para poner en marcha el encargo electoral y reclama discreción. También concreta propuestas sobre vivienda. VOX vincula en Cataluña su resultado del 29-N con inmigración y vivienda. No hay acuerdo de investidura acreditado y el escrutinio general aún no ha comenzado.",
   "resumen_ciudadana": "El PP dice que PP y Vox deben buscar una fórmula de Gobierno y pide discreción, pero todavía no hay acuerdo acreditado. La vivienda gana detalle programático y VOX fija posiciones en Cataluña. Los resultados siguen siendo provisionales.",
   "senal_principal": "El PP sitúa en PP y Vox la búsqueda de una fórmula de Gobierno, todavía sin acuerdo acreditado",
@@ -213,5 +213,15 @@
     "Comprobar desde el 4 de diciembre el inicio y la evolución del escrutinio general sólo mediante fuentes oficiales.",
     "Vigilar si PP y Vox publican una fórmula concreta de coalición, apoyo, abstención o negociación programática.",
     "Mantener separadas las posiciones territoriales, los acuerdos acreditados y las decisiones institucionales efectivas."
-  ]
+  ],
+  "verificacion_publicacion": {
+    "estado": "publicada_verificada",
+    "verificada_en": "2026-12-03T10:00:32+01:00",
+    "commit_editorial": "3fa36c2185504caa661ddcdb5a527249a0b60ed8",
+    "canonicas": [
+      "https://sophhia.com/sophhia-29n/",
+      "https://sophhia.com/sophhia-29n/ciudadana/"
+    ],
+    "control": "HTTP 200, text/html, UTF-8 estricto y coincidencia exacta de bytes con las copias validadas; diarios, bitácoras y series D-058 comprobados."
+  }
 }
