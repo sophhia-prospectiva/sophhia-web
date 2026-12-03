@@ -9,34 +9,45 @@
     "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
   ],
   "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
-  "codigo": "D-057",
-  "fecha": "2026-12-02",
-  "fecha_legible": "2 de diciembre de 2026",
+  "codigo": "D-058",
+  "fecha": "2026-12-03",
+  "fecha_legible": "3 de diciembre de 2026",
   "hora_corte": "09:30",
   "timezone": "Europe/Madrid",
-  "titulo": "El PP fija el objetivo de un Gobierno estable y abre la agenda postelectoral sin fórmula de investidura acreditada",
+  "titulo": "El PP sitúa en PP y Vox la búsqueda de una fórmula de Gobierno, todavía sin acuerdo acreditado",
   "recalibracion": false,
   "micmac_modificada": false,
-  "validacion": "Interpretación y codificación D-057 pendientes de validación humana",
+  "validacion": "Interpretación y codificación D-058 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "publicada_verificada",
-  "resumen": "El PP presentó el 1 de diciembre su objetivo de formar un Gobierno estable y una guía postelectoral que incluye vivienda, salarios y alivio fiscal. No acreditó un acuerdo con Vox ni una fórmula de investidura. El escrutinio general no comenzará hasta el 4 de diciembre y el Gobierno continúa en funciones.",
-  "resumen_ciudadana": "El PP dice que trabajará por un Gobierno estable y enumera prioridades como vivienda, salarios y alivio fiscal. Aún no se ha acreditado un acuerdo con Vox ni una fórmula de investidura. Los resultados siguen siendo provisionales y el Gobierno continúa en funciones.",
-  "senal_principal": "El PP fija el objetivo de un Gobierno estable y abre la agenda postelectoral sin fórmula de investidura acreditada",
-  "variable_vigilancia": "Vivienda=2; Inflación/coste de vida=1; Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=2; Participación=null (ausencia revisada); Bloqueo=null (ausencia revisada).",
+  "estado_publicacion": "publicada_pendiente_verificacion",
+  "resumen": "El PP afirma que PP y Vox deben buscar una fórmula para poner en marcha el encargo electoral y reclama discreción. También concreta propuestas sobre vivienda. VOX vincula en Cataluña su resultado del 29-N con inmigración y vivienda. No hay acuerdo de investidura acreditado y el escrutinio general aún no ha comenzado.",
+  "resumen_ciudadana": "El PP dice que PP y Vox deben buscar una fórmula de Gobierno y pide discreción, pero todavía no hay acuerdo acreditado. La vivienda gana detalle programático y VOX fija posiciones en Cataluña. Los resultados siguen siendo provisionales.",
+  "senal_principal": "El PP sitúa en PP y Vox la búsqueda de una fórmula de Gobierno, todavía sin acuerdo acreditado",
+  "variable_vigilancia": "Vivienda=2; Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=null (ausencia revisada).",
   "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=null (ausencia revisada); Agendas territoriales complementarias=null (ausencia revisada).",
-  "decision": "D-057 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
-  "url": "diario/2026-12-02.html",
+  "decision": "D-058 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-12-03.html",
   "fuentes_temporales": [
     {
-      "id": "pp_gobierno_estable",
+      "id": "pp_busqueda_formula",
       "medio": "Partido Popular",
-      "titulo": "Feijóo promete trabajar por un Gobierno estable y pide lealtad al Ejecutivo en funciones",
-      "url": "https://www.pp.es/actualidad/articulos/feijoo-promete-trabajar-por-un-gobierno-estable-tras-el-mensaje-claro-rotundo-e-inequivoco-de-las-urnas-y-pide-lealtad-al-ejecutivo-en-funciones/",
-      "fecha_publicacion": "2026-12-01",
-      "fecha_consulta_real": "2026-12-02",
-      "evidencia_temporal": "Comunicado oficial del PP fechado el 1 de diciembre, íntegramente anterior al corte de D-057. Expresa el objetivo de formar un Gobierno estable y una guía programática que incluye vivienda, salarios, fiscalidad e integridad territorial.",
-      "reserva_temporal": "Es una posición partidaria. No acredita acuerdo de investidura, apoyo de Vox, composición de Gobierno ni ejecución de las medidas.",
+      "titulo": "Gamarra anuncia una nueva etapa y pide discreción para conformar el próximo Gobierno",
+      "url": "https://www.pp.es/actualidad/articulos/gamarra-anuncia-que-con-feijoo-empieza-la-etapa-de-la-decencia-de-la-convivencia-y-de-que-las-cosas-vuelvan-a-funcionar/",
+      "fecha_publicacion": "2026-12-02",
+      "fecha_consulta_real": "2026-12-03",
+      "evidencia_temporal": "Comunicado oficial del PP fechado el 2 de diciembre, día completo anterior al corte de D-058. Afirma que PP y Vox deben buscar una fórmula para poner en marcha el encargo electoral y reclama discreción y responsabilidad.",
+      "reserva_temporal": "Es una posición partidaria. No acredita que exista negociación formal, acuerdo, coalición, apoyo, abstención, calendario de investidura ni composición del Gobierno.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "vox_cataluna_29n",
+      "medio": "VOX",
+      "titulo": "VOX reivindica en Cataluña sus resultados del 29-N y confronta políticas de inmigración y vivienda",
+      "url": "https://www.voxespana.es/actualidad/vox-acusa-a-illa-de-convertir-cataluna-en-el-laboratorio-de-las-fronteras-abiertas-y-reivindica-los-resultados-del-29n-20261202?provincia=barcelona-lerida-tarragona",
+      "fecha_publicacion": "2026-12-02",
+      "fecha_consulta_real": "2026-12-03",
+      "evidencia_temporal": "Comunicado oficial de VOX fechado el 2 de diciembre, día completo anterior al corte. Registra posiciones sobre inmigración y políticas de vivienda en Cataluña.",
+      "reserva_temporal": "No es una propuesta conjunta con el PP ni una fórmula de investidura. No permite codificar por sí sola veto, bisagra o compatibilidad territorial.",
       "admitida_como_hecho_al_corte": true
     },
     {
@@ -45,7 +56,7 @@
       "titulo": "Calendario electoral de las elecciones generales del 29-N",
       "url": "https://infoelectoral.interior.gob.es/export/sites/default/pdf/procesos_electorales/Elecciones-Generales-29-N/Triptico.pdf",
       "fecha_publicacion": "2026-10-06",
-      "fecha_consulta_real": "2026-12-02",
+      "fecha_consulta_real": "2026-12-03",
       "evidencia_temporal": "Documento oficial disponible antes del corte: el escrutinio general por las juntas provinciales está previsto del 4 al 7 de diciembre y la proclamación de electos entre el 8 y el 16.",
       "reserva_temporal": "El calendario no prueba que los trámites hayan comenzado ni convierte el recuento provisional en resultado definitivo.",
       "admitida_como_hecho_al_corte": true
@@ -56,9 +67,9 @@
       "titulo": "Resultados electorales: diferencia entre provisionales y definitivos",
       "url": "https://infoelectoral.interior.gob.es/es/proceso-electoral/preguntas-frecuentes/resultados-electorales/index.html",
       "fecha_publicacion": "2026-11-30",
-      "fecha_consulta_real": "2026-12-02",
+      "fecha_consulta_real": "2026-12-03",
       "evidencia_temporal": "Explicación institucional disponible antes del corte: los resultados definitivos incorporan CERA, reclamaciones y correcciones del escrutinio general.",
-      "reserva_temporal": "No añade votos ni escaños a D-057 y obliga a mantener como provisional la aritmética difundida la noche electoral.",
+      "reserva_temporal": "No añade votos ni escaños a D-058 y obliga a mantener como provisional la aritmética difundida la noche electoral.",
       "admitida_como_hecho_al_corte": true
     },
     {
@@ -67,25 +78,25 @@
       "titulo": "Real Decreto 1085/2026, por el que se declara el cese de los miembros del Gobierno",
       "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-25186&lang=es",
       "fecha_publicacion": "2026-12-01",
-      "fecha_consulta_real": "2026-12-02",
-      "evidencia_temporal": "Disposición oficial publicada el 1 de diciembre y disponible antes del corte; declara el cese de los miembros del Gobierno, que continúan en funciones hasta la toma de posesión del nuevo Gobierno.",
+      "fecha_consulta_real": "2026-12-03",
+      "evidencia_temporal": "Disposición oficial publicada antes del corte; declara el cese de los miembros del Gobierno, que continúan en funciones hasta la toma de posesión del nuevo Gobierno.",
       "reserva_temporal": "La continuidad en funciones no anticipa candidato, apoyos parlamentarios, fecha de investidura ni composición del siguiente Gobierno.",
       "admitida_como_hecho_al_corte": true
     }
   ],
-  "sync_version": "2026-12-02-D057",
+  "sync_version": "2026-12-03-D058",
   "ventana_novedades": {
-    "desde_exclusivo": "2026-12-01T09:30:00+01:00",
-    "hasta_inclusivo": "2026-12-02T09:30:00+01:00",
+    "desde_exclusivo": "2026-12-02T09:30:00+01:00",
+    "hasta_inclusivo": "2026-12-03T09:30:00+01:00",
     "timezone": "Europe/Madrid"
   },
   "anterior": {
-    "codigo": "D-056",
-    "fecha": "2026-12-01",
-    "fecha_legible": "1 de diciembre de 2026",
-    "titulo": "La salida de Sánchez abre una transición institucional y orgánica, mientras la investidura sigue sin fórmula acreditada",
-    "url": "diario/2026-12-01.html",
-    "estado": "Interpretación y codificación D-056 pendientes de validación humana"
+    "codigo": "D-057",
+    "fecha": "2026-12-02",
+    "fecha_legible": "2 de diciembre de 2026",
+    "titulo": "El PP fija el objetivo de un Gobierno estable y abre la agenda postelectoral sin fórmula de investidura acreditada",
+    "url": "diario/2026-12-02.html",
+    "estado": "Interpretación y codificación D-057 pendientes de validación humana"
   },
   "demoscopia": {
     "estudios_de_voto_incorporados_hoy": 0,
@@ -103,8 +114,8 @@
       "Sondeos internos citados sin ficha técnica pública completa"
     ],
     "modelos_secundarios_revisados": [],
-    "fecha_revision": "2026-12-02",
-    "hora_revision": "09:44:30 CET",
+    "fecha_revision": "2026-12-03",
+    "hora_revision": "09:52:30 CET",
     "nuevas_encuestas_nacionales_admitidas": 0,
     "exclusiones": [
       "Ikerfel · País Vasco · ámbito territorial",
@@ -114,45 +125,55 @@
   "codificacion": {
     "metodo": "REG-SERIES-29N-001",
     "version_regla": "1.0",
-    "estado": "codificacion_D057_pendiente_IH",
-    "ultima_fecha_codificada": "2026-12-02",
+    "estado": "codificacion_D058_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-03",
     "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. Sin recalibración."
   },
-  "corte_iso": "2026-12-02T09:30:00+01:00",
+  "corte_iso": "2026-12-03T09:30:00+01:00",
   "zona_corte": "CET",
   "cambios": [
-    "El PP convierte la victoria electoral en un objetivo explícito de Gobierno estable, sin concretar todavía apoyos ni fórmula parlamentaria.",
-    "La vivienda y el alivio fiscal entran en su guía postelectoral; se registran como prioridades declaradas, no como políticas aprobadas.",
-    "La relación PP–Vox recibe seguimiento explícito por la aritmética y el objetivo de gobierno, pero la ausencia de un acuerdo se mantiene como reserva central.",
-    "El calendario oficial confirma que el escrutinio general comenzará el 4 de diciembre; los resultados disponibles siguen siendo provisionales.",
-    "La ventana semanal pasa a 26 de noviembre–2 de diciembre sin interpolar ni arrastrar valores."
+    "El PP pasa de enunciar un Gobierno estable a atribuir expresamente a PP y Vox la búsqueda de una fórmula, sin acreditar que la negociación haya comenzado.",
+    "La vivienda recibe propuestas partidarias más concretas: ley del suelo y ley contra la ocupación, aún no aprobadas.",
+    "VOX conecta su resultado del 29-N en Cataluña con posiciones sobre inmigración y vivienda; no constituye una agenda conjunta de investidura.",
+    "El escrutinio general sigue pendiente hasta el 4 de diciembre y los resultados conservan carácter provisional.",
+    "La ventana semanal pasa a 27 de noviembre–3 de diciembre sin interpolar ni arrastrar valores."
   ],
   "senales": [
     {
-      "id": "D057-F01",
+      "id": "D058-F01",
       "tipo": "Vigilancia",
-      "tema": "El PP formula como objetivo un Gobierno estable, pero no acredita todavía su fórmula parlamentaria",
-      "alcance": "En su Junta Directiva Nacional, Feijóo afirmó que el PP trabajará por un Gobierno estable y presentó una guía política para la siguiente etapa. El comunicado no identifica un acuerdo con Vox, una fecha de investidura ni una composición de Gobierno.",
+      "tema": "El PP atribuye a PP y Vox la búsqueda de una fórmula de Gobierno, aún sin acuerdo acreditado",
+      "alcance": "Cuca Gamarra afirma que los dos partidos que han recibido el encargo electoral deben buscar la fórmula para ponerlo en marcha y reclama discreción y responsabilidad. El comunicado no identifica una negociación formal, un acuerdo ni una composición de Gobierno.",
       "fuentes": [
-        "pp_gobierno_estable"
+        "pp_busqueda_formula"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D057-F02",
+      "id": "D058-F02",
       "tipo": "Confirmatoria",
-      "tema": "La vivienda entra en la guía postelectoral del PP",
-      "alcance": "El comunicado del PP sitúa la vivienda entre los principales objetivos, junto con salarios, alivio fiscal, pensiones, servicios públicos, inmigración, seguridad y política exterior. Son prioridades declaradas, no medidas aprobadas.",
+      "tema": "La vivienda pasa de prioridad general a propuestas anunciadas por el PP",
+      "alcance": "Gamarra sitúa la vivienda como prioridad y anuncia una nueva ley del suelo y una ley contra la ocupación. Son propuestas partidarias todavía no aprobadas ni incorporadas a un acuerdo de Gobierno.",
       "fuentes": [
-        "pp_gobierno_estable"
+        "pp_busqueda_formula"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D057-F03",
+      "id": "D058-F03",
       "tipo": "Confirmatoria",
-      "tema": "El escrutinio general aún no ha comenzado",
-      "alcance": "El calendario oficial sitúa el escrutinio general de las juntas provinciales entre el 4 y el 7 de diciembre y la proclamación de electos entre el 8 y el 16. Al corte de D-057 sigue siendo improcedente tratar el recuento de la noche electoral como definitivo.",
+      "tema": "VOX vincula el resultado del 29-N en Cataluña con inmigración y vivienda",
+      "alcance": "VOX reivindica su resultado electoral en Cataluña y confronta las políticas del Govern sobre inmigración y vivienda. La posición no acredita una agenda conjunta con el PP ni una negociación territorial de investidura.",
+      "fuentes": [
+        "vox_cataluna_29n"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D058-F04",
+      "tipo": "Confirmatoria",
+      "tema": "El escrutinio general sigue pendiente de comenzar",
+      "alcance": "El calendario oficial sitúa el escrutinio general de las juntas provinciales entre el 4 y el 7 de diciembre. Al corte de D-058 sigue siendo improcedente tratar el recuento de la noche electoral como definitivo.",
       "fuentes": [
         "interior_calendario_escrutinio",
         "interior_resultados_definitivos"
@@ -160,10 +181,10 @@
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D057-F04",
+      "id": "D058-F05",
       "tipo": "Confirmatoria",
       "tema": "El Gobierno continúa en funciones",
-      "alcance": "El BOE declaró el cese de los miembros del Gobierno tras las elecciones y dispuso su continuidad en funciones hasta la toma de posesión del nuevo Gobierno. Esta situación institucional no acredita por sí sola una investidura.",
+      "alcance": "El BOE dispone la continuidad del Gobierno en funciones hasta la toma de posesión del nuevo Gobierno. Esta situación institucional no acredita por sí sola una investidura.",
       "fuentes": [
         "boe_cese_gobierno"
       ],
@@ -171,10 +192,10 @@
     }
   ],
   "escenarios_lectura_documental": {
-    "id": "D-057-CTX",
+    "id": "D-058-CTX",
     "type": "context",
     "origin": "D-040",
-    "text": "Se mantiene expresamente la lectura documental heredada de D-040: G1/G2/G4/G5 = 2/2/3/1. El objetivo declarado de un Gobierno estable no constituye una probabilidad SOPHHIA ni acredita una fórmula concreta. A-000, MICMAC, parámetros y DEC-IH permanecen intactos.",
+    "text": "Se mantiene expresamente la lectura documental heredada de D-040: G1/G2/G4/G5 = 2/2/3/1. La búsqueda declarada de una fórmula PP–Vox eleva la atención documental, pero no constituye una probabilidad SOPHHIA ni acredita una fórmula concreta. A-000, MICMAC, parámetros y DEC-IH permanecen intactos.",
     "scenario_levels": {
       "G1 · PP‑Vox coalición": 2,
       "G2 · PP apoyo Vox": 2,
@@ -182,33 +203,15 @@
       "G5 · Bloqueo/repetición": 1
     }
   },
-  "dimension_territorial": "La defensa de la integridad territorial aparece en la guía del PP como prioridad general, pero no hay al corte una negociación territorial nueva que permita codificar agenda catalana o vasca, veto/bisagra, compatibilidad programática-territorial o agendas complementarias. Todos esos valores permanecen null justificado.",
+  "dimension_territorial": "VOX introduce una posición territorial explícita en Cataluña sobre inmigración y vivienda, pero no formula una demanda nacionalista catalana ni una condición de bisagra para la investidura. Agenda catalana, vasca, veto/bisagra, compatibilidad programática-territorial y agendas complementarias permanecen null justificado.",
   "incertidumbres": [
-    "El objetivo de Gobierno estable no acredita acuerdo, apoyo, abstención ni entrada de Vox en el Ejecutivo.",
-    "Las prioridades declaradas no son políticas aprobadas ni compromisos de un Gobierno ya constituido.",
+    "La búsqueda de una fórmula no acredita que exista negociación formal, acuerdo, coalición, apoyo o abstención.",
+    "Las propuestas de vivienda son partidarias; no son políticas aprobadas ni compromisos de un Gobierno constituido.",
     "El escrutinio general aún no ha comenzado; los resultados y la aritmética parlamentaria conservan carácter provisional."
   ],
   "proximas_comprobaciones": [
-    "Comprobar a partir del 4 de diciembre el inicio y la evolución del escrutinio general sólo mediante fuentes oficiales.",
-    "Vigilar si PP y Vox hacen pública una fórmula de apoyo, coalición, abstención o negociación programática.",
-    "Mantener separadas las posiciones partidarias, los acuerdos acreditados y las decisiones institucionales efectivas."
-  ],
-  "verificacion_publicacion": {
-    "estado": "verificada_canonica",
-    "commit_publicacion": "44c658b3727696376a00ae34df880f649200e48b",
-    "workflow_run_id": null,
-    "workflow_conclusion": "no_expuesto_por_conexion; despliegue verificado por bytes canónicos",
-    "verificada_el": "2026-12-02T09:58:40+01:00",
-    "urls": {
-      "basica": "https://sophhia.com/sophhia-29n/",
-      "ciudadana": "https://sophhia.com/sophhia-29n/ciudadana/",
-      "diario_basico": "https://sophhia.com/sophhia-29n/diario/2026-12-02.html",
-      "diario_ciudadano": "https://sophhia.com/sophhia-29n/ciudadana/diario/2026-12-02.html"
-    },
-    "landing_sha256": {
-      "basica": "71172aa208779548202862d13a9583ac819bb94b7f4ea57cdce9e808eaac23a7",
-      "ciudadana": "52bec91eabf0fc5032ab75d78f005d0042758b11faea642083be25ebe910ac9f"
-    },
-    "integridad": "HTTP 200, text/html UTF-8 y bytes canónicos idénticos a las copias locales validadas; cinco grupos gráficos, 57 entradas, ambas bitácoras embebidas y datos D-057 comprobados."
-  }
+    "Comprobar desde el 4 de diciembre el inicio y la evolución del escrutinio general sólo mediante fuentes oficiales.",
+    "Vigilar si PP y Vox publican una fórmula concreta de coalición, apoyo, abstención o negociación programática.",
+    "Mantener separadas las posiciones territoriales, los acuerdos acreditados y las decisiones institucionales efectivas."
+  ]
 }
