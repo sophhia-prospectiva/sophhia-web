@@ -1,7 +1,15 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-03",
+  "ultima_actualizacion": "2026-12-04",
   "entradas": [
+    {
+      "codigo": "D-059",
+      "fecha": "2026-12-04",
+      "titulo": "PP y Vox abren una negociación programática mediante un equipo reducido, todavía sin acuerdo acreditado",
+      "url": "diario/2026-12-04.html",
+      "estado": "pendiente_IH",
+      "decision": null
+    },
     {
       "codigo": "D-058",
       "fecha": "2026-12-03",

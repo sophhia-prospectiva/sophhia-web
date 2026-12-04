@@ -1,25 +1,25 @@
 {
-  "version": "v0.78-D058",
-  "updated": "2026-12-03",
+  "version": "v0.79-D059",
+  "updated": "2026-12-04",
   "title": "Dashboard SOPHHIA 29-N",
   "subtitle": "Corte 3 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-058",
+  "current_entry": "D-059",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-058 publicada y verificada canónicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-059 preparada; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "La búsqueda de una fórmula no acredita que exista negociación formal, acuerdo, coalición, apoyo o abstención.",
-  "watch_variable": "Vivienda; Relación PP‑Vox",
+  "main_uncertainty": "El equipo negociador no acredita acuerdo, coalición, apoyo externo, abstención, ministerios ni calendario de investidura.",
+  "watch_variable": "Relación PP‑Vox",
   "social_axis": "Coordinación electoral, composición de Gobierno y compatibilidad programática bajo seguimiento documental.",
   "current_bullets": [
-    "El PP pasa de enunciar un Gobierno estable a atribuir expresamente a PP y Vox la búsqueda de una fórmula, sin acreditar que la negociación haya comenzado.",
-    "La vivienda recibe propuestas partidarias más concretas: ley del suelo y ley contra la ocupación, aún no aprobadas.",
-    "VOX conecta su resultado del 29-N en Cataluña con posiciones sobre inmigración y vivienda; no constituye una agenda conjunta de investidura.",
-    "El escrutinio general sigue pendiente hasta el 4 de diciembre y los resultados conservan carácter provisional.",
-    "La ventana semanal pasa a 27 de noviembre–3 de diciembre sin interpolar ni arrastrar valores."
+    "La expectativa de una fórmula PP–Vox pasa a una negociación formal con primera reunión y equipo reducido.",
+    "El trabajo anunciado es programático y discreto; no acredita coalición, apoyo externo, investidura, ministerios ni calendario cerrado.",
+    "La ventana oficial del escrutinio general comienza hoy, pero al corte no se incorpora una cifra oficial nueva.",
+    "No se incorpora encuesta nacional nueva ni se altera la lectura documental de escenarios.",
+    "La ventana semanal pasa a 28 de noviembre–4 de diciembre sin interpolar ni arrastrar valores."
   ],
   "path": [
     {
@@ -218,86 +218,93 @@
     {
       "id": "D-046",
       "date": "2026-11-21",
-      "title": "PP y PSOE se acercan en 40dB y se amplía el plazo del voto por correo",
+      "title": "40dB estrecha la distancia PP–PSOE mientras el calendario electoral entra en fase operativa",
       "recalibration": "No",
       "retrospective": false
     },
     {
       "id": "D-047",
       "date": "2026-11-22",
-      "title": "Dos encuestas dibujan distancias distintas entre PP y PSOE",
+      "title": "40dB acerca PP y PSOE mientras ElectoPanel mantiene una brecha mayor",
       "recalibration": "No",
       "retrospective": false
     },
     {
       "id": "D-048",
       "date": "2026-11-23",
-      "title": "40dB sitúa a PP y PSOE a nueve décimas y mantiene mayoría de derechas",
+      "title": "40dB estrecha la primera plaza y mantiene mayoría PP–Vox",
       "recalibration": "No",
       "retrospective": false
     },
     {
       "id": "D-049",
       "date": "2026-11-24",
-      "title": "Vivienda, territorio y pactos dominan el debate a ocho antes del 29-N",
+      "title": "El debate sitúa vivienda, territorio y pactos en el centro de la recta final",
       "recalibration": "No",
       "retrospective": false
     },
     {
       "id": "D-050",
       "date": "2026-11-25",
-      "title": "Voto por correo, garantías y campaña: el 29-N entra en sus últimos cuatro días",
+      "title": "El voto por correo y las garantías electorales dominan la cuenta atrás del 29-N",
       "recalibration": "No",
       "retrospective": false
     },
     {
       "id": "D-051",
       "date": "2026-11-26",
-      "title": "Voto por correo, garantías y debate: el 29-N entra en sus últimos tres días",
+      "title": "El cierre del voto por correo y las garantías marcan la víspera del debate a cuatro",
       "recalibration": "No",
       "retrospective": false
     },
     {
       "id": "D-052",
       "date": "2026-11-27",
-      "title": "El último debate muestra acuerdos y diferencias antes de que termine la campaña",
+      "title": "El debate a cuatro expone alianzas, distancias y discrepancias antes del cierre de campaña",
       "recalibration": "No",
       "retrospective": false
     },
     {
       "id": "D-053",
       "date": "2026-11-28",
-      "title": "Termina la campaña y la atención pasa a las garantías para votar mañana",
+      "title": "La jornada de reflexión desplaza la atención desde la campaña hacia las garantías de la votación",
       "recalibration": "No",
       "retrospective": false
     },
     {
       "id": "D-054",
       "date": "2026-11-29",
-      "title": "Comienza el horario de votación, todavía sin datos oficiales de participación",
+      "title": "La votación entra en su horario oficial sin datos todavía sobre mesas, participación ni resultados",
       "recalibration": "No",
       "retrospective": false
     },
     {
       "id": "D-055",
       "date": "2026-11-30",
-      "title": "El recuento provisional deja una mayoría de 186 escaños, todavía no definitiva",
+      "title": "El escrutinio provisional dibuja una mayoría aritmética PP–Vox–UPN, aún sin valor definitivo",
       "recalibration": "No",
       "retrospective": false
     },
     {
       "id": "D-057",
       "date": "2026-12-02",
-      "title": "El PP anuncia que buscará un Gobierno estable, pero todavía no hay fórmula de investidura acreditada",
+      "title": "El PP fija el objetivo de un Gobierno estable y abre la agenda postelectoral sin fórmula de investidura acreditada",
       "recalibration": "No",
       "retrospective": false
     },
     {
       "id": "D-058",
       "date": "2026-12-03",
-      "title": "PP y Vox deben buscar una fórmula de Gobierno, pero todavía no hay acuerdo acreditado",
+      "title": "El PP sitúa en PP y Vox la búsqueda de una fórmula de Gobierno, todavía sin acuerdo acreditado",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-059",
+      "date": "2026-12-04",
+      "title": "PP y Vox abren una negociación programática mediante un equipo reducido, todavía sin acuerdo acreditado",
+      "recalibration": "No",
+      "state": "pendiente IH"
     }
   ],
   "scenarios": [
@@ -345,7 +352,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-058; pendiente IH.",
+    "mode": "Jornada ordinaria D-059; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -353,20 +360,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.78-D058",
-    "cutoff": "2026-12-03",
-    "last_numeric_date": "2026-12-03",
+    "version": "v0.79-D059",
+    "cutoff": "2026-12-04",
+    "last_numeric_date": "2026-12-04",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-058 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-059 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-03",
-      "blocks": "2026-12-03",
-      "variables": "2026-12-03",
-      "territorial": "2026-12-03",
-      "signals": "2026-12-03"
+      "scenarios": "2026-12-04",
+      "blocks": "2026-12-04",
+      "variables": "2026-12-04",
+      "territorial": "2026-12-04",
+      "signals": "2026-12-04"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -414,9 +421,9 @@
     "daily_observations": []
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-058; pendiente IH.",
-    "summary": "El PP dice que PP y Vox deben buscar una fórmula de Gobierno y pide discreción, pero todavía no hay acuerdo acreditado. La vivienda gana detalle programático y VOX fija posiciones en Cataluña. Los resultados siguen siendo provisionales.",
-    "validation": "Interpretación y codificación D-058 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-059; pendiente IH.",
+    "summary": "La primera reunión entre Alberto Núñez Feijóo y Santiago Abascal abre una negociación formal: ambos acordaron un equipo reducido para profundizar en aspectos programáticos. El avance es procedimental, no un acuerdo de coalición, investidura, programa ni reparto de responsabilidades. El escrutinio general está previsto desde hoy; al corte no se incorpora un resultado oficial nuevo y la aritmética publicada continúa provisional.",
+    "validation": "Interpretación y codificación D-059 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -444,61 +451,43 @@
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D058-F01",
+      "id": "D059-F01",
       "tipo": "Vigilancia",
-      "tema": "El PP atribuye a PP y Vox la búsqueda de una fórmula de Gobierno, aún sin acuerdo acreditado",
-      "alcance": "Cuca Gamarra afirma que los dos partidos que han recibido el encargo electoral deben buscar la fórmula para ponerlo en marcha y reclama discreción y responsabilidad. El comunicado no identifica una negociación formal, un acuerdo ni una composición de Gobierno.",
+      "tema": "PP y Vox abren una negociación programática mediante un equipo reducido",
+      "alcance": "La primera reunión entre Feijóo y Abascal produce un mecanismo formal de negociación: un equipo reducido para profundizar en aspectos programáticos. El hecho eleva la atención documental sobre la relación PP–Vox, pero no acredita acuerdo de Gobierno o investidura.",
       "fuentes": [
-        "pp_busqueda_formula"
+        "efe_primera_reunion_pp_vox",
+        "servimedia_equipo_negociador"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D058-F02",
+      "id": "D059-F02",
       "tipo": "Confirmatoria",
-      "tema": "La vivienda pasa de prioridad general a propuestas anunciadas por el PP",
-      "alcance": "Gamarra sitúa la vivienda como prioridad y anuncia una nueva ley del suelo y una ley contra la ocupación. Son propuestas partidarias todavía no aprobadas ni incorporadas a un acuerdo de Gobierno.",
+      "tema": "La discreción se convierte en regla declarada del proceso",
+      "alcance": "Las partes anuncian absoluta discreción y la futura publicidad de los acuerdos que eventualmente alcancen. La reserva procedimental no permite inferir contenido ni calendario.",
       "fuentes": [
-        "pp_busqueda_formula"
+        "efe_primera_reunion_pp_vox",
+        "servimedia_equipo_negociador"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D058-F03",
+      "id": "D059-F03",
       "tipo": "Confirmatoria",
-      "tema": "VOX vincula el resultado del 29-N en Cataluña con inmigración y vivienda",
-      "alcance": "VOX reivindica su resultado electoral en Cataluña y confronta las políticas del Govern sobre inmigración y vivienda. La posición no acredita una agenda conjunta con el PP ni una negociación territorial de investidura.",
-      "fuentes": [
-        "vox_cataluna_29n"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D058-F04",
-      "tipo": "Confirmatoria",
-      "tema": "El escrutinio general sigue pendiente de comenzar",
-      "alcance": "El calendario oficial sitúa el escrutinio general de las juntas provinciales entre el 4 y el 7 de diciembre. Al corte de D-058 sigue siendo improcedente tratar el recuento de la noche electoral como definitivo.",
+      "tema": "Los resultados continúan provisionales al corte",
+      "alcance": "El 4 de diciembre abre la ventana oficial del escrutinio general. Al corte no se incorpora ninguna cifra oficial nueva, por lo que no se alteran votos, escaños ni aritmética parlamentaria.",
       "fuentes": [
         "interior_calendario_escrutinio",
         "interior_resultados_definitivos"
       ],
       "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D058-F05",
-      "tipo": "Confirmatoria",
-      "tema": "El Gobierno continúa en funciones",
-      "alcance": "El BOE dispone la continuidad del Gobierno en funciones hasta la toma de posesión del nuevo Gobierno. Esta situación institucional no acredita por sí sola una investidura.",
-      "fuentes": [
-        "boe_cese_gobierno"
-      ],
-      "validacion": "pendiente_IH"
     }
   ],
   "publication_verification": {
-    "status": "verified",
-    "verified_at": "2026-12-03T10:00:32+01:00",
-    "editorial_commit": "3fa36c2185504caa661ddcdb5a527249a0b60ed8",
-    "canonical_bytes_match": true
+    "status": "pending",
+    "verified_at": null,
+    "editorial_commit": null,
+    "canonical_bytes_match": false
   }
 }
