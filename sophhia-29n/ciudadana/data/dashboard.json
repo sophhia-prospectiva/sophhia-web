@@ -8,7 +8,7 @@
   "current_entry": "D-059",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-059 preparada; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-059 publicada y verificada canónicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
   "main_uncertainty": "El equipo negociador no acredita acuerdo, coalición, apoyo externo, abstención, ministerios ni calendario de investidura.",
@@ -485,9 +485,9 @@
     }
   ],
   "publication_verification": {
-    "status": "pending",
-    "verified_at": null,
-    "editorial_commit": null,
-    "canonical_bytes_match": false
+    "status": "verified",
+    "verified_at": "2026-12-04T10:10:00+01:00",
+    "editorial_commit": "9ac93a37759932044a4c0e3b545ed21f56147745",
+    "canonical_bytes_match": true
   }
 }

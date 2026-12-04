@@ -19,7 +19,7 @@
   "micmac_modificada": false,
   "validacion": "Interpretación y codificación D-059 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "preparada_pendiente_verificacion",
+  "estado_publicacion": "publicada_verificada",
   "resumen": "La primera reunión entre Alberto Núñez Feijóo y Santiago Abascal abre una negociación formal: ambos acordaron un equipo reducido para profundizar en aspectos programáticos. El avance es procedimental, no un acuerdo de coalición, investidura, programa ni reparto de responsabilidades. El escrutinio general está previsto desde hoy; al corte no se incorpora un resultado oficial nuevo y la aritmética publicada continúa provisional.",
   "resumen_ciudadana": "Feijóo y Abascal ya han abierto una negociación y acordado un equipo reducido para trabajar el programa. Todavía no existe un acuerdo acreditado de Gobierno o investidura. El escrutinio general empieza en la ventana oficial del 4 al 7 de diciembre, pero al corte no hay cifras oficiales nuevas: los resultados siguen siendo provisionales.",
   "senal_principal": "PP y Vox abren una negociación programática mediante un equipo reducido, todavía sin acuerdo acreditado",
@@ -186,13 +186,13 @@
     "Mantener separadas negociación, acuerdo de investidura y formación efectiva del Gobierno."
   ],
   "verificacion_publicacion": {
-    "estado": "pendiente",
-    "verificada_en": null,
-    "commit_editorial": null,
+    "estado": "publicada_verificada",
+    "verificada_en": "2026-12-04T10:10:00+01:00",
+    "commit_editorial": "9ac93a37759932044a4c0e3b545ed21f56147745",
     "canonicas": [
       "https://sophhia.com/sophhia-29n/",
       "https://sophhia.com/sophhia-29n/ciudadana/"
     ],
-    "control": "Pendiente de despliegue y comparación exacta de bytes."
+    "control": "HTTP 200, text/html, UTF-8 estricto y coincidencia exacta de bytes con las copias validadas; diarios, bitácoras y cinco series D-059 comprobados."
   }
 }
