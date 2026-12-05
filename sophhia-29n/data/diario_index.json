@@ -1,7 +1,15 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-04",
+  "ultima_actualizacion": "2026-12-05",
   "entradas": [
+    {
+      "codigo": "D-060",
+      "fecha": "2026-12-05",
+      "titulo": "El voto CERA cambia el último escaño de A Coruña mientras PP y Vox delimitan programa y calendario",
+      "url": "diario/2026-12-05.html",
+      "estado": "pendiente_IH",
+      "decision": null
+    },
     {
       "codigo": "D-059",
       "fecha": "2026-12-04",
