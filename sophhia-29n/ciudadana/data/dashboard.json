@@ -1,25 +1,25 @@
 {
-  "version": "v0.80-D060",
-  "updated": "2026-12-05",
+  "version": "v0.81-D061",
+  "updated": "2026-12-06",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 5 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 6 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-060",
+  "current_entry": "D-061",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-060 preparada; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-061 preparada; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "El escrutinio CERA provincial no equivale por sí solo a proclamación definitiva nacional; las posiciones negociadoras no acreditan un pacto.",
-  "watch_variable": "Relación PP‑Vox; veto/bisagra territorial",
-  "social_axis": "Coordinación electoral, composición de Gobierno y compatibilidad programática bajo seguimiento documental.",
+  "main_uncertainty": "El escrutinio CERA comunicado aún debe distinguirse de la proclamación definitiva; no hay nuevo pacto de Gobierno acreditado.",
+  "watch_variable": "Fragmentación de la izquierda alternativa; veto/bisagra territorial",
+  "social_axis": "Representación territorial, escrutinio y formación de Gobierno bajo seguimiento documental.",
   "current_bullets": [
-    "El voto CERA traslada provisionalmente el último escaño de A Coruña del BNG al PSOE: 4.635 votos para el PSdeG frente a 1.580 del BNG, superando una diferencia provisional de 1.619.",
-    "El cambio provincial no altera la mayoría parlamentaria del bloque PP–Vox y no se trata como proclamación definitiva nacional.",
-    "El PP sitúa como expectativa un Gobierno en enero y declara que todavía no negocia ministerios; Vox reclama un acuerdo de cuatro años y presupuestos.",
-    "No existe pacto cerrado, calendario vinculante, arquitectura de Gobierno ni reparto de responsabilidades acreditados.",
-    "No se incorpora encuesta nacional nueva ni se altera la lectura documental de escenarios."
+    "La concreción publicada identifica a Ana Alvite como la diputada que obtiene el último escaño de A Coruña tras el voto CERA.",
+    "El PSOE pasa a 117 escaños y el BNG queda en dos; el reparto provincial coruñés queda publicado como PP 4, PSOE 3 y BNG 1.",
+    "El ajuste no altera la mayoría parlamentaria PP-Vox ni acredita por sí solo la proclamación definitiva nacional.",
+    "No se incorpora encuesta nacional nueva ni avance acreditado del acuerdo de Gobierno.",
+    "La ventana semanal pasa a 30 de noviembre-6 de diciembre sin interpolar ni arrastrar valores."
   ],
   "path": [
     {
@@ -312,6 +312,13 @@
       "title": "El voto CERA cambia el último escaño de A Coruña mientras PP y Vox delimitan programa y calendario",
       "recalibration": "No",
       "state": "pendiente IH"
+    },
+    {
+      "id": "D-061",
+      "date": "2026-12-06",
+      "title": "El escrutinio exterior concreta el escaño de Ana Alvite y eleva al PSOE a 117 diputados",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -359,7 +366,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-060; pendiente IH.",
+    "mode": "Jornada ordinaria D-061; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -367,20 +374,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.80-D060",
-    "cutoff": "2026-12-05",
-    "last_numeric_date": "2026-12-05",
+    "version": "v0.81-D061",
+    "cutoff": "2026-12-06",
+    "last_numeric_date": "2026-12-06",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-060 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-061 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-05",
-      "blocks": "2026-12-05",
-      "variables": "2026-12-05",
-      "territorial": "2026-12-05",
-      "signals": "2026-12-05"
+      "scenarios": "2026-12-06",
+      "blocks": "2026-12-06",
+      "variables": "2026-12-06",
+      "territorial": "2026-12-06",
+      "signals": "2026-12-06"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -428,9 +435,9 @@
     "daily_observations": []
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-060; pendiente IH.",
-    "summary": "El voto de residentes en el extranjero cambia provisionalmente el último escaño de A Coruña: pasa del BNG al PSOE. Este ajuste no cambia la mayoría del bloque PP–Vox. El PP espera que pueda haber Gobierno en enero y dice que todavía no se habla de ministerios; Vox pide un acuerdo para cuatro años y presupuestos. Aún no existe un pacto cerrado ni una proclamación definitiva nacional.",
-    "validation": "Interpretación y codificación D-060 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-061; pendiente IH.",
+    "summary": "Las informaciones publicadas el 5 de diciembre identifican a Ana Alvite como la diputada socialista que obtiene el último escaño de A Coruña tras el recuento CERA. El PSOE pasa a 117 escaños y el BNG queda en dos. Se trata de una concreción del cambio documentado en D-060: no altera la mayoría PP-Vox ni acredita todavía la proclamación nacional definitiva. No se incorpora una nueva encuesta ni un acuerdo de Gobierno.",
+    "validation": "Interpretación y codificación D-061 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -452,30 +459,29 @@
     "new_government_preference_publications": 0,
     "existing_study_document_extensions": 0
   },
-  "human_validation": "Interpretación y codificación D-058 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-061 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D060-F01",
+      "id": "D061-F01",
       "tipo": "Confirmatoria",
-      "tema": "El escrutinio exterior cambia el último escaño de A Coruña",
-      "alcance": "Los votos CERA desplazan provisionalmente el escaño del BNG al PSOE. El dato modifica la representación provincial, pero no la mayoría del bloque PP–Vox ni acredita por sí solo la proclamación definitiva nacional.",
+      "tema": "Ana Alvite obtiene el escaño coruñés y el PSOE alcanza 117 diputados",
+      "alcance": "La publicación posterior a D-060 concreta la identidad de la diputada y el total nacional del PSOE. Confirma el alcance del cambio CERA sin modificar la mayoría PP-Vox.",
       "fuentes": [
-        "europa_press_cera_coruna",
-        "elpais_cera_coruna"
+        "rtve_cera_alvite_117",
+        "vozgalicia_cera_alvite"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D060-F02",
+      "id": "D061-F02",
       "tipo": "Vigilancia",
-      "tema": "PP y Vox delimitan calendario y alcance de la negociación",
-      "alcance": "El PP formula la expectativa de un Gobierno en enero y niega que se estén negociando ministerios; Vox pide un acuerdo de legislatura y presupuestos. Son posiciones negociadoras, no un pacto aceptado.",
+      "tema": "El resultado comunicado sigue separado de la proclamación definitiva",
+      "alcance": "El escrutinio general conserva su calendario institucional. No se convierte la comunicación del recuento en proclamación definitiva ni se atribuyen efectos de Gobierno.",
       "fuentes": [
-        "servimedia_pp_enero",
-        "efe_vox_acuerdo_legislatura"
+        "rtve_calendario_escrutinio"
       ],
       "validacion": "pendiente_IH"
     }

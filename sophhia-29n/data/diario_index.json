@@ -1,7 +1,15 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-05",
+  "ultima_actualizacion": "2026-12-06",
   "entradas": [
+    {
+      "codigo": "D-061",
+      "fecha": "2026-12-06",
+      "titulo": "El escrutinio exterior concreta el escaño de Ana Alvite y eleva al PSOE a 117 diputados",
+      "url": "diario/2026-12-06.html",
+      "estado": "pendiente_IH",
+      "decision": null
+    },
     {
       "codigo": "D-060",
       "fecha": "2026-12-05",
