@@ -1,7 +1,15 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-06",
+  "ultima_actualizacion": "2026-12-07",
   "entradas": [
+    {
+      "codigo": "D-062",
+      "fecha": "2026-12-07",
+      "titulo": "Feijóo prioriza una coalición PP–Vox y sitúa el acuerdo programático antes del 23 de diciembre",
+      "url": "diario/2026-12-07.html",
+      "estado": "pendiente_IH",
+      "decision": null
+    },
     {
       "codigo": "D-061",
       "fecha": "2026-12-06",
@@ -29,14 +37,14 @@
     {
       "codigo": "D-058",
       "fecha": "2026-12-03",
-      "titulo": "PP y Vox deben buscar una fórmula de Gobierno, pero todavía no hay acuerdo acreditado",
+      "titulo": "El PP sitúa en PP y Vox la búsqueda de una fórmula de Gobierno, todavía sin acuerdo acreditado",
       "url": "diario/2026-12-03.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
     {
       "codigo": "D-057",
       "fecha": "2026-12-02",
-      "titulo": "El PP anuncia que buscará un Gobierno estable, pero todavía no hay fórmula de investidura acreditada",
+      "titulo": "El PP fija el objetivo de un Gobierno estable y abre la agenda postelectoral sin fórmula de investidura acreditada",
       "url": "diario/2026-12-02.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
@@ -50,70 +58,70 @@
     {
       "codigo": "D-055",
       "fecha": "2026-11-30",
-      "titulo": "El recuento provisional deja una mayoría de 186 escaños, todavía no definitiva",
+      "titulo": "El escrutinio provisional dibuja una mayoría aritmética PP–Vox–UPN, aún sin valor definitivo",
       "url": "diario/2026-11-30.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
     {
       "codigo": "D-054",
       "fecha": "2026-11-29",
-      "titulo": "Comienza el horario de votación, todavía sin datos oficiales de participación",
+      "titulo": "La votación entra en su horario oficial sin datos todavía sobre mesas, participación ni resultados",
       "url": "diario/2026-11-29.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
     {
       "codigo": "D-053",
       "fecha": "2026-11-28",
-      "titulo": "Termina la campaña y la atención pasa a las garantías para votar mañana",
+      "titulo": "La jornada de reflexión desplaza la atención desde la campaña hacia las garantías de la votación",
       "url": "diario/2026-11-28.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
     {
       "codigo": "D-052",
       "fecha": "2026-11-27",
-      "titulo": "El último debate muestra acuerdos y diferencias antes de que termine la campaña",
+      "titulo": "El debate a cuatro expone alianzas, distancias y discrepancias antes del cierre de campaña",
       "url": "diario/2026-11-27.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
     {
       "codigo": "D-051",
       "fecha": "2026-11-26",
-      "titulo": "Voto por correo, garantías y debate: el 29-N entra en sus últimos tres días",
+      "titulo": "El cierre del voto por correo y las garantías marcan la víspera del debate a cuatro",
       "url": "diario/2026-11-26.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
     {
       "codigo": "D-050",
       "fecha": "2026-11-25",
-      "titulo": "Voto por correo, garantías y campaña: el 29-N entra en sus últimos cuatro días",
+      "titulo": "El voto por correo y las garantías electorales dominan la cuenta atrás del 29-N",
       "url": "diario/2026-11-25.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
     {
       "codigo": "D-049",
       "fecha": "2026-11-24",
-      "titulo": "Vivienda, territorio y pactos dominan el debate a ocho antes del 29-N",
+      "titulo": "El debate sitúa vivienda, territorio y pactos en el centro de la recta final",
       "url": "diario/2026-11-24.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
     {
       "codigo": "D-048",
       "fecha": "2026-11-23",
-      "titulo": "40dB sitúa a PP y PSOE a nueve décimas y mantiene mayoría de derechas",
+      "titulo": "40dB estrecha la primera plaza y mantiene mayoría PP–Vox",
       "url": "diario/2026-11-23.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
     {
       "codigo": "D-047",
       "fecha": "2026-11-22",
-      "titulo": "Dos encuestas dibujan distancias distintas entre PP y PSOE",
+      "titulo": "40dB acerca PP y PSOE mientras ElectoPanel mantiene una brecha mayor",
       "url": "diario/2026-11-22.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
     {
       "codigo": "D-046",
       "fecha": "2026-11-21",
-      "titulo": "PP y PSOE se acercan en 40dB y se amplía el plazo del voto por correo",
+      "titulo": "40dB estrecha la distancia PP–PSOE mientras el calendario electoral entra en fase operativa",
       "url": "diario/2026-11-21.html",
       "estado": "Interpretación y codificación pendientes IH"
     },
@@ -188,7 +196,7 @@
     {
       "codigo": "D-036",
       "fecha": "2026-11-11",
-      "titulo": "La huelga general lleva la vivienda y el coste de vida al centro de la campaña",
+      "titulo": "La huelga general sitúa vivienda, salarios y precios en el centro de la precampaña",
       "url": "diario/2026-11-11.html",
       "estado": "Interpretación pendiente de validación humana"
     },

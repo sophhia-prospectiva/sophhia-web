@@ -9,72 +9,83 @@
     "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
   ],
   "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
-  "codigo": "D-061",
-  "fecha": "2026-12-06",
-  "fecha_legible": "6 de diciembre de 2026",
+  "codigo": "D-062",
+  "fecha": "2026-12-07",
+  "fecha_legible": "7 de diciembre de 2026",
   "hora_corte": "09:30",
   "timezone": "Europe/Madrid",
-  "titulo": "El escrutinio exterior concreta el escaño de Ana Alvite y eleva al PSOE a 117 diputados",
+  "titulo": "Feijóo prioriza una coalición PP–Vox y sitúa el acuerdo programático antes del 23 de diciembre",
   "recalibracion": false,
   "micmac_modificada": false,
-  "validacion": "Interpretación y codificación D-061 pendientes de validación humana",
+  "validacion": "Interpretación y codificación D-062 pendientes de validación humana",
   "decision_id": null,
   "estado_publicacion": "preparada_pendiente_verificacion",
-  "resumen": "Las informaciones publicadas el 5 de diciembre identifican a Ana Alvite como la diputada socialista que obtiene el último escaño de A Coruña tras el recuento CERA. El PSOE pasa a 117 escaños y el BNG queda en dos. Se trata de una concreción del cambio documentado en D-060: no altera la mayoría PP-Vox ni acredita todavía la proclamación nacional definitiva. No se incorpora una nueva encuesta ni un acuerdo de Gobierno.",
-  "resumen_ciudadana": "El voto exterior concreta quién ocupará el escaño que cambió en A Coruña: la socialista Ana Alvite. Con este ajuste, el PSOE alcanza 117 diputados y el BNG queda con dos. La mayoría PP-Vox no cambia. El resultado sigue separado de la proclamación definitiva y no existe un nuevo pacto de Gobierno acreditado.",
-  "senal_principal": "El escrutinio exterior concreta el escaño de Ana Alvite y eleva al PSOE a 117 diputados",
-  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=2; Relación PP-Vox=null (ausencia revisada); Participación=null (ausencia revisada); Bloqueo=null (ausencia revisada).",
-  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=3; Compatibilidad programática-territorial=null (ausencia revisada); Agendas territoriales complementarias=2.",
-  "decision": "D-061 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
-  "url": "diario/2026-12-06.html",
+  "resumen": "Feijóo presenta una coalición con Vox como su fórmula prioritaria para dar estabilidad al nuevo Gobierno y espera cerrar antes del 23 de diciembre un acuerdo programático. La investidura se sitúa después de Reyes y todavía no se han negociado cargos ni carteras. Es un avance en la definición pública de la fórmula de Gobierno, no un pacto cerrado ni una probabilidad SOPHHIA.",
+  "resumen_ciudadana": "Feijóo prefiere un Gobierno de coalición con Vox y quiere disponer de un acuerdo sobre el programa antes del 23 de diciembre. La investidura difícilmente llegará antes de Reyes. Aún no hay pacto firmado ni reparto de ministerios: se conoce mejor la fórmula preferida, pero no el acuerdo final.",
+  "senal_principal": "Feijóo prioriza una coalición PP–Vox y sitúa el acuerdo programático antes del 23 de diciembre",
+  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP-Vox=3; Participación=null (ausencia revisada); Bloqueo=null (ausencia revisada).",
+  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=1; Agendas territoriales complementarias=null (ausencia revisada).",
+  "decision": "D-062 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-12-07.html",
   "fuentes_temporales": [
     {
-      "id": "rtve_cera_alvite_117",
-      "medio": "RTVE Noticias",
-      "titulo": "El PSOE arrebata al BNG el último escaño por A Coruña y alcanza los 117 asientos en el Congreso",
-      "url": "https://www.rtve.es/noticias/20261205/psoe-arrebata-escano-bng-117-congreso/17345968.shtml",
-      "fecha_publicacion": "2026-12-05",
-      "fecha_consulta_real": "2026-12-06",
-      "evidencia_temporal": "Publicada el 5 de diciembre y disponible antes del corte del día 6. Identifica a Ana Alvite como nueva diputada por A Coruña y cifra el total del PSOE en 117 escaños y el del BNG en dos.",
-      "reserva_temporal": "Información periodística basada en datos facilitados por los partidos; no sustituye la proclamación oficial de electos por las juntas electorales.",
+      "id": "pp_coalicion_estable",
+      "medio": "Partido Popular",
+      "titulo": "Feijóo se compromete a recuperar el respeto a las instituciones",
+      "url": "https://www.pp.es/actualidad/articulos/feijoo-se-compromete-a-recuperar-el-respeto-a-las-instituciones-y-garantiza-nunca-voy-a-gobernar-en-contra-de-los-espanoles-ni-del-mandato-de-las-urnas/",
+      "fecha_publicacion": "2026-12-06",
+      "fecha_consulta_real": "2026-12-07",
+      "evidencia_temporal": "Publicación oficial del PP del 6 de diciembre, anterior al corte. Expone que una coalición bien fundada y acordada, con programa común y garantías de funcionamiento, aporta estabilidad; reclama discreción sin opacidad.",
+      "reserva_temporal": "Es la posición pública de una de las partes negociadoras; no acredita aceptación de Vox ni un acuerdo cerrado.",
       "admitida_como_hecho_al_corte": true
     },
     {
-      "id": "vozgalicia_cera_alvite",
-      "medio": "La Voz de Galicia",
-      "titulo": "El PSOE arrebata al BNG el último escaño de A Coruña tras el recuento del voto CERA",
-      "url": "https://www.lavozdegalicia.es/noticia/elecciones-29n/2026/12/04/psoe-arrebata-bng-ultimo-escano-coruna-tras-recuento-voto-cera/00031796413743954996827.htm",
-      "fecha_publicacion": "2026-12-05T15:38:00+01:00",
-      "fecha_consulta_real": "2026-12-06",
-      "evidencia_temporal": "Actualizada el 5 de diciembre a las 15:38 CET. Corrobora la identidad de Ana Alvite, el reparto provincial PP 4, PSOE 3 y BNG 1, y la conservación de los escaños de Vox en Cuenca y Almería.",
-      "reserva_temporal": "El escrutinio exterior concreta el reparto publicado, pero el ciclo de escrutinio general y proclamación aún debe distinguirse del resultado provisional comunicado.",
+      "id": "rtve_coalicion_calendario",
+      "medio": "RTVE Noticias",
+      "titulo": "Feijóo apuesta por una coalición bien fundamentada y estable con Vox y descarta una investidura antes de Reyes",
+      "url": "https://www.rtve.es/noticias/20261206/feijoo-coalicion-vox-descarta-investidura-antes-reyes/17346831.shtml",
+      "fecha_publicacion": "2026-12-06",
+      "fecha_consulta_real": "2026-12-07",
+      "evidencia_temporal": "Publicada el 6 de diciembre. Corrobora la preferencia por una coalición, el objetivo de acuerdo programático antes del día 23 y la dificultad de una investidura antes de Reyes.",
+      "reserva_temporal": "No aclara si Abascal entrará en el Ejecutivo ni acredita cargos, carteras o texto de pacto.",
       "admitida_como_hecho_al_corte": true
     },
     {
-      "id": "rtve_calendario_escrutinio",
-      "medio": "RTVE Noticias",
-      "titulo": "Resultados de las elecciones generales 2026: escaños, pactos y ganador",
-      "url": "https://www.rtve.es/noticias/20261129/resultados-elecciones-generales-2026-ultima-hora-escrutinio/17335870.shtml",
-      "fecha_publicacion": "2026-11-29",
-      "fecha_consulta_real": "2026-12-06",
-      "evidencia_temporal": "RTVE sitúa el escrutinio general entre el 4 y el 7 de diciembre y la proclamación de candidatos electos después de la resolución de incidencias y recursos.",
-      "reserva_temporal": "El calendario impide equiparar una comunicación periodística del recuento con la proclamación definitiva nacional.",
+      "id": "efe_coalicion_nochebuena",
+      "medio": "EFE",
+      "titulo": "Feijóo quiere un gobierno de coalición con Vox y confía en un acuerdo antes de Nochebuena",
+      "url": "https://efe.com/espana/2026-12-06/feijoo-defiende-coalicion-bien-fundada-ve-dificil-investidura-antes-reyes/",
+      "fecha_publicacion": "2026-12-06",
+      "fecha_consulta_real": "2026-12-07",
+      "evidencia_temporal": "EFE recoge el 6 de diciembre la apuesta por la coalición y sitúa la investidura después de Reyes; distingue negociación programática y composición del Gobierno.",
+      "reserva_temporal": "La expectativa temporal no es una fecha institucional vinculante de investidura.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "moncloa_cortes_23dic",
+      "medio": "La Moncloa / Ministerio del Interior",
+      "titulo": "29N: guía básica sobre las elecciones generales y el proceso electoral",
+      "url": "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/guia-dudas-elecciones-generales-29n.aspx",
+      "fecha_publicacion": "2026-11-27",
+      "fecha_consulta_real": "2026-12-07",
+      "evidencia_temporal": "Fuente oficial que fija la sesión constitutiva de ambas Cámaras el 23 de diciembre de 2026 a las 10:00.",
+      "reserva_temporal": "La constitución de las Cámaras no equivale a investidura ni formación automática de Gobierno.",
       "admitida_como_hecho_al_corte": true
     }
   ],
-  "sync_version": "2026-12-06-D061",
+  "sync_version": "2026-12-07-D062",
   "ventana_novedades": {
-    "desde_exclusivo": "2026-12-05T09:30:00+01:00",
-    "hasta_inclusivo": "2026-12-06T09:30:00+01:00",
+    "desde_exclusivo": "2026-12-06T09:30:00+01:00",
+    "hasta_inclusivo": "2026-12-07T09:30:00+01:00",
     "timezone": "Europe/Madrid"
   },
   "anterior": {
-    "codigo": "D-060",
-    "fecha": "2026-12-05",
-    "fecha_legible": "5 de diciembre de 2026",
-    "titulo": "El voto CERA cambia el último escaño de A Coruña mientras PP y Vox delimitan programa y calendario",
-    "url": "diario/2026-12-05.html",
-    "estado": "Interpretación y codificación D-060 pendientes de validación humana"
+    "codigo": "D-061",
+    "fecha": "2026-12-06",
+    "fecha_legible": "6 de diciembre de 2026",
+    "titulo": "El escrutinio exterior concreta el escaño de Ana Alvite y eleva al PSOE a 117 diputados",
+    "url": "diario/2026-12-06.html",
+    "estado": "Interpretación y codificación D-061 pendientes de validación humana"
   },
   "demoscopia": {
     "estudios_de_voto_incorporados_hoy": 0,
@@ -84,7 +95,7 @@
     "nuevas_publicaciones_preferencias_gobierno": 0,
     "ampliaciones_documentales_estudios_existentes": 0,
     "ultima_incorporacion_cuantitativa_voto": "2026-11-23",
-    "resultado_busqueda": "No se incorpora ninguna estimación nueva de voto: la concreción del escrutinio CERA es un resultado electoral, no una encuesta.",
+    "resultado_busqueda": "No se incorpora ninguna encuesta nueva: las novedades admitidas describen la negociación postelectoral y el calendario institucional.",
     "agregacion": "Sin agregación nueva. Los estudios históricos permanecen identificados por casa y publicación; no se prolongan ni reconstruyen después de la elección.",
     "limite": "Las estimaciones vigentes pertenecen a sus institutos. NC Report, Data10, Celeste Tel, CIS y el estudio del Senado mantienen reservas específicas.",
     "documentos_excluidos_del_corte": [],
@@ -92,7 +103,7 @@
       "Sondeos internos citados sin ficha técnica pública completa"
     ],
     "modelos_secundarios_revisados": [],
-    "fecha_revision": "2026-12-06",
+    "fecha_revision": "2026-12-07",
     "hora_revision": "09:30 CET",
     "nuevas_encuestas_nacionales_admitidas": 0,
     "exclusiones": [
@@ -103,47 +114,50 @@
   "codificacion": {
     "metodo": "REG-SERIES-29N-001",
     "version_regla": "1.0",
-    "estado": "codificacion_D061_pendiente_IH",
-    "ultima_fecha_codificada": "2026-12-06",
-    "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. La concreción CERA se codifica en fragmentación y dimensión territorial, no como recalibración."
+    "estado": "codificacion_D062_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-07",
+    "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. La preferencia pública por una coalición eleva la atención PP-Vox sin constituir probabilidad ni acuerdo cerrado."
   },
-  "corte_iso": "2026-12-06T09:30:00+01:00",
+  "corte_iso": "2026-12-07T09:30:00+01:00",
   "zona_corte": "CET",
   "cambios": [
-    "La concreción publicada identifica a Ana Alvite como la diputada que obtiene el último escaño de A Coruña tras el voto CERA.",
-    "El PSOE pasa a 117 escaños y el BNG queda en dos; el reparto provincial coruñés queda publicado como PP 4, PSOE 3 y BNG 1.",
-    "El ajuste no altera la mayoría parlamentaria PP-Vox ni acredita por sí solo la proclamación definitiva nacional.",
-    "No se incorpora encuesta nacional nueva ni avance acreditado del acuerdo de Gobierno.",
-    "La ventana semanal pasa a 30 de noviembre-6 de diciembre sin interpolar ni arrastrar valores."
+    "Feijóo identifica públicamente una coalición PP–Vox bien fundamentada como la fórmula que considera capaz de aportar estabilidad.",
+    "El PP fija como horizonte político cerrar el acuerdo programático antes del 23 de diciembre, fecha oficial de constitución de las nuevas Cortes.",
+    "La investidura se desplaza previsiblemente a después de Reyes y continúa dependiendo de la secuencia constitucional posterior a la constitución de las Cámaras.",
+    "No consta al corte un pacto firmado, reparto de ministerios, cargos o arquitectura definitiva del Ejecutivo.",
+    "No se incorpora encuesta nueva ni se recalibran escenarios, MICMAC, parámetros o DEC-IH."
   ],
   "senales": [
     {
-      "id": "D061-F01",
+      "id": "D062-F01",
       "tipo": "Confirmatoria",
-      "tema": "Ana Alvite obtiene el escaño coruñés y el PSOE alcanza 117 diputados",
-      "alcance": "La publicación posterior a D-060 concreta la identidad de la diputada y el total nacional del PSOE. Confirma el alcance del cambio CERA sin modificar la mayoría PP-Vox.",
+      "tema": "Feijóo prioriza públicamente una coalición PP-Vox",
+      "alcance": "La posición oficial del PP concreta su fórmula preferida de Gobierno y refuerza el seguimiento explícito de la relación PP-Vox, sin acreditar todavía aceptación, composición o pacto final.",
       "fuentes": [
-        "rtve_cera_alvite_117",
-        "vozgalicia_cera_alvite"
+        "pp_coalicion_estable",
+        "rtve_coalicion_calendario",
+        "efe_coalicion_nochebuena"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D061-F02",
+      "id": "D062-F02",
       "tipo": "Vigilancia",
-      "tema": "El resultado comunicado sigue separado de la proclamación definitiva",
-      "alcance": "El escrutinio general conserva su calendario institucional. No se convierte la comunicación del recuento en proclamación definitiva ni se atribuyen efectos de Gobierno.",
+      "tema": "Acuerdo programático antes del 23 de diciembre e investidura después de Reyes",
+      "alcance": "El horizonte declarado ordena el seguimiento, pero la fecha institucional cierta es la constitución de las Cámaras; la investidura dependerá de consultas y propuesta de candidato.",
       "fuentes": [
-        "rtve_calendario_escrutinio"
+        "rtve_coalicion_calendario",
+        "efe_coalicion_nochebuena",
+        "moncloa_cortes_23dic"
       ],
       "validacion": "pendiente_IH"
     }
   ],
   "escenarios_lectura_documental": {
-    "id": "D-061-CTX",
+    "id": "D-062-CTX",
     "type": "context",
     "origin": "D-040",
-    "text": "Se mantiene expresamente la lectura documental heredada de D-040: G1/G2/G4/G5 = 2/2/3/1. La concreción de un escaño y su titular no constituye probabilidad SOPHHIA ni justifica recalibración. A-000, MICMAC, parámetros y DEC-IH permanecen intactos.",
+    "text": "Se mantiene expresamente la lectura documental heredada de D-040: G1/G2/G4/G5 = 2/2/3/1. La preferencia de Feijóo por una coalición es una señal política, no una probabilidad SOPHHIA ni una aprobación metodológica. A-000, MICMAC, parámetros y DEC-IH permanecen intactos.",
     "scenario_levels": {
       "G1 · PP-Vox coalición": 2,
       "G2 · PP apoyo Vox": 2,
@@ -151,16 +165,16 @@
       "G5 · Bloqueo/repetición": 1
     }
   },
-  "dimension_territorial": "El cambio de representación coruñesa mantiene Veto/bisagra territorial=3 y Agendas territoriales complementarias=2 como atención documental. Fragmentación izquierda=2 registra el efecto explícito sobre la representación del BNG; no implica capacidad de veto efectiva ni compatibilidad programática.",
+  "dimension_territorial": "Compatibilidad programática-territorial=1 registra el contexto publicado de respeto a las competencias estatutarias dentro de una propuesta de programa común. No existe acuerdo territorial concreto; Agenda catalana, Agenda vasca, Veto/bisagra y Agendas complementarias quedan null justificado.",
   "incertidumbres": [
-    "La comunicación del escrutinio CERA no equivale por sí sola a la proclamación definitiva nacional.",
-    "El cambio de escaño no altera la mayoría PP-Vox ni acredita un pacto de Gobierno.",
-    "No se atribuye causalidad electoral, probabilidad ni cambio metodológico a la identidad de la nueva diputada."
+    "Vox no ha confirmado al corte la fórmula concreta de participación en el Gobierno.",
+    "El objetivo de acuerdo antes del 23 de diciembre no es un pacto cerrado ni una fecha vinculante de investidura.",
+    "No se han acreditado cargos, ministerios, reparto institucional ni texto programático definitivo."
   ],
   "proximas_comprobaciones": [
-    "Comprobar la proclamación de electos y cualquier corrección adicional en fuentes oficiales.",
-    "Vigilar la publicación de un acuerdo programático o de arquitectura de Gobierno entre PP y Vox.",
-    "Mantener separadas cifras electorales, proclamación, negociación y formación efectiva del Gobierno."
+    "Vigilar la publicación del acuerdo programático PP-Vox y su texto verificable.",
+    "Comprobar si Vox acepta la coalición y si se anuncian cargos o carteras.",
+    "Mantener separadas negociación, constitución de las Cortes, consultas del Rey, investidura y formación efectiva del Gobierno."
   ],
   "verificacion_publicacion": {
     "estado": "pendiente",

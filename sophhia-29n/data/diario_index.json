@@ -1,7 +1,15 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-06",
+  "ultima_actualizacion": "2026-12-07",
   "entradas": [
+    {
+      "codigo": "D-062",
+      "fecha": "2026-12-07",
+      "titulo": "Feijóo prioriza una coalición PP–Vox y sitúa el acuerdo programático antes del 23 de diciembre",
+      "url": "diario/2026-12-07.html",
+      "estado": "pendiente_IH",
+      "decision": null
+    },
     {
       "codigo": "D-061",
       "fecha": "2026-12-06",
