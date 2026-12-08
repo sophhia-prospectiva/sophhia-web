@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-07",
+  "ultima_actualizacion": "2026-12-08",
   "entradas": [
+    {
+      "codigo": "D-063",
+      "fecha": "2026-12-08",
+      "titulo": "PP y Vox sellan su primer acuerdo conjunto: impugnar el resultado de Melilla y promover una comisión electoral",
+      "url": "diario/2026-12-08.html",
+      "estado": "Interpretación y codificación pendientes de validación humana"
+    },
     {
       "codigo": "D-062",
       "fecha": "2026-12-07",

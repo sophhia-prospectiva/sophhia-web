@@ -1,24 +1,24 @@
 {
-  "version": "v0.82-D062",
-  "updated": "2026-12-07",
+  "version": "v0.83-D063",
+  "updated": "2026-12-08",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 7 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 8 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-062",
+  "current_entry": "D-063",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-062 preparada; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-063 preparada; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "La coalición es la fórmula prioritaria del PP, pero no hay aceptación final de Vox, texto programático, cargos ni carteras acreditados.",
-  "watch_variable": "Relación PP-Vox; compatibilidad programática-territorial",
-  "social_axis": "Fórmula de Gobierno, programa común y secuencia institucional bajo seguimiento documental.",
+  "main_uncertainty": "La primera actuación conjunta PP-Vox no acredita pacto de Gobierno, irregularidades probadas ni programa común cerrado.",
+  "watch_variable": "Relación PP-Vox; garantías y procedimiento; compatibilidad programática-territorial",
+  "social_axis": "Cooperación PP-Vox, garantías electorales y negociación programática bajo seguimiento documental.",
   "current_bullets": [
-    "Feijóo identifica públicamente una coalición PP–Vox bien fundamentada como la fórmula que considera capaz de aportar estabilidad.",
-    "El PP fija como horizonte político cerrar el acuerdo programático antes del 23 de diciembre, fecha oficial de constitución de las nuevas Cortes.",
-    "La investidura se desplaza previsiblemente a después de Reyes y continúa dependiendo de la secuencia constitucional posterior a la constitución de las Cámaras.",
-    "No consta al corte un pacto firmado, reparto de ministerios, cargos o arquitectura definitiva del Ejecutivo.",
+    "PP y Vox anuncian conjuntamente su primera iniciativa pública de la nueva legislatura: recurrir el resultado de Melilla ante la JEC y promover una comisión parlamentaria sobre garantías electorales.",
+    "El acuerdo eleva la atención sobre la relación PP–Vox y sobre garantías y procedimiento, sin acreditar fraude, resolución favorable ni pacto de Gobierno.",
+    "La comparación de programas publicada por DatosRTVE documenta amplias afinidades y desacuerdos concretos; no constituye un porcentaje de acuerdo político ni un programa negociado.",
+    "Vox mantiene la secuencia declarada de acordar primero medidas y tratar después responsabilidades, cargos y condiciones.",
     "No se incorpora encuesta nueva ni se recalibran escenarios, MICMAC, parámetros o DEC-IH."
   ],
   "path": [
@@ -326,6 +326,13 @@
       "title": "Feijóo prioriza una coalición PP–Vox y sitúa el acuerdo programático antes del 23 de diciembre",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-063",
+      "date": "2026-12-08",
+      "title": "PP y Vox sellan su primer acuerdo conjunto: impugnar el resultado de Melilla y promover una comisión electoral",
+      "recalibration": "No",
+      "state": "Interpretación y codificación pendientes de validación IH"
     }
   ],
   "scenarios": [

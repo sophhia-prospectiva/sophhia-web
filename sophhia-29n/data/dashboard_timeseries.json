@@ -1,11 +1,11 @@
 {
-  "version": "v0.82-D062",
+  "version": "v0.83-D063",
   "mode": "Jornada ordinaria D-062; pendiente IH.",
   "method": "REG-SERIES-29N-001",
-  "cutoff": "2026-12-07T09:30:00+01:00",
-  "current_entry": "D-062",
+  "cutoff": "2026-12-08T09:30:00+01:00",
+  "current_entry": "D-063",
   "last_numeric_date": "2026-12-07",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "reconstruction_date": "2026-11-20",
   "interpretation_cutoff": "2026-12-07T09:30:00+01:00",
   "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
@@ -453,6 +453,13 @@
       "source_status": "pendiente_IH",
       "retrospective": false,
       "cutoff": "2026-12-07T09:30:00+01:00"
+    },
+    {
+      "date": "2026-12-08",
+      "entry": "D-063",
+      "source_status": "pendiente_IH",
+      "retrospective": false,
+      "cutoff": "2026-12-08T09:30:00+01:00"
     }
   ],
   "scenarios": {
@@ -494,6 +501,7 @@
       1,
       1,
       1,
+      2,
       2,
       2,
       2,
@@ -582,6 +590,7 @@
       2,
       2,
       2,
+      2,
       2
     ],
     "G4 · Reconstrucción progresista": [
@@ -646,6 +655,7 @@
       3,
       3,
       3,
+      3,
       3
     ],
     "G5 · Bloqueo/repetición": [
@@ -658,6 +668,7 @@
       1,
       1,
       null,
+      1,
       1,
       1,
       1,
@@ -776,6 +787,7 @@
       3,
       2,
       1,
+      3,
       3
     ],
     "PSOE + izquierda": [
@@ -840,6 +852,7 @@
       0,
       2,
       2,
+      null,
       null
     ],
     "Territoriales/bisagra": [
@@ -904,7 +917,8 @@
       0,
       3,
       3,
-      null
+      null,
+      2
     ],
     "Garantías y procedimiento": [
       0,
@@ -968,7 +982,8 @@
       2,
       3,
       2,
-      2
+      2,
+      3
     ]
   },
   "variables": {
@@ -1034,6 +1049,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Inflación/coste de vida": [
@@ -1094,6 +1110,7 @@
       null,
       null,
       1,
+      null,
       null,
       null,
       null,
@@ -1162,6 +1179,7 @@
       null,
       null,
       2,
+      null,
       null
     ],
     "Relación PP‑Vox": [
@@ -1226,6 +1244,7 @@
       3,
       2,
       null,
+      3,
       3
     ],
     "Participación": [
@@ -1290,6 +1309,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Bloqueo": [
@@ -1342,6 +1362,7 @@
       2,
       null,
       2,
+      null,
       null,
       null,
       null,
@@ -1420,6 +1441,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Agenda nacionalista vasca": [
@@ -1478,6 +1500,7 @@
       null,
       null,
       2,
+      null,
       null,
       null,
       null,
@@ -1548,7 +1571,8 @@
       null,
       3,
       3,
-      null
+      null,
+      2
     ],
     "Compatibilidad programática-territorial": [
       null,
@@ -1612,7 +1636,8 @@
       null,
       null,
       null,
-      1
+      1,
+      2
     ],
     "Agendas territoriales complementarias": [
       null,
@@ -1676,6 +1701,7 @@
       null,
       2,
       2,
+      null,
       null
     ]
   },
@@ -1742,6 +1768,7 @@
       2,
       1,
       1,
+      1,
       1
     ],
     "Vigilancia": [
@@ -1806,9 +1833,11 @@
       1,
       1,
       1,
+      1,
       1
     ],
     "Disruptivas": [
+      0,
       0,
       0,
       0,
@@ -1934,6 +1963,7 @@
       0,
       0,
       0,
+      0,
       0
     ]
   },
@@ -1944,7 +1974,7 @@
     "territorial": "ordinal_1_3",
     "signals": "counts"
   },
-  "validation": "Interpretación y codificación D-062 pendientes de validación humana",
+  "validation": "pendiente_IH",
   "comparability_warning": "La nueva serie se reconstruye desde el 7 con la misma regla. No empalmar con las antiguas puntuaciones 0–100.",
   "note": "D-062 incorpora sólo documentos disponibles antes del corte. No convierte la preferencia por coalición ni el horizonte del 23 de diciembre en acuerdo, probabilidad o fecha vinculante.",
   "readings": {
@@ -2925,10 +2955,10 @@
     }
   ],
   "last_numeric_dates": {
-    "scenarios": "2026-12-07",
-    "blocks": "2026-12-07",
-    "variables": "2026-12-07",
-    "territorial": "2026-12-07",
-    "signals": "2026-12-07"
+    "scenarios": "2026-12-08",
+    "blocks": "2026-12-08",
+    "variables": "2026-12-08",
+    "territorial": "2026-12-08",
+    "signals": "2026-12-08"
   }
 }
