@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-08",
+  "ultima_actualizacion": "2026-12-09",
   "entradas": [
+    {
+      "codigo": "D-064",
+      "fecha": "2026-12-09",
+      "titulo": "PP y Vox siguen negociando el programa sin publicar todavía su contenido",
+      "url": "diario/2026-12-09.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-063",
       "fecha": "2026-12-08",

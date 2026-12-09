@@ -1,25 +1,25 @@
 {
-  "version": "v0.83-D063",
-  "updated": "2026-12-08",
+  "version": "v0.84-D064",
+  "updated": "2026-12-09",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 8 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 9 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-063",
+  "current_entry": "D-064",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-063 preparada; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-064 preparada; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "La primera actuación conjunta PP-Vox no acredita pacto de Gobierno, irregularidades probadas ni programa común cerrado.",
-  "watch_variable": "Relación PP-Vox; garantías y procedimiento; compatibilidad programática-territorial",
+  "main_uncertainty": "No se conoce el texto negociado ni qué medidas han sido aceptadas o rechazadas.",
+  "watch_variable": "Relación PP‑Vox",
   "social_axis": "Cooperación PP-Vox, garantías electorales y negociación programática bajo seguimiento documental.",
   "current_bullets": [
-    "PP y Vox anuncian conjuntamente su primera iniciativa pública de la nueva legislatura: recurrir el resultado de Melilla ante la JEC y promover una comisión parlamentaria sobre garantías electorales.",
-    "El acuerdo eleva la atención sobre la relación PP–Vox y sobre garantías y procedimiento, sin acreditar fraude, resolución favorable ni pacto de Gobierno.",
-    "La comparación de programas publicada por DatosRTVE documenta amplias afinidades y desacuerdos concretos; no constituye un porcentaje de acuerdo político ni un programa negociado.",
-    "Vox mantiene la secuencia declarada de acordar primero medidas y tratar después responsabilidades, cargos y condiciones.",
-    "No se incorpora encuesta nueva ni se recalibran escenarios, MICMAC, parámetros o DEC-IH."
+    "La novedad admisible es la continuidad explícita de los contactos para un programa conjunto, comunicada después del corte anterior.",
+    "Vox declara que el programa es prioritario y que la forma del Consejo de Ministros es secundaria por ahora.",
+    "La comunicación sobre las conversaciones se centraliza; esta disciplina no permite inferir su contenido.",
+    "No consta al corte programa cerrado, pacto de coalición, reparto de carteras ni nombres.",
+    "Los factores sin evidencia nueva se mantienen en null; no se arrastran valores de jornadas anteriores."
   ],
   "path": [
     {
@@ -333,31 +333,38 @@
       "title": "PP y Vox sellan su primer acuerdo conjunto: impugnar el resultado de Melilla y promover una comisión electoral",
       "recalibration": "No",
       "state": "Interpretación y codificación pendientes de validación IH"
+    },
+    {
+      "id": "D-064",
+      "date": "2026-12-09",
+      "title": "PP y Vox siguen negociando el programa sin publicar todavía su contenido",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
     {
       "id": "G1",
       "name": "Gobierno PP-Vox de coalición",
-      "trend": "Lectura documental 2 conservada desde D-040; sin nueva probabilidad",
+      "trend": "Lectura documental 2 conservada; sin nueva probabilidad",
       "status": "marco conservado; interpretación pendiente IH"
     },
     {
       "id": "G2",
       "name": "PP monocolor con apoyo externo de Vox",
-      "trend": "Lectura documental 2 conservada desde D-040; sin nueva probabilidad",
+      "trend": "Lectura documental 2 conservada; sin nueva probabilidad",
       "status": "marco conservado; interpretación pendiente IH"
     },
     {
       "id": "G4",
       "name": "Reconstrucción progresista",
-      "trend": "Lectura documental 3 conservada desde D-040; sin nueva probabilidad",
+      "trend": "Lectura documental 3 conservada; sin nueva probabilidad",
       "status": "marco conservado; interpretación pendiente IH"
     },
     {
       "id": "G5",
       "name": "Bloqueo / repetición electoral",
-      "trend": "Lectura documental 1 conservada desde D-040; sin nueva probabilidad",
+      "trend": "Lectura documental 1 conservada; sin nueva probabilidad",
       "status": "marco conservado; interpretación pendiente IH"
     }
   ],
@@ -380,7 +387,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-062; pendiente IH.",
+    "mode": "Jornada ordinaria D-064; interpretación y codificación pendientes IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -388,20 +395,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.82-D062",
-    "cutoff": "2026-12-07",
-    "last_numeric_date": "2026-12-07",
+    "version": "v0.84-D064",
+    "cutoff": "2026-12-09",
+    "last_numeric_date": "2026-12-09",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-062 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-064 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-07",
-      "blocks": "2026-12-07",
-      "variables": "2026-12-07",
-      "territorial": "2026-12-07",
-      "signals": "2026-12-07"
+      "scenarios": "2026-12-09",
+      "blocks": "2026-12-09",
+      "variables": "2026-12-09",
+      "territorial": "2026-12-09",
+      "signals": "2026-12-09"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -449,13 +456,9 @@
     "daily_observations": []
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-061; pendiente IH.",
-    "summary": "Feijóo presenta una coalición con Vox como su fórmula prioritaria para dar estabilidad al nuevo Gobierno y espera cerrar antes del 23 de diciembre un acuerdo programático. La investidura se sitúa después de Reyes y todavía no se han negociado cargos ni carteras. Es un avance en la definición pública de la fórmula de Gobierno, no un pacto cerrado ni una probabilidad SOPHHIA.",
-    "validation": "Interpretación y codificación D-062 pendientes de validación humana",
-    "entry": "D-062",
-    "date": "2026-12-07",
-    "title": "Feijóo prioriza una coalición PP–Vox y sitúa el acuerdo programático antes del 23 de diciembre",
-    "cutoff": "09:30 CET"
+    "mode": "Jornada ordinaria D-064; interpretación y codificación pendientes IH.",
+    "summary": "PP y Vox continúan hablando sobre el programa del futuro Gobierno, pero todavía no han publicado las medidas ni han confirmado cómo se organizaría el Ejecutivo. SOPHHIA registra el avance como seguimiento documental, no como acuerdo cerrado.",
+    "validation": "Interpretación y codificación D-064 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -477,32 +480,50 @@
     "new_government_preference_publications": 0,
     "existing_study_document_extensions": 0
   },
-  "human_validation": "Interpretación y codificación D-062 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-064 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D062-F01",
-      "tipo": "Confirmatoria",
-      "tema": "Feijóo prioriza públicamente una coalición PP-Vox",
-      "alcance": "La posición oficial del PP concreta su fórmula preferida de Gobierno y refuerza el seguimiento explícito de la relación PP-Vox, sin acreditar todavía aceptación, composición o pacto final.",
+      "id": "D064-F01",
+      "tipo": "confirmatoria",
+      "tema": "Los contactos PP-Vox continúan bajo discreción",
+      "alcance": "RTVE informa de que las conversaciones avanzan para acordar un programa conjunto de Gobierno, mientras su directo de la mañana constata que el contenido sigue sin hacerse público.",
       "fuentes": [
-        "pp_coalicion_estable",
-        "rtve_coalicion_calendario",
-        "efe_coalicion_nochebuena"
+        "rtve_avance_negociacion_8d",
+        "rtve_directo_9d"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D062-F02",
-      "tipo": "Vigilancia",
-      "tema": "Acuerdo programático antes del 23 de diciembre e investidura después de Reyes",
-      "alcance": "El horizonte declarado ordena el seguimiento, pero la fecha institucional cierta es la constitución de las Cámaras; la investidura dependerá de consultas y propuesta de candidato.",
+      "id": "D064-F02",
+      "tipo": "confirmatoria",
+      "tema": "El programa se mantiene como prioridad declarada",
+      "alcance": "La portavoz de Vox sitúa como fundamental el programa y como secundaria, por ahora, la forma del futuro Consejo de Ministros. No consta un texto cerrado al corte.",
       "fuentes": [
-        "rtve_coalicion_calendario",
-        "efe_coalicion_nochebuena",
-        "moncloa_cortes_23dic"
+        "ondacero_programa_9d"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D064-F03",
+      "tipo": "vigilancia",
+      "tema": "Vox centraliza la comunicación de la negociación",
+      "alcance": "Una instrucción interna reproducida por El País pide a los cargos remitir las preguntas a una portavoz designada. Es una regla de comunicación, no evidencia del resultado de las conversaciones.",
+      "fuentes": [
+        "elpais_centralizacion_vox_9d"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D064-F04",
+      "tipo": "vigilancia",
+      "tema": "Persisten reservas sustantivas",
+      "alcance": "Al corte no se han publicado medidas acordadas, desacuerdos, carteras, nombres ni un pacto de coalición. La ausencia de publicidad se codifica como límite, no como vacío rellenado.",
+      "fuentes": [
+        "rtve_directo_9d",
+        "ondacero_programa_9d"
       ],
       "validacion": "pendiente_IH"
     }

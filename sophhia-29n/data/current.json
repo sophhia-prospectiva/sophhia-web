@@ -9,83 +9,83 @@
     "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
   ],
   "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
-  "codigo": "D-063",
-  "fecha": "2026-12-08",
-  "fecha_legible": "8 de diciembre de 2026",
+  "codigo": "D-064",
+  "fecha": "2026-12-09",
+  "fecha_legible": "9 de diciembre de 2026",
   "hora_corte": "09:30",
   "timezone": "Europe/Madrid",
-  "titulo": "PP y Vox sellan su primer acuerdo conjunto: impugnar el resultado de Melilla y promover una comisión electoral",
+  "titulo": "PP y Vox mantienen contactos sobre el programa, pero el contenido negociado sigue sin hacerse público",
   "recalibracion": false,
   "micmac_modificada": false,
-  "validacion": "Interpretación y codificación D-063 pendientes de validación humana",
+  "validacion": "Interpretación y codificación D-064 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "preparada_pendiente_verificacion",
-  "resumen": "PP y Vox anuncian conjuntamente que recurrirán ante la Junta Electoral Central el resultado de Melilla y promoverán una comisión de investigación sobre garantías censales y electorales. Es su primer acuerdo público de la nueva legislatura, pero no acredita todavía un pacto de Gobierno, un programa común cerrado ni reparto de responsabilidades.",
-  "resumen_ciudadana": "PP y Vox han anunciado juntos que recurrirán ante la Junta Electoral Central el resultado de Melilla y pedirán una comisión parlamentaria sobre las garantías del sistema electoral. Es su primer acuerdo público tras las elecciones, pero todavía no es un pacto de Gobierno ni incluye un programa cerrado o un reparto de ministerios.",
-  "senal_principal": "PP y Vox sellan su primer acuerdo conjunto: impugnar el resultado de Melilla y promover una comisión electoral",
-  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP-Vox=3; Participación=null (ausencia revisada); Bloqueo=null (ausencia revisada).",
-  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=2; Compatibilidad programática-territorial=2; Agendas territoriales complementarias=null (ausencia revisada).",
-  "decision": "D-063 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
-  "url": "diario/2026-12-08.html",
+  "estado_publicacion": "publicada_pendiente_verificacion_canonica",
+  "resumen": "La ventana D-064 confirma contactos discretos entre PP y Vox orientados a un programa conjunto y una comunicación más centralizada. Al corte de las 09:30 CET no existe texto público, pacto de coalición, reparto de carteras ni nombres acordados.",
+  "resumen_ciudadana": "PP y Vox continúan hablando sobre el programa del futuro Gobierno, pero todavía no han publicado las medidas ni han confirmado cómo se organizaría el Ejecutivo. SOPHHIA registra el avance como seguimiento documental, no como acuerdo cerrado.",
+  "senal_principal": "PP y Vox mantienen contactos sobre el programa, pero el contenido negociado sigue sin hacerse público",
+  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=null (ausencia revisada).",
+  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=1; Agendas territoriales complementarias=null (ausencia revisada).",
+  "decision": "D-064 queda pendiente de validación humana. Las DEC-IH anteriores conservan su alcance original.",
+  "url": "diario/2026-12-09.html",
   "fuentes_temporales": [
     {
-      "id": "pp_vox_comision_electoral",
-      "medio": "Partido Popular",
-      "titulo": "PP y VOX impulsarán una Comisión de Investigación sobre las garantías del sistema electoral",
-      "url": "https://www.pp.es/actualidad/articulos/pp-y-vox-impulsaran-una-comision-de-investigacion-sobre-las-garantias-del-sistema-electoral/",
-      "fecha_publicacion": "2026-12-07",
-      "fecha_consulta_real": "2026-12-08",
-      "evidencia_temporal": "Comunicado oficial conjunto, publicado el 7 de diciembre y anterior al corte. Anuncia impugnar ante la JEC el resultado de Melilla, examinar incidencias del voto exterior y promover una comisión de investigación en el Congreso.",
-      "reserva_temporal": "El comunicado formula iniciativas y alegaciones; no acredita por sí mismo fraude, irregularidades probadas ni resolución favorable de la JEC.",
-      "admitida_como_hecho_al_corte": true
-    },
-    {
-      "id": "efe_primer_acuerdo",
-      "medio": "EFE",
-      "titulo": "Primer pacto PP-Vox: impugnar las elecciones en Melilla y depurar el sistema electoral",
-      "url": "https://efe.com/espana/2026-12-07/primer-pacto-pp-vox-elecciones-melilla-sistema-electoral/",
-      "fecha_publicacion": "2026-12-07",
-      "fecha_consulta_real": "2026-12-08",
-      "evidencia_temporal": "EFE identifica el anuncio como el primer acuerdo público de ambas formaciones para la nueva legislatura y recoge que Vox prioriza cerrar medidas antes de discutir responsabilidades.",
-      "reserva_temporal": "La caracterización de primer pacto no equivale a pacto de Gobierno; no consta al corte programa cerrado, cargos ni carteras.",
-      "admitida_como_hecho_al_corte": true
-    },
-    {
-      "id": "rtve_garantias_electorales",
+      "id": "rtve_avance_negociacion_8d",
       "medio": "RTVE Noticias",
-      "titulo": "PP y VOX impulsarán una Comisión de Investigación sobre las garantías del sistema electoral",
-      "url": "https://www.rtve.es/noticias/20261207/pp-vox-comision-investigacion-garantias-sistema-electoral/17347312.shtml",
-      "fecha_publicacion": "2026-12-07",
-      "fecha_consulta_real": "2026-12-08",
-      "evidencia_temporal": "RTVE corrobora el anuncio conjunto, la futura comisión parlamentaria, la impugnación de Melilla y el examen del voto exterior.",
-      "reserva_temporal": "La cobertura informa de actuaciones anunciadas, no de irregularidades demostradas ni del resultado de los recursos.",
+      "titulo": "Los desencuentros entre Sánchez y Feijóo persisten con el traspaso de poderes mientras PP y Vox avanzan en sus negociaciones",
+      "url": "https://www.rtve.es/noticias/20261208/pp-vox-negociaciones-desencuentros-sanchez-feijoo-traspaso-poderes/17348242.shtml",
+      "fecha_publicacion": "2026-12-08T11:42:00+01:00",
+      "fecha_consulta_real": "2026-12-09",
+      "evidencia_temporal": "Publicado después del corte D-063 y antes del corte D-064. RTVE informa de contactos discretos orientados a un programa conjunto de Gobierno lo antes posible.",
+      "reserva_temporal": "No publica el texto negociado, sus medidas, desacuerdos, composición del Ejecutivo ni calendario vinculante.",
       "admitida_como_hecho_al_corte": true
     },
     {
-      "id": "rtve_comparacion_programas",
-      "medio": "RTVE Datos",
-      "titulo": "Vivienda, inmigración, cambio climático: lo que une y lo que separa a PP y Vox para formar gobierno",
-      "url": "https://www.rtve.es/noticias/20261207/vivienda-inmigracion-cambio-climatico-une-separa-a-pp-vox-para-formar-gobierno/17344405.shtml",
-      "fecha_publicacion": "2026-12-07",
-      "fecha_consulta_real": "2026-12-08",
-      "evidencia_temporal": "Análisis publicado antes del corte: 225 comparaciones, 95 coincidencias, 121 semejanzas con matices y 9 posiciones opuestas; describe afinidades y escollos programáticos.",
-      "reserva_temporal": "La similitud temática no es porcentaje de acuerdo político ni sustituye un texto negociado; se usa sólo como contexto documental.",
+      "id": "rtve_directo_9d",
+      "medio": "RTVE Noticias",
+      "titulo": "Última hora política en España: persiste el silencio en las negociaciones PP-Vox",
+      "url": "https://www.rtve.es/noticias/20261209/ultima-hora-politica-espana-directo-video-cronica/17349030.shtml",
+      "fecha_publicacion": "2026-12-09T08:51:00+01:00",
+      "fecha_consulta_real": "2026-12-09",
+      "evidencia_temporal": "Publicado y actualizado antes de las 09:30 CET. Corrobora continuidad de los contactos y ausencia de novedades públicas sobre su contenido.",
+      "reserva_temporal": "Un directo abierto puede actualizarse después del corte; sólo se admite la versión y hora observadas antes de las 09:30.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "elpais_centralizacion_vox_9d",
+      "medio": "El País",
+      "titulo": "Vox centraliza la comunicación sobre la negociación con el PP",
+      "url": "https://elpais.com/espana/2026-12-09/ultima-hora-de-la-actualidad-politica-en-directo.html",
+      "fecha_publicacion": "2026-12-09T07:06:00+01:00",
+      "fecha_consulta_real": "2026-12-09",
+      "evidencia_temporal": "La información, publicada antes del corte, reproduce una instrucción interna que centraliza en una portavoz las declaraciones sobre el escenario posterior al 29-N y las negociaciones.",
+      "reserva_temporal": "La disciplina de comunicación no prueba acuerdo, desacuerdo, contenido cerrado ni decisión sobre carteras.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "ondacero_programa_9d",
+      "medio": "Onda Cero",
+      "titulo": "Lo que se sabe de las negociaciones PP-Vox para el nuevo Gobierno",
+      "url": "https://www.ondacero.es/noticias/espana/que-sabe-negociaciones-ppvox-nuevo-gobierno-feijoo-busca-perfiles-tecnicos-vox-insiste-programa-sistema-electoral_202612096b18f6b0cbdd9a279d951bf7.html",
+      "fecha_publicacion": "2026-12-09T07:35:00+01:00",
+      "fecha_consulta_real": "2026-12-09",
+      "evidencia_temporal": "Publicado antes del corte. Recoge que Vox considera fundamental pactar primero el programa y secundaria, por ahora, la forma del Consejo de Ministros.",
+      "reserva_temporal": "Son declaraciones sobre prioridades negociadoras; no acreditan programa acordado, coalición cerrada ni reparto de responsabilidades.",
       "admitida_como_hecho_al_corte": true
     }
   ],
-  "sync_version": "2026-12-08-D063",
+  "sync_version": "2026-12-09-D064",
   "ventana_novedades": {
-    "desde_exclusivo": "2026-12-07T09:30:00+01:00",
-    "hasta_inclusivo": "2026-12-08T09:30:00+01:00",
+    "desde_exclusivo": "2026-12-08T09:30:00+01:00",
+    "hasta_inclusivo": "2026-12-09T09:30:00+01:00",
     "timezone": "Europe/Madrid"
   },
   "anterior": {
-    "codigo": "D-062",
-    "fecha": "2026-12-07",
-    "fecha_legible": "7 de diciembre de 2026",
-    "titulo": "Feijóo prioriza una coalición PP–Vox y sitúa el acuerdo programático antes del 23 de diciembre",
-    "url": "diario/2026-12-07.html",
-    "estado": "Interpretación y codificación D-062 pendientes de validación humana"
+    "codigo": "D-063",
+    "fecha": "2026-12-08",
+    "fecha_legible": "8 de diciembre de 2026",
+    "titulo": "PP y Vox sellan su primer acuerdo conjunto: impugnar el resultado de Melilla y promover una comisión electoral",
+    "url": "diario/2026-12-08.html",
+    "estado": "Interpretación y codificación D-063 pendientes de validación humana"
   },
   "demoscopia": {
     "estudios_de_voto_incorporados_hoy": 0,
@@ -114,74 +114,84 @@
   "codificacion": {
     "metodo": "REG-SERIES-29N-001",
     "version_regla": "1.0",
-    "estado": "codificacion_D063_pendiente_IH",
-    "ultima_fecha_codificada": "2026-12-08",
-    "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. La actuación conjunta eleva PP-Vox y Garantías/procedimiento; Melilla y la comparación programática activan seguimiento territorial sin inferir acuerdo de Gobierno."
+    "estado": "codificacion_D064_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-09",
+    "nota": "Valores calculados desde unidades documentales admisibles; null por ausencia revisada; escenarios conservados."
   },
-  "corte_iso": "2026-12-08T09:30:00+01:00",
+  "corte_iso": "2026-12-09T09:30:00+01:00",
   "zona_corte": "CET",
   "cambios": [
-    "PP y Vox anuncian conjuntamente su primera iniciativa pública de la nueva legislatura: recurrir el resultado de Melilla ante la JEC y promover una comisión parlamentaria sobre garantías electorales.",
-    "El acuerdo eleva la atención sobre la relación PP–Vox y sobre garantías y procedimiento, sin acreditar fraude, resolución favorable ni pacto de Gobierno.",
-    "La comparación de programas publicada por DatosRTVE documenta amplias afinidades y desacuerdos concretos; no constituye un porcentaje de acuerdo político ni un programa negociado.",
-    "Vox mantiene la secuencia declarada de acordar primero medidas y tratar después responsabilidades, cargos y condiciones.",
-    "No se incorpora encuesta nueva ni se recalibran escenarios, MICMAC, parámetros o DEC-IH."
+    "La novedad admisible es la continuidad explícita de los contactos para un programa conjunto, comunicada después del corte anterior.",
+    "Vox declara que el programa es prioritario y que la forma del Consejo de Ministros es secundaria por ahora.",
+    "La comunicación sobre las conversaciones se centraliza; esta disciplina no permite inferir su contenido.",
+    "No consta al corte programa cerrado, pacto de coalición, reparto de carteras ni nombres.",
+    "Los factores sin evidencia nueva se mantienen en null; no se arrastran valores de jornadas anteriores."
   ],
   "senales": [
     {
-      "id": "D063-F01",
-      "tipo": "Confirmatoria",
-      "tema": "Primera actuación pública conjunta PP-Vox",
-      "alcance": "La impugnación coordinada y la comisión anunciada constituyen cooperación política verificable y elevan Relación PP-Vox y Garantías/procedimiento a atención alta, sin acreditar acuerdo de Gobierno.",
+      "id": "D064-F01",
+      "tipo": "confirmatoria",
+      "tema": "Los contactos PP-Vox continúan bajo discreción",
+      "alcance": "RTVE informa de que las conversaciones avanzan para acordar un programa conjunto de Gobierno, mientras su directo de la mañana constata que el contenido sigue sin hacerse público.",
       "fuentes": [
-        "pp_vox_comision_electoral",
-        "efe_primer_acuerdo",
-        "rtve_garantias_electorales"
+        "rtve_avance_negociacion_8d",
+        "rtve_directo_9d"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D063-F02",
-      "tipo": "Vigilancia",
-      "tema": "Compatibilidad programática con afinidades y desacuerdos",
-      "alcance": "La comparación documental de programas permite seguimiento explícito, pero sus similitudes temáticas no equivalen a compromisos negociados ni a probabilidad de pacto.",
+      "id": "D064-F02",
+      "tipo": "confirmatoria",
+      "tema": "El programa se mantiene como prioridad declarada",
+      "alcance": "La portavoz de Vox sitúa como fundamental el programa y como secundaria, por ahora, la forma del futuro Consejo de Ministros. No consta un texto cerrado al corte.",
       "fuentes": [
-        "rtve_comparacion_programas"
+        "ondacero_programa_9d"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D064-F03",
+      "tipo": "vigilancia",
+      "tema": "Vox centraliza la comunicación de la negociación",
+      "alcance": "Una instrucción interna reproducida por El País pide a los cargos remitir las preguntas a una portavoz designada. Es una regla de comunicación, no evidencia del resultado de las conversaciones.",
+      "fuentes": [
+        "elpais_centralizacion_vox_9d"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D064-F04",
+      "tipo": "vigilancia",
+      "tema": "Persisten reservas sustantivas",
+      "alcance": "Al corte no se han publicado medidas acordadas, desacuerdos, carteras, nombres ni un pacto de coalición. La ausencia de publicidad se codifica como límite, no como vacío rellenado.",
+      "fuentes": [
+        "rtve_directo_9d",
+        "ondacero_programa_9d"
       ],
       "validacion": "pendiente_IH"
     }
   ],
   "escenarios_lectura_documental": {
-    "id": "D-063-CTX",
+    "id": "D-064-CTX",
     "type": "context",
-    "origin": "D-040",
-    "text": "Se mantiene expresamente la lectura documental heredada de D-040: G1/G2/G4/G5 = 2/2/3/1. La primera actuación conjunta PP-Vox es cooperación política verificable, no una probabilidad SOPHHIA ni un pacto de Gobierno cerrado. A-000, MICMAC, parámetros y DEC-IH permanecen intactos.",
+    "origin": "D-063",
+    "text": "Se conservan exactamente las lecturas documentales G1/G2/G4/G5 = 2/2/3/1. La continuidad de contactos no constituye una probabilidad ni autoriza recalibrar A-000, MICMAC, parámetros o DEC-IH.",
     "scenario_levels": {
-      "G1 · PP-Vox coalición": 2,
+      "G1 · PP‑Vox coalición": 2,
       "G2 · PP apoyo Vox": 2,
       "G4 · Reconstrucción progresista": 3,
       "G5 · Bloqueo/repetición": 1
     }
   },
-  "dimension_territorial": "Veto/bisagra territorial=2 registra el conflicto procedimental localizado en Melilla y Compatibilidad programática-territorial=2 el seguimiento explícito de coincidencias y desacuerdos. No se infiere veto efectivo ni acuerdo territorial; agendas catalana, vasca y complementarias quedan null justificado.",
+  "dimension_territorial": "No hay contenido territorial específico publicado en la ventana. La compatibilidad programática-territorial recibe nivel 1 sólo como contexto del programa conjunto; agendas catalana, vasca, veto/bisagra y agendas complementarias quedan en null justificado.",
   "incertidumbres": [
-    "La impugnación anunciada no acredita irregularidades probadas ni anticipa la decisión de la Junta Electoral Central.",
-    "El primer acuerdo público conjunto no es un pacto de Gobierno ni contiene programa común firmado, cargos o carteras.",
-    "La comparación de programas de RTVE mide proximidad documental y contraste cualitativo, no porcentaje de acuerdo político."
+    "No se conoce el texto negociado ni qué medidas han sido aceptadas o rechazadas.",
+    "No consta decisión pública sobre coalición, apoyo externo, ministerios o nombres.",
+    "La centralización comunicativa no permite inferir cohesión interna ni ausencia de desacuerdos."
   ],
   "proximas_comprobaciones": [
-    "Comprobar la presentación y resolución de la impugnación ante la JEC y la constitución efectiva de la comisión.",
-    "Vigilar la publicación de un acuerdo programático verificable y separar medidas, composición del Ejecutivo e investidura.",
-    "Mantener las alegaciones electorales diferenciadas de hechos probados y resoluciones institucionales."
-  ],
-  "verificacion_publicacion": {
-    "estado": "pendiente",
-    "verificada_en": null,
-    "commit_editorial": null,
-    "canonicas": [
-      "https://sophhia.com/sophhia-29n/",
-      "https://sophhia.com/sophhia-29n/ciudadana/"
-    ],
-    "control": "Pendiente de despliegue y comparación exacta de bytes."
-  }
+    "Comprobar si ambos partidos publican un documento programático o acuerdos parciales verificables.",
+    "Separar siempre declaraciones de prioridad, contenido pactado y decisiones sobre la forma del Gobierno.",
+    "Mantener la reserva sobre territorios y carteras mientras no exista evidencia específica anterior al corte."
+  ]
 }
