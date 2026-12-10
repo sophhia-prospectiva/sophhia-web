@@ -9,7 +9,7 @@ const definitions=[
 ];
 const colors=['a','b','d','e','c','f'];
 const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const dateLabel=d=>new Intl.DateTimeFormat('es-ES',{day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(d+'T12:00:00Z'));
+const dateLabel=d=>new Intl.DateTimeFormat('es-ES',{day:'numeric',month:'short',timeZone:'UTC'}).format(new Date(String(d).slice(0,10)+'T12:00:00Z'));
 const numeric=x=>typeof x==='number'&&Number.isFinite(x);
 function renderChart(data,key,width){
  const timeline=data.timeline,series=data[key], W=Math.max(240,Math.round(width||900)),H=W<420?270:300;
