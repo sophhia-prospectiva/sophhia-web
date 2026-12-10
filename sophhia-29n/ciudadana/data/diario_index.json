@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-09",
+  "ultima_actualizacion": "2026-12-10",
   "entradas": [
+    {
+      "codigo": "D-065",
+      "fecha": "2026-12-10",
+      "titulo": "Una fundación vinculada a Vox defiende la coalición, pero el acuerdo aún no está cerrado",
+      "url": "diario/2026-12-10.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-064",
       "fecha": "2026-12-09",

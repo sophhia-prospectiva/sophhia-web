@@ -1,24 +1,24 @@
 {
-  "version": "v0.84-D064",
-  "updated": "2026-12-09",
+  "version": "v0.85-D065",
+  "updated": "2026-12-10",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 9 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 10 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-064",
+  "current_entry": "D-065",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-064 preparada; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-065 preparada; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
   "main_uncertainty": "No se conoce el texto negociado ni qué medidas han sido aceptadas o rechazadas.",
   "watch_variable": "Relación PP‑Vox",
   "social_axis": "Cooperación PP-Vox, garantías electorales y negociación programática bajo seguimiento documental.",
   "current_bullets": [
-    "La novedad admisible es la continuidad explícita de los contactos para un programa conjunto, comunicada después del corte anterior.",
-    "Vox declara que el programa es prioritario y que la forma del Consejo de Ministros es secundaria por ahora.",
-    "La comunicación sobre las conversaciones se centraliza; esta disciplina no permite inferir su contenido.",
-    "No consta al corte programa cerrado, pacto de coalición, reparto de carteras ni nombres.",
+    "Disenso formula públicamente una preferencia explícita por una coalición PP-Vox.",
+    "El País informa de una recepción favorable en fuentes del PP, sin pronunciamiento formal conjunto.",
+    "La forma del futuro Gobierno gana visibilidad pública, aunque no existe todavía pacto firmado.",
+    "No consta al corte programa conjunto publicado, reparto de carteras ni nombres.",
     "Los factores sin evidencia nueva se mantienen en null; no se arrastran valores de jornadas anteriores."
   ],
   "path": [
@@ -340,6 +340,13 @@
       "title": "PP y Vox siguen negociando el programa sin publicar todavía su contenido",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-065",
+      "date": "2026-12-10",
+      "title": "Una fundación vinculada a Vox defiende la coalición, pero el acuerdo aún no está cerrado",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -387,7 +394,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-064; interpretación y codificación pendientes IH.",
+    "mode": "Jornada ordinaria D-065; interpretación y codificación pendientes IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -395,20 +402,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.84-D064",
-    "cutoff": "2026-12-09",
-    "last_numeric_date": "2026-12-09",
+    "version": "v0.85-D065",
+    "cutoff": "2026-12-10",
+    "last_numeric_date": "2026-12-10",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-064 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-065 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-09",
-      "blocks": "2026-12-09",
-      "variables": "2026-12-09",
-      "territorial": "2026-12-09",
-      "signals": "2026-12-09"
+      "scenarios": "2026-12-10",
+      "blocks": "2026-12-10",
+      "variables": "2026-12-10",
+      "territorial": "2026-12-10",
+      "signals": "2026-12-10"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -456,9 +463,9 @@
     "daily_observations": []
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-064; interpretación y codificación pendientes IH.",
-    "summary": "PP y Vox continúan hablando sobre el programa del futuro Gobierno, pero todavía no han publicado las medidas ni han confirmado cómo se organizaría el Ejecutivo. SOPHHIA registra el avance como seguimiento documental, no como acuerdo cerrado.",
-    "validation": "Interpretación y codificación D-064 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-065; interpretación y codificación pendientes IH.",
+    "summary": "Una fundación presidida por Santiago Abascal ha defendido públicamente que PP y Vox formen una coalición. La señal acerca esa posibilidad, pero todavía no hay acuerdo firmado, programa común publicado ni reparto de responsabilidades.",
+    "validation": "Interpretación y codificación D-065 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -480,50 +487,50 @@
     "new_government_preference_publications": 0,
     "existing_study_document_extensions": 0
   },
-  "human_validation": "Interpretación y codificación D-064 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-065 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D064-F01",
+      "id": "D065-F01",
       "tipo": "confirmatoria",
-      "tema": "Los contactos PP-Vox continúan bajo discreción",
-      "alcance": "RTVE informa de que las conversaciones avanzan para acordar un programa conjunto de Gobierno, mientras su directo de la mañana constata que el contenido sigue sin hacerse público.",
+      "tema": "Disenso defiende públicamente una coalición PP-Vox",
+      "alcance": "La fundación presidida por Santiago Abascal afirma que sólo una coalición bien entendida puede aprovechar la oportunidad abierta por el resultado electoral y que un Gobierno de coalición deberá contar con lo que Vox aporta.",
       "fuentes": [
-        "rtve_avance_negociacion_8d",
-        "rtve_directo_9d"
+        "disenso_coalicion_9d"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D064-F02",
+      "id": "D065-F02",
       "tipo": "confirmatoria",
-      "tema": "El programa se mantiene como prioridad declarada",
-      "alcance": "La portavoz de Vox sitúa como fundamental el programa y como secundaria, por ahora, la forma del futuro Consejo de Ministros. No consta un texto cerrado al corte.",
+      "tema": "Fuentes del PP reciben favorablemente esa posición",
+      "alcance": "El País informa antes del corte de que fuentes del PP consideran positiva la señal de Disenso y ven la coalición como opción de estabilidad. No consta pronunciamiento formal conjunto.",
       "fuentes": [
-        "ondacero_programa_9d"
+        "elpais_reaccion_pp_10d"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D064-F03",
+      "id": "D065-F03",
       "tipo": "vigilancia",
-      "tema": "Vox centraliza la comunicación de la negociación",
-      "alcance": "Una instrucción interna reproducida por El País pide a los cargos remitir las preguntas a una portavoz designada. Es una regla de comunicación, no evidencia del resultado de las conversaciones.",
+      "tema": "La señal procede de una entidad vinculada, no del órgano negociador",
+      "alcance": "La autoría institucional del editorial permite documentar una preferencia política, pero no sustituye una decisión formal de Vox ni acredita aceptación del PP.",
       "fuentes": [
-        "elpais_centralizacion_vox_9d"
+        "disenso_coalicion_9d",
+        "ser_pulso_10d"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D064-F04",
+      "id": "D065-F04",
       "tipo": "vigilancia",
-      "tema": "Persisten reservas sustantivas",
-      "alcance": "Al corte no se han publicado medidas acordadas, desacuerdos, carteras, nombres ni un pacto de coalición. La ausencia de publicidad se codifica como límite, no como vacío rellenado.",
+      "tema": "Persisten reservas sobre programa y composición",
+      "alcance": "Al corte no se han publicado el programa pactado, medidas aceptadas o rechazadas, ministerios, nombres ni un acuerdo de coalición firmado. La hipótesis de coalición gana visibilidad, pero no se registra como pacto concluido.",
       "fuentes": [
-        "rtve_directo_9d",
-        "ondacero_programa_9d"
+        "disenso_coalicion_9d",
+        "elpais_reaccion_pp_10d"
       ],
       "validacion": "pendiente_IH"
     }
