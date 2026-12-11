@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-10",
+  "ultima_actualizacion": "2026-12-11",
   "entradas": [
+    {
+      "codigo": "D-066",
+      "fecha": "2026-12-11",
+      "titulo": "PP y Vox confirman avances programáticos y entendimiento total, sin decidir aún la fórmula de Gobierno",
+      "url": "diario/2026-12-11.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-065",
       "fecha": "2026-12-10",

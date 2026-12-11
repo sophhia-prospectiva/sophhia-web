@@ -1,25 +1,25 @@
 {
-  "version": "v0.85-D065",
-  "updated": "2026-12-10",
+  "version": "v0.86-D066",
+  "updated": "2026-12-11",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 10 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 11 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-065",
+  "current_entry": "D-066",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-065 preparada; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-066 preparada; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
   "main_uncertainty": "No se conoce el texto negociado ni qué medidas han sido aceptadas o rechazadas.",
   "watch_variable": "Relación PP‑Vox",
   "social_axis": "Cooperación PP-Vox, garantías electorales y negociación programática bajo seguimiento documental.",
   "current_bullets": [
-    "Disenso formula públicamente una preferencia explícita por una coalición PP-Vox.",
-    "El País informa de una recepción favorable en fuentes del PP, sin pronunciamiento formal conjunto.",
-    "La forma del futuro Gobierno gana visibilidad pública, aunque no existe todavía pacto firmado.",
-    "No consta al corte programa conjunto publicado, reparto de carteras ni nombres.",
-    "Los factores sin evidencia nueva se mantienen en null; no se arrastran valores de jornadas anteriores."
+    "PP y Vox confirman los primeros encuentros presenciales entre sus equipos negociadores.",
+    "Ambas formaciones declaran avances programáticos y un ánimo de entendimiento total.",
+    "La fórmula de colaboración —coalición o apoyo externo— no se había abordado al corte.",
+    "No consta programa conjunto publicado, acuerdo firmado, reparto de carteras ni nombres.",
+    "Los factores sin evidencia nueva permanecen en null; no se arrastran valores anteriores."
   ],
   "path": [
     {
@@ -347,6 +347,13 @@
       "title": "Una fundación vinculada a Vox defiende la coalición, pero el acuerdo aún no está cerrado",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-066",
+      "date": "2026-12-11",
+      "title": "PP y Vox confirman avances programáticos y entendimiento total, sin decidir aún la fórmula de Gobierno",
+      "recalibration": "No",
+      "state": "Interpretación y codificación D-066 pendientes de validación humana"
     }
   ],
   "scenarios": [
@@ -394,7 +401,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-065; interpretación y codificación pendientes IH.",
+    "mode": "Jornada ordinaria D-066; interpretación y codificación pendientes IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -402,20 +409,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.85-D065",
-    "cutoff": "2026-12-10",
-    "last_numeric_date": "2026-12-10",
+    "version": "v0.86-D066",
+    "cutoff": "2026-12-11",
+    "last_numeric_date": "2026-12-11",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-065 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-066 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-10",
-      "blocks": "2026-12-10",
-      "variables": "2026-12-10",
-      "territorial": "2026-12-10",
-      "signals": "2026-12-10"
+      "scenarios": "2026-12-11",
+      "blocks": "2026-12-11",
+      "variables": "2026-12-11",
+      "territorial": "2026-12-11",
+      "signals": "2026-12-11"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -462,11 +469,7 @@
     "base_label": "Referencia estructural MICMAC v0.2; sus estados no son puntuaciones nuevas del día.",
     "daily_observations": []
   },
-  "current_reading": {
-    "mode": "Jornada ordinaria D-065; interpretación y codificación pendientes IH.",
-    "summary": "Una fundación presidida por Santiago Abascal ha defendido públicamente que PP y Vox formen una coalición. La señal acerca esa posibilidad, pero todavía no hay acuerdo firmado, programa común publicado ni reparto de responsabilidades.",
-    "validation": "Interpretación y codificación D-065 pendientes de validación humana"
-  },
+  "current_reading": "PP y Vox comunicaron que sus equipos han celebrado los primeros encuentros presenciales y que avanzan en el ámbito programático y en los ejes del futuro Ejecutivo. Al corte de las 09:30 CET no habían abordado la fórmula de colaboración; tampoco consta programa conjunto publicado, acuerdo firmado, reparto de carteras ni nombres.",
   "explorer": {
     "status": "incorporado como pieza experimental",
     "code": "FE.5-29N-001",
@@ -536,9 +539,11 @@
     }
   ],
   "publication_verification": {
-    "status": "pending",
+    "status": "preparada_pendiente_despliegue",
     "verified_at": null,
     "editorial_commit": null,
-    "canonical_bytes_match": false
+    "canonical_bytes_match": false,
+    "entry": "D-066",
+    "cutoff": "2026-12-11T09:30:00+01:00"
   }
 }
