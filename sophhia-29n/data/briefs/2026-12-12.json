@@ -1,0 +1,188 @@
+{
+  "contrato": "CP-29N-F0 v0.1 + Anexo A",
+  "protocolo": "P001 + P001-E001",
+  "capa": "F2-MICMAC-001 v0.2",
+  "modo": "Modo A · Aproximación heurística estructurada",
+  "revision_abierta": true,
+  "protocolos_consultados": [
+    "P001-E001: texto disponible",
+    "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
+  ],
+  "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
+  "codigo": "D-067",
+  "fecha": "2026-12-12",
+  "fecha_legible": "12 de diciembre de 2026",
+  "hora_corte": "09:30",
+  "timezone": "Europe/Madrid",
+  "titulo": "Vox sitúa el pacto aún en fase inicial y anticipa algún acuerdo antes del 23 de diciembre",
+  "recalibracion": false,
+  "micmac_modificada": false,
+  "validacion": "Interpretación y codificación D-067 pendientes de validación humana",
+  "decision_id": null,
+  "estado_publicacion": "publicada_pendiente_verificacion",
+  "resumen": "Vox afirmó que el pacto con el PP no está ni siquiera cerca de estar redactado y que la negociación avanza punto por punto. Espera que exista algún acuerdo antes de la constitución de las Cortes del 23 de diciembre, aunque al corte no se conocen su alcance, la fórmula de Gobierno, el programa conjunto, las carteras ni los nombres.",
+  "resumen_ciudadana": "Vox explica que el acuerdo con el PP todavía está en una fase muy inicial y que se negocia punto por punto. Confía en alcanzar algún acuerdo antes del 23 de diciembre, pero aún no se sabe qué incluirá ni si Vox entrará en el Gobierno.",
+  "senal_principal": "Vox sitúa el pacto aún en fase inicial y anticipa algún acuerdo antes del 23 de diciembre",
+  "variable_vigilancia": "Relación PP‑Vox=3; Fragmentación izquierda=null (ausencia revisada); Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Participación=null (ausencia revisada); Bloqueo=null (ausencia revisada).",
+  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=2; Agendas territoriales complementarias=null (ausencia revisada).",
+  "decision": "D-067 queda pendiente de validación humana. Las DEC-IH anteriores conservan exclusivamente su alcance original.",
+  "url": "diario/2026-12-12.html",
+  "fuentes_temporales": [
+    {
+      "id": "efe_figaredo_11d",
+      "medio": "EFE",
+      "titulo": "Vox dice que el pacto de gobierno con el PP «no está ni siquiera cerca de estar redactado»",
+      "url": "https://efe.com/espana/2026-12-11/vox-pacto-gobierno-pp/",
+      "fecha_publicacion": "2026-12-11",
+      "evidencia_temporal": "Publicada el 11 de diciembre, antes del corte D-067. Recoge que la negociación está en fase inicial, avanza punto por punto y que Vox espera algún acuerdo antes del 23 de diciembre.",
+      "reserva_temporal": "La expectativa no acredita texto pactado, alcance, fórmula de Gobierno, carteras o nombres.",
+      "fecha_consulta_real": "2026-12-12",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "rtve_figaredo_11d",
+      "medio": "RTVE",
+      "titulo": "Vox asegura que el pacto con el PP aún no está redactado y exige un giro de 180 grados",
+      "url": "https://www.rtve.es/noticias/20261211/vox-pacto-pp-no-redactado/16865921.shtml",
+      "fecha_publicacion": "2026-12-11",
+      "evidencia_temporal": "Publicada antes del corte. Documenta la fase temprana y las prioridades declaradas por Vox.",
+      "reserva_temporal": "Las posiciones de Vox no se registran como aceptadas por el PP.",
+      "fecha_consulta_real": "2026-12-12",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "rne_figaredo_11d",
+      "medio": "RNE",
+      "titulo": "Entrevista a José María Figaredo",
+      "url": "https://www.rtve.es/play/audios/las-mananas-de-rne-josep-cuni/jose-maria-figaredo-vox-pacto-pp/16865867/",
+      "fecha_publicacion": "2026-12-11",
+      "evidencia_temporal": "Fuente audiovisual directa disponible antes del corte; confirma la previsión de acuerdos programáticos antes del 23 de diciembre, con alcance todavía desconocido.",
+      "reserva_temporal": "No acredita acuerdo cerrado ni composición del Ejecutivo.",
+      "fecha_consulta_real": "2026-12-12",
+      "admitida_como_hecho_al_corte": true
+    }
+  ],
+  "sync_version": "2026-12-12-D067",
+  "ventana_novedades": {
+    "desde_exclusivo": "2026-12-11T09:30:00+01:00",
+    "hasta_inclusivo": "2026-12-12T09:30:00+01:00",
+    "timezone": "Europe/Madrid"
+  },
+  "anterior": {
+    "codigo": "D-066",
+    "fecha": "2026-12-11",
+    "fecha_legible": "11 de diciembre de 2026",
+    "titulo": "PP y Vox confirman avances programáticos y entendimiento total, sin decidir aún la fórmula de Gobierno",
+    "url": "diario/2026-12-11.html",
+    "estado": "Interpretación y codificación D-066 pendientes de validación humana"
+  },
+  "demoscopia": {
+    "estudios_de_voto_incorporados_hoy": 0,
+    "estudios_en_historico": 33,
+    "casas_en_panel": 9,
+    "nuevas_estimaciones_nacionales_voto_verificadas": 0,
+    "nuevas_publicaciones_preferencias_gobierno": 0,
+    "ampliaciones_documentales_estudios_existentes": 0,
+    "ultima_incorporacion_cuantitativa_voto": "2026-11-23",
+    "resultado_busqueda": "No se incorpora ninguna estimación nueva de voto.",
+    "agregacion": "Sin agregación nueva; se conserva el histórico con sus fechas y reservas.",
+    "limite": "Las estimaciones vigentes pertenecen a sus institutos. NC Report, Data10, Celeste Tel, CIS y el estudio del Senado mantienen reservas específicas.",
+    "documentos_excluidos_del_corte": [],
+    "documentos_no_incorporados_por_ficha_incompleta": [
+      "Sondeos internos citados sin ficha técnica pública completa"
+    ],
+    "modelos_secundarios_revisados": [],
+    "fecha_revision": "2026-12-12",
+    "hora_revision": "09:30 CET",
+    "nuevas_encuestas_nacionales_admitidas": 0,
+    "exclusiones": [
+      "Ikerfel · País Vasco · ámbito territorial",
+      "SyM Consulting · Comunitat Valenciana · ámbito territorial"
+    ]
+  },
+  "codificacion": {
+    "metodo": "REG-SERIES-29N-001",
+    "version_regla": "1.0",
+    "estado": "codificacion_D067_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-12",
+    "nota": "Valores calculados desde cuatro unidades documentales. Null por ausencia revisada. Sin recalibración."
+  },
+  "corte_iso": "2026-12-12T09:30:00+01:00",
+  "zona_corte": "CET",
+  "cambios": [
+    "Vox rebaja la expectativa de cierre inmediato: el pacto no está cerca de estar redactado.",
+    "La negociación se describe como punto por punto y todavía en una fase muy inicial.",
+    "El 23 de diciembre aparece como primer hito procedimental para algún acuerdo, sin alcance ni detalle acreditados.",
+    "Vox enuncia prioridad nacional, desregulación y remigración como prioridades propias; no constan aceptadas por el PP.",
+    "No hay programa conjunto publicado, acuerdo firmado, fórmula de Gobierno, carteras ni nombres; los demás factores quedan en null justificado."
+  ],
+  "senales": [
+    {
+      "id": "D067-F01",
+      "tipo": "confirmatoria",
+      "tema": "La negociación continúa punto por punto",
+      "alcance": "Vox describe las conversaciones como muy iniciales y afirma que el pacto todavía no está cerca de estar redactado.",
+      "fuentes": [
+        "efe_figaredo_11d",
+        "rtve_figaredo_11d"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D067-F02",
+      "tipo": "confirmatoria",
+      "tema": "El 23 de diciembre se fija como primer hito",
+      "alcance": "Vox espera algún acuerdo antes de la constitución de las Cortes, aunque desconoce su alcance y detalle.",
+      "fuentes": [
+        "efe_figaredo_11d",
+        "rne_figaredo_11d"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D067-F03",
+      "tipo": "vigilancia",
+      "tema": "Prioridades de Vox sin aceptación acreditada del PP",
+      "alcance": "Prioridad nacional, desregulación y remigración se registran como posiciones de Vox, no como programa conjunto.",
+      "fuentes": [
+        "efe_figaredo_11d",
+        "rtve_figaredo_11d"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D067-F04",
+      "tipo": "vigilancia",
+      "tema": "La fórmula de Gobierno permanece abierta",
+      "alcance": "No consta decisión sobre coalición o apoyo externo, ni programa publicado, carteras o nombres.",
+      "fuentes": [
+        "efe_figaredo_11d",
+        "rne_figaredo_11d"
+      ],
+      "validacion": "pendiente_IH"
+    }
+  ],
+  "escenarios_lectura_documental": {
+    "id": "D-067-CTX",
+    "type": "context",
+    "origin": "D-066",
+    "text": "G1/G2/G4/G5 = 2/2/3/1 conservados; no son probabilidades ni autorizan recalibración.",
+    "scenario_levels": {
+      "G1 · PP‑Vox coalición": 2,
+      "G2 · PP apoyo Vox": 2,
+      "G4 · Reconstrucción progresista": 3,
+      "G5 · Bloqueo/repetición": 1
+    }
+  },
+  "dimension_territorial": "Compatibilidad programática-territorial=2 por seguimiento explícito; no acredita acuerdo. Las restantes series territoriales quedan en null justificado.",
+  "incertidumbres": [
+    "La expectativa de algún acuerdo antes del 23 de diciembre no acredita que exista ya un texto pactado.",
+    "Las prioridades declaradas por Vox no equivalen a medidas aceptadas por el PP ni a programa de Gobierno.",
+    "Continúan abiertas la coalición, el apoyo externo y otras fórmulas de colaboración."
+  ],
+  "proximas_comprobaciones": [
+    "Comprobar si PP y Vox publican un texto programático común antes de la constitución de las Cortes.",
+    "Distinguir acuerdos parciales, acuerdo de investidura y acuerdo de Gobierno.",
+    "No inferir ministerios, nombres o compromisos territoriales sin documento o declaración acreditada."
+  ]
+}

@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-11",
+  "ultima_actualizacion": "2026-12-12",
   "entradas": [
+    {
+      "codigo": "D-067",
+      "fecha": "2026-12-12",
+      "titulo": "Vox sitúa el pacto aún en fase inicial y anticipa algún acuerdo antes del 23 de diciembre",
+      "url": "diario/2026-12-12.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-066",
       "fecha": "2026-12-11",
