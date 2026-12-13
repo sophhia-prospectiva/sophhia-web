@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-12",
+  "ultima_actualizacion": "2026-12-13",
   "entradas": [
+    {
+      "codigo": "D-068",
+      "fecha": "2026-12-13",
+      "titulo": "La JEC rechaza 35 recursos sobre el voto exterior mientras PP y Vox aceleran la negociación",
+      "url": "diario/2026-12-13.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-067",
       "fecha": "2026-12-12",

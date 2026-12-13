@@ -1,25 +1,25 @@
 {
-  "version": "v0.87-D067",
-  "updated": "2026-12-12",
+  "version": "v0.88-D068",
+  "updated": "2026-12-13",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 12 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 13 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-067",
+  "current_entry": "D-068",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-067 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-068 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "La expectativa de algún acuerdo antes del 23 de diciembre no acredita que exista ya un texto pactado.",
-  "watch_variable": "Relación PP‑Vox; compatibilidad programática-territorial",
-  "social_axis": "Cooperación PP-Vox, garantías electorales y negociación programática bajo seguimiento documental.",
+  "main_uncertainty": "La aceleración negociadora no acredita un texto pactado y la resolución de la JEC no excluye toda vía jurisdiccional posterior.",
+  "watch_variable": "Relación PP‑Vox; garantías y procedimiento; participación; bloqueo; compatibilidad programática-territorial",
+  "social_axis": "Cooperación PP-Vox y cierre administrativo de las impugnaciones CERA bajo seguimiento documental.",
   "current_bullets": [
-    "Vox rebaja la expectativa de cierre inmediato: el pacto no está cerca de estar redactado.",
-    "La negociación se describe como punto por punto y todavía en una fase muy inicial.",
-    "El 23 de diciembre aparece como primer hito procedimental para algún acuerdo, sin alcance ni detalle acreditados.",
-    "Vox enuncia prioridad nacional, desregulación y remigración como prioridades propias; no constan aceptadas por el PP.",
-    "No hay programa conjunto publicado, acuerdo firmado, fórmula de Gobierno, carteras ni nombres; los demás factores quedan en null justificado."
+    "La JEC rechaza o inadmite 35 recursos de Vox sobre el voto CERA y ordena continuar la proclamación de electos.",
+    "El órgano electoral declara insuficientes los indicios objetivos alegados para una revisión general del escrutinio exterior.",
+    "Se desbloquea la acreditación de diputados, sin convertir la resolución en validación de otras alegaciones o recursos futuros.",
+    "PP y Vox prevén intensificar contactos presenciales y telemáticos para intentar cerrar acuerdos concretos antes del 23 de diciembre.",
+    "No constan texto programático común, fórmula de Gobierno, carteras o nombres; se mantienen las reservas y la validación humana pendiente."
   ],
   "path": [
     {
@@ -361,6 +361,13 @@
       "title": "Vox dice que el pacto aún está empezando y espera algún acuerdo antes del 23 de diciembre",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-068",
+      "date": "2026-12-13",
+      "title": "La Junta Electoral rechaza los recursos sobre el voto exterior y PP y Vox aceleran su negociación",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -484,7 +491,7 @@
       }
     ]
   },
-  "current_reading": "Vox explica que el acuerdo con el PP todavía está en una fase muy inicial y que se negocia punto por punto. Confía en alcanzar algún acuerdo antes del 23 de diciembre, pero aún no se sabe qué incluirá ni si Vox entrará en el Gobierno.",
+  "current_reading": "La Junta Electoral Central rechazó 35 recursos de Vox sobre el voto de los residentes en el extranjero y permitió continuar la proclamación de diputados. Al mismo tiempo, PP y Vox quieren acelerar las conversaciones antes del 23 de diciembre, pero todavía no hay un acuerdo público ni se conoce cómo se organizará el Gobierno.",
   "explorer": {
     "status": "incorporado como pieza experimental",
     "code": "FE.5-29N-001",
