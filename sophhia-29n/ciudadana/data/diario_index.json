@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-13",
+  "ultima_actualizacion": "2026-12-14",
   "entradas": [
+    {
+      "codigo": "D-069",
+      "fecha": "2026-12-14",
+      "titulo": "PP y Vox aceleran su acuerdo de programa, pero mantienen diferencias sobre inmigración",
+      "url": "diario/2026-12-14.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-068",
       "fecha": "2026-12-13",

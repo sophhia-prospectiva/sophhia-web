@@ -1,25 +1,25 @@
 {
-  "version": "v0.88-D068",
-  "updated": "2026-12-13",
+  "version": "v0.89-D069",
+  "updated": "2026-12-14",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 13 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 14 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-068",
+  "current_entry": "D-069",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-068 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-069 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "La aceleración negociadora no acredita un texto pactado y la resolución de la JEC no excluye toda vía jurisdiccional posterior.",
-  "watch_variable": "Relación PP‑Vox; garantías y procedimiento; participación; bloqueo; compatibilidad programática-territorial",
-  "social_axis": "Cooperación PP-Vox y cierre administrativo de las impugnaciones CERA bajo seguimiento documental.",
+  "main_uncertainty": "La aceleración negociadora no acredita un texto pactado y las diferencias sobre inmigración siguen abiertas.",
+  "watch_variable": "Relación PP‑Vox; bloqueo; compatibilidad programática-territorial",
+  "social_axis": "Negociación programática PP-Vox y fricciones sobre inmigración bajo seguimiento documental.",
   "current_bullets": [
-    "La JEC rechaza o inadmite 35 recursos de Vox sobre el voto CERA y ordena continuar la proclamación de electos.",
-    "El órgano electoral declara insuficientes los indicios objetivos alegados para una revisión general del escrutinio exterior.",
-    "Se desbloquea la acreditación de diputados, sin convertir la resolución en validación de otras alegaciones o recursos futuros.",
-    "PP y Vox prevén intensificar contactos presenciales y telemáticos para intentar cerrar acuerdos concretos antes del 23 de diciembre.",
-    "No constan texto programático común, fórmula de Gobierno, carteras o nombres; se mantienen las reservas y la validación humana pendiente."
+    "PP y Vox intensifican esta semana la negociación con el objetivo declarado de alcanzar un acuerdo programático antes del 23 de diciembre.",
+    "Vox afirma que las conversaciones avanzan de forma positiva y antepone el cierre de las políticas a la discusión sobre cargos.",
+    "RTVE identifica inmigración, remigración y prioridad nacional como principales fricciones del programa.",
+    "La composición y la modalidad del Gobierno seguirían para una fase posterior; no constan texto común publicado, carteras o nombres.",
+    "Se conservan los escenarios y la metodología; la nueva interpretación y codificación D-069 quedan pendientes de validación humana."
   ],
   "path": [
     {
@@ -368,6 +368,13 @@
       "title": "La JEC rechaza 35 recursos sobre el voto exterior mientras PP y Vox aceleran la negociación",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-069",
+      "date": "2026-12-14",
+      "title": "PP y Vox aceleran el acuerdo programático con la inmigración como principal escollo",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -491,7 +498,7 @@
       }
     ]
   },
-  "current_reading": "La Junta Electoral Central desestimó o inadmitió 35 recursos de Vox sobre el escrutinio CERA y ordenó continuar la proclamación de electos, sin apreciar indicios objetivos suficientes de irregularidad. En paralelo, PP y Vox prevén intensificar sus contactos para intentar cerrar acuerdos concretos antes del 23 de diciembre; siguen sin constar texto programático común, fórmula de Gobierno, carteras o nombres.",
+  "current_reading": "PP y Vox intensifican esta semana la negociación para intentar alcanzar un acuerdo programático antes del 23 de diciembre. Vox califica las conversaciones de positivas y sostiene que primero deben cerrarse las políticas y después la fórmula de Gobierno; RTVE identifica la inmigración, la remigración y la prioridad nacional como principales fricciones. No constan texto común publicado, fórmula de Gobierno, carteras ni nombres.",
   "explorer": {
     "status": "incorporado como pieza experimental",
     "code": "FE.5-29N-001",
