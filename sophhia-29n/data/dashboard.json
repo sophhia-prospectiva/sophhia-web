@@ -1,25 +1,25 @@
 {
-  "version": "v0.89-D069",
-  "updated": "2026-12-14",
+  "version": "v0.90-D070",
+  "updated": "2026-12-15",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 14 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 15 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-069",
+  "current_entry": "D-070",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-069 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-070 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "La aceleración negociadora no acredita un texto pactado y las diferencias sobre inmigración siguen abiertas.",
+  "main_uncertainty": "La presencia de Vox en el traspaso no determina su entrada en el Gobierno.",
   "watch_variable": "Relación PP‑Vox; bloqueo; compatibilidad programática-territorial",
-  "social_axis": "Negociación programática PP-Vox y fricciones sobre inmigración bajo seguimiento documental.",
+  "social_axis": "Traspaso institucional y negociación programática PP-Vox bajo seguimiento documental.",
   "current_bullets": [
-    "PP y Vox intensifican esta semana la negociación con el objetivo declarado de alcanzar un acuerdo programático antes del 23 de diciembre.",
-    "Vox afirma que las conversaciones avanzan de forma positiva y antepone el cierre de las políticas a la discusión sobre cargos.",
-    "RTVE identifica inmigración, remigración y prioridad nacional como principales fricciones del programa.",
-    "La composición y la modalidad del Gobierno seguirían para una fase posterior; no constan texto común publicado, carteras o nombres.",
-    "Se conservan los escenarios y la metodología; la nueva interpretación y codificación D-069 quedan pendientes de validación humana."
+    "Vox acepta incorporarse al equipo que recibirá información del traspaso de poderes.",
+    "La aceptación no compromete su entrada en un Gobierno de coalición; la fórmula sigue abierta.",
+    "Vox explicita que no participará si el Partido Popular Europeo determina las políticas del futuro Ejecutivo.",
+    "Feijóo delimita públicamente su interpretación de la remigración, sin que conste todavía un texto programático común.",
+    "Se conservan A-000, MICMAC, parámetros, escenarios y DEC-IH; interpretación y codificación D-070 quedan pendientes de validación humana."
   ],
   "path": [
     {
@@ -375,6 +375,13 @@
       "title": "PP y Vox aceleran el acuerdo programático con la inmigración como principal escollo",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-070",
+      "date": "2026-12-15",
+      "title": "Vox entra en el traspaso de poderes, pero mantiene abierta su participación en el Gobierno",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -422,7 +429,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-067; interpretación y codificación pendientes IH.",
+    "mode": "Jornada ordinaria D-070; interpretación y codificación pendientes IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -430,20 +437,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.87-D067",
-    "cutoff": "2026-12-12",
-    "last_numeric_date": "2026-12-12",
+    "version": "v0.90-D070",
+    "cutoff": "2026-12-15",
+    "last_numeric_date": "2026-12-15",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-067 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-070 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-12",
-      "blocks": "2026-12-12",
-      "variables": "2026-12-12",
-      "territorial": "2026-12-12",
-      "signals": "2026-12-12"
+      "scenarios": "2026-12-15",
+      "blocks": "2026-12-15",
+      "variables": "2026-12-15",
+      "territorial": "2026-12-15",
+      "signals": "2026-12-15"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -490,15 +497,15 @@
     "base_label": "Referencia estructural MICMAC v0.2; sus estados no son puntuaciones nuevas del día.",
     "daily_observations": [
       {
-        "date": "2026-12-12",
+        "date": "2026-12-15",
         "factor": "Compatibilidad programática y territorial",
-        "value": 2,
-        "reason": "Seguimiento explícito de prioridades; no acredita acuerdo.",
+        "value": 3,
+        "reason": "Condiciones programáticas expresas sobre coalición, PPE e inmigración; no acredita acuerdo.",
         "validation": "pendiente_IH"
       }
     ]
   },
-  "current_reading": "PP y Vox intensifican esta semana la negociación para intentar alcanzar un acuerdo programático antes del 23 de diciembre. Vox califica las conversaciones de positivas y sostiene que primero deben cerrarse las políticas y después la fórmula de Gobierno; RTVE identifica la inmigración, la remigración y la prioridad nacional como principales fricciones. No constan texto común publicado, fórmula de Gobierno, carteras ni nombres.",
+  "current_reading": "El PP incorpora a Vox al traspaso de poderes acordado tras la reunión entre Pedro Sánchez y Alberto Núñez Feijóo. Vox acepta recibir información, pero aclara que esa participación no compromete su entrada en un Gobierno de coalición. Las conversaciones siguen centradas en un posible programa común y Vox añade como condición que el PPE no determine la política española. No constan texto programático común, coalición cerrada, carteras ni nombres.",
   "explorer": {
     "status": "incorporado como pieza experimental",
     "code": "FE.5-29N-001",
@@ -519,52 +526,51 @@
     "new_government_preference_publications": 0,
     "existing_study_document_extensions": 0
   },
-  "human_validation": "Interpretación y codificación D-067 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-070 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D067-F01",
+      "id": "D070-F01",
       "tipo": "confirmatoria",
-      "tema": "La negociación continúa punto por punto",
-      "alcance": "Vox describe las conversaciones como muy iniciales y afirma que el pacto todavía no está cerca de estar redactado.",
+      "tema": "Vox acepta participar en el traspaso de poderes",
+      "alcance": "El PP incorpora a Vox al dispositivo de traspaso; la formación acepta para conocer el estado de la transición.",
       "fuentes": [
-        "efe_figaredo_11d",
-        "rtve_figaredo_11d"
+        "europapress_traspaso_14d",
+        "ser_remigracion_15d"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D067-F02",
+      "id": "D070-F02",
       "tipo": "confirmatoria",
-      "tema": "El 23 de diciembre se fija como primer hito",
-      "alcance": "Vox espera algún acuerdo antes de la constitución de las Cortes, aunque desconoce su alcance y detalle.",
+      "tema": "La participación en el traspaso no compromete la coalición",
+      "alcance": "Vox separa expresamente su presencia en el traspaso de una eventual entrada en el Gobierno.",
       "fuentes": [
-        "efe_figaredo_11d",
-        "rne_figaredo_11d"
+        "europapress_traspaso_14d"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D067-F03",
+      "id": "D070-F03",
       "tipo": "vigilancia",
-      "tema": "Prioridades de Vox sin aceptación acreditada del PP",
-      "alcance": "Prioridad nacional, desregulación y remigración se registran como posiciones de Vox, no como programa conjunto.",
+      "tema": "Vox añade una condición relativa al Partido Popular Europeo",
+      "alcance": "Vox afirma que no entrará en el Ejecutivo si el PPE determina las políticas del PP en España.",
       "fuentes": [
-        "efe_figaredo_11d",
-        "rtve_figaredo_11d"
+        "europapress_ppe_14d"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D067-F04",
+      "id": "D070-F04",
       "tipo": "vigilancia",
-      "tema": "La fórmula de Gobierno permanece abierta",
-      "alcance": "No consta decisión sobre coalición o apoyo externo, ni programa publicado, carteras o nombres.",
+      "tema": "La negociación programática sigue abierta",
+      "alcance": "Continúan las conversaciones sobre un posible programa común; no constan texto publicado, coalición acordada, carteras ni nombres.",
       "fuentes": [
-        "efe_figaredo_11d",
-        "rne_figaredo_11d"
+        "europapress_ppe_14d",
+        "europapress_traspaso_14d",
+        "ser_remigracion_15d"
       ],
       "validacion": "pendiente_IH"
     }
@@ -574,7 +580,7 @@
     "verified_at": null,
     "editorial_commit": null,
     "canonical_bytes_match": false,
-    "entry": "D-066",
-    "cutoff": "2026-12-11T09:30:00+01:00"
+    "entry": "D-070",
+    "cutoff": "2026-12-15T09:30:00+01:00"
   }
 }

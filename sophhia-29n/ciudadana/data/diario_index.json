@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-14",
+  "ultima_actualizacion": "2026-12-15",
   "entradas": [
+    {
+      "codigo": "D-070",
+      "fecha": "2026-12-15",
+      "titulo": "Vox participará en el traspaso de poderes, pero aún no decide si entrará en el Gobierno",
+      "url": "diario/2026-12-15.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-069",
       "fecha": "2026-12-14",
