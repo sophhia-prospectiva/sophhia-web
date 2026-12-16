@@ -1,0 +1,196 @@
+{
+  "contrato": "CP-29N-F0 v0.1 + Anexo A",
+  "protocolo": "P001 + P001-E001",
+  "capa": "F2-MICMAC-001 v0.2",
+  "modo": "Modo A · Aproximación heurística estructurada",
+  "revision_abierta": true,
+  "protocolos_consultados": [
+    "P001-E001: texto disponible",
+    "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
+  ],
+  "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
+  "codigo": "D-071",
+  "fecha": "2026-12-16",
+  "fecha_legible": "16 de diciembre de 2026",
+  "hora_corte": "09:30",
+  "timezone": "Europe/Madrid",
+  "titulo": "PP y Vox siguen negociando: el PP resta importancia a la advertencia europea de Vox",
+  "recalibracion": false,
+  "micmac_modificada": false,
+  "validacion": "Interpretación y codificación D-071 pendientes de validación humana",
+  "decision_id": null,
+  "estado_publicacion": "publicada_pendiente_verificacion",
+  "resumen": "PP y Vox continúan negociando un programa. El PP resta importancia a la advertencia de Vox sobre la influencia del Partido Popular Europeo y cree que el asunto migratorio no impedirá un acuerdo. Vox afirma que todavía no ha pedido ministerios. Aún no existe un pacto público ni se conoce la fórmula final del Gobierno.",
+  "resumen_ciudadana": "PP y Vox continúan negociando un programa. El PP resta importancia a la advertencia de Vox sobre la influencia del Partido Popular Europeo y cree que el asunto migratorio no impedirá un acuerdo. Vox afirma que todavía no ha pedido ministerios. Aún no existe un pacto público ni se conoce la fórmula final del Gobierno.",
+  "senal_principal": "PP y Vox siguen negociando: el PP resta importancia a la advertencia europea de Vox",
+  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=2.",
+  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=3; Agendas territoriales complementarias=null (ausencia revisada).",
+  "decision": "D-071 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-12-16.html",
+  "fuentes_temporales": [
+    {
+      "id": "ep_presion_ppe_15d",
+      "medio": "Europa Press",
+      "titulo": "El PP resta importancia a la amenaza de Vox de no formar parte del Gobierno si el PPE decide sus políticas",
+      "url": "https://www.europapress.es/nacional/noticia-pp-resta-importancia-amenaza-vox-no-formar-parte-gobierno-si-ppe-decide-politicas-20261215183753.html",
+      "fecha_publicacion": "2026-12-15T18:54:00+01:00",
+      "fecha_consulta_real": "2026-12-16",
+      "evidencia_temporal": "Actualizada a las 18:54 CET del 15/12, después del corte D-070 y antes del corte D-071.",
+      "reserva_temporal": "Recoge valoraciones y fuentes políticas; no acredita acuerdo, ruptura ni fórmula final de Gobierno.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "rtve_remigracion_15d",
+      "medio": "RTVE",
+      "titulo": "El PP descarta que el concepto 'remigración' frene el pacto con Vox",
+      "url": "https://www.rtve.es/noticias/20261215/negociaciones-pp-vox-investidura-traspaso-poderes-gobierno/17358121.shtml",
+      "fecha_publicacion": "2026-12-15T14:03:00+01:00",
+      "fecha_consulta_real": "2026-12-16",
+      "evidencia_temporal": "Actualizada a las 14:03 CET del 15/12, antes del corte D-071.",
+      "reserva_temporal": "La confianza expresada por dirigentes del PP no equivale a un texto acordado con Vox.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "efe_traspaso_15d",
+      "medio": "EFE",
+      "titulo": "Moncloa dice que es responsabilidad del PP incluir a Vox en el traspaso y no pone trabas",
+      "url": "https://efe.com/espana/2026-12-15/gobierno-vox-traspaso-poderes/",
+      "fecha_publicacion": "2026-12-15",
+      "fecha_consulta_real": "2026-12-16",
+      "evidencia_temporal": "Publicada el 15/12, fecha anterior al corte D-071.",
+      "reserva_temporal": "La colaboración institucional en el traspaso no acredita coalición; parte de la información sensible queda reservada hasta que se constituya el nuevo Gobierno.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "ep_directo_16d",
+      "medio": "Europa Press",
+      "titulo": "Última hora política: continúan las negociaciones PP–Vox",
+      "url": "https://www.europapress.es/nacional/noticia-ultima-hora-actualidad-politica-directo-negociaciones-pp-vox-reacciones-sentencia-caso-kitchen-20261216082400.html",
+      "fecha_publicacion": "2026-12-16T08:24:00+01:00",
+      "fecha_consulta_real": "2026-12-16",
+      "evidencia_temporal": "Publicada a las 08:24 CET del 16/12, antes del corte D-071.",
+      "reserva_temporal": "La continuidad de las conversaciones no demuestra que exista ya un acuerdo programático o de coalición.",
+      "admitida_como_hecho_al_corte": true
+    }
+  ],
+  "sync_version": "2026-12-16-D071",
+  "ventana_novedades": {
+    "desde_exclusivo": "2026-12-15T09:30:00+01:00",
+    "hasta_inclusivo": "2026-12-16T09:30:00+01:00",
+    "timezone": "Europe/Madrid"
+  },
+  "anterior": {
+    "codigo": "D-070",
+    "fecha": "2026-12-15",
+    "fecha_legible": "15 de diciembre de 2026",
+    "titulo": "Vox participará en el traspaso de poderes, pero aún no decide si entrará en el Gobierno",
+    "url": "diario/2026-12-15.html",
+    "estado": "Interpretación y codificación D-070 pendientes de validación humana"
+  },
+  "demoscopia": {
+    "estudios_de_voto_incorporados_hoy": 0,
+    "estudios_en_historico": 33,
+    "casas_en_panel": 9,
+    "nuevas_estimaciones_nacionales_voto_verificadas": 0,
+    "nuevas_publicaciones_preferencias_gobierno": 0,
+    "ampliaciones_documentales_estudios_existentes": 0,
+    "ultima_incorporacion_cuantitativa_voto": "2026-11-23",
+    "resultado_busqueda": "No se incorpora ninguna estimación nueva de voto; las novedades admitidas son institucionales y negociadoras, no demoscópicas.",
+    "agregacion": "Sin agregación nueva; se conserva el histórico con sus fechas y reservas.",
+    "limite": "Las estimaciones vigentes pertenecen a sus institutos. NC Report, Data10, Celeste Tel, CIS y el estudio del Senado mantienen reservas específicas.",
+    "documentos_excluidos_del_corte": [],
+    "documentos_no_incorporados_por_ficha_incompleta": [
+      "Sondeos internos citados sin ficha técnica pública completa"
+    ],
+    "modelos_secundarios_revisados": [],
+    "fecha_revision": "2026-12-16",
+    "hora_revision": "09:30 CET",
+    "nuevas_encuestas_nacionales_admitidas": 0,
+    "exclusiones": [
+      "Ikerfel · País Vasco · ámbito territorial",
+      "SyM Consulting · Comunitat Valenciana · ámbito territorial"
+    ]
+  },
+  "codificacion": {
+    "metodo": "REG-SERIES-29N-001",
+    "version_regla": "1.0",
+    "estado": "codificacion_D071_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-16",
+    "nota": "Valores calculados desde cuatro unidades documentales y cuatro fuentes. Null por ausencia revisada. Sin recalibración."
+  },
+  "corte_iso": "2026-12-16T09:30:00+01:00",
+  "zona_corte": "CET",
+  "cambios": [
+    "El PP minimiza la advertencia de Vox sobre el PPE y la interpreta como presión propia de la negociación.",
+    "El PP sostiene que la remigración no bloqueará el pacto y delimita su interpretación dentro del ordenamiento español y europeo.",
+    "Vox insiste en que no ha pedido ministerios y que primero debe acordarse un programa.",
+    "Moncloa no objeta la incorporación de Vox al traspaso, con reserva de información sensible hasta la constitución del nuevo Gobierno.",
+    "Se mantienen A-000, MICMAC, parámetros, escenarios y DEC-IH; interpretación y codificación D-071 quedan pendientes de validación humana."
+  ],
+  "senales": [
+    {
+      "id": "D071-F01",
+      "tipo": "vigilancia",
+      "tema": "El PP interpreta la advertencia de Vox como presión negociadora",
+      "alcance": "Fuentes del PP restan importancia al aviso de Vox sobre el PPE, afirman que la negociación va bien y lo sitúan dentro de la táctica negociadora.",
+      "fuentes": [
+        "ep_presion_ppe_15d"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D071-F02",
+      "tipo": "vigilancia",
+      "tema": "El PP descarta que la remigración impida el pacto",
+      "alcance": "La portavoz popular Ester Muñoz sostiene que la remigración no bloqueará el acuerdo y la encuadra en expulsión de delincuentes en situación irregular, sin deportaciones masivas contrarias al ordenamiento.",
+      "fuentes": [
+        "rtve_remigracion_15d"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D071-F03",
+      "tipo": "confirmatoria",
+      "tema": "Vox mantiene que primero debe acordarse el programa",
+      "alcance": "Vox afirma que no ha pedido ministerios y que la conversación se centra en determinar si puede acordarse un programa de coalición.",
+      "fuentes": [
+        "ep_presion_ppe_15d",
+        "ep_directo_16d"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D071-F04",
+      "tipo": "confirmatoria",
+      "tema": "Moncloa no pone trabas a la presencia de Vox en el traspaso",
+      "alcance": "El Gobierno en funciones acepta que el PP incorpore a Vox al equipo de traspaso, aunque parte de la información sensible no podrá facilitarse hasta la constitución del nuevo Gobierno.",
+      "fuentes": [
+        "efe_traspaso_15d"
+      ],
+      "validacion": "pendiente_IH"
+    }
+  ],
+  "escenarios_lectura_documental": {
+    "id": "D-071-CTX",
+    "type": "context",
+    "origin": "D-070",
+    "text": "G1/G2/G4/G5 = 2/2/3/1 conservados; no son probabilidades ni autorizan recalibración.",
+    "scenario_levels": {
+      "G1 · PP‑Vox coalición": 2,
+      "G2 · PP apoyo Vox": 2,
+      "G4 · Reconstrucción progresista": 3,
+      "G5 · Bloqueo/repetición": 1
+    }
+  },
+  "dimension_territorial": "Compatibilidad programática-territorial=3 por atención alta a condiciones programáticas, europeas y migratorias; no acredita acuerdo. Las demás series territoriales quedan en null justificado.",
+  "incertidumbres": [
+    "Las declaraciones de confianza del PP no acreditan un texto común ni un acuerdo cerrado.",
+    "La advertencia de Vox sobre el PPE puede operar como presión negociadora, pero no permite anticipar ruptura o coalición.",
+    "No constan fórmula final de Gobierno, carteras, nombres ni calendario acreditado de investidura."
+  ],
+  "proximas_comprobaciones": [
+    "Comprobar si se publica un acuerdo programático antes de la constitución de las Cortes.",
+    "Distinguir declaraciones tácticas, traspaso institucional y compromisos formales de Gobierno.",
+    "No inferir acuerdos migratorios, europeos o ministeriales sin documento o declaración conjunta acreditada."
+  ]
+}

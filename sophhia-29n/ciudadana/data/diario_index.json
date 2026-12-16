@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-15",
+  "ultima_actualizacion": "2026-12-16",
   "entradas": [
+    {
+      "codigo": "D-071",
+      "fecha": "2026-12-16",
+      "titulo": "PP y Vox siguen negociando: el PP resta importancia a la advertencia europea de Vox",
+      "url": "diario/2026-12-16.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-070",
       "fecha": "2026-12-15",
