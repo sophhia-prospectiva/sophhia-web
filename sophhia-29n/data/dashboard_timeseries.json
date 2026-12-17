@@ -1,13 +1,13 @@
 {
-  "version": "v0.91-D071",
-  "mode": "Jornada ordinaria D-071; pendiente IH.",
+  "version": "v0.91-D072",
+  "mode": "Jornada ordinaria D-072; pendiente IH.",
   "method": "REG-SERIES-29N-001",
-  "cutoff": "2026-12-16",
-  "current_entry": "D-071",
-  "last_numeric_date": "2026-12-16",
-  "updated": "2026-12-16",
+  "cutoff": "2026-12-17",
+  "current_entry": "D-072",
+  "last_numeric_date": "2026-12-17",
+  "updated": "2026-12-17",
   "reconstruction_date": "2026-11-20",
-  "interpretation_cutoff": "2026-12-16T09:30:00+01:00",
+  "interpretation_cutoff": "2026-12-17T09:30:00+01:00",
   "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
   "timeline": [
     {
@@ -518,6 +518,14 @@
       "retrospective": false,
       "cutoff": "2026-12-16T09:30:00+01:00",
       "elaborated_at": "2026-12-16T09:44:56+01:00"
+    },
+    {
+      "date": "2026-12-17",
+      "entry": "D-072",
+      "source_status": "rutina_ordinaria_codificacion_pendiente_IH",
+      "retrospective": false,
+      "cutoff": "2026-12-17T09:30:00+01:00",
+      "elaborated_at": "2026-12-17T09:40:55+01:00"
     }
   ],
   "scenarios": {
@@ -559,6 +567,7 @@
       1,
       1,
       1,
+      2,
       2,
       2,
       2,
@@ -665,6 +674,7 @@
       2,
       2,
       2,
+      2,
       2
     ],
     "G4 · Reconstrucción progresista": [
@@ -738,6 +748,7 @@
       3,
       3,
       3,
+      3,
       3
     ],
     "G5 · Bloqueo/repetición": [
@@ -750,6 +761,7 @@
       1,
       1,
       null,
+      1,
       1,
       1,
       1,
@@ -886,7 +898,8 @@
       3,
       3,
       3,
-      3
+      3,
+      2
     ],
     "PSOE + izquierda": [
       0,
@@ -959,6 +972,7 @@
       null,
       null,
       null,
+      0,
       0
     ],
     "Territoriales/bisagra": [
@@ -1032,6 +1046,7 @@
       null,
       null,
       null,
+      0,
       0
     ],
     "Garantías y procedimiento": [
@@ -1105,7 +1120,8 @@
       3,
       null,
       2,
-      1
+      1,
+      2
     ]
   },
   "variables": {
@@ -1180,6 +1196,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Inflación/coste de vida": [
@@ -1240,6 +1257,7 @@
       null,
       null,
       1,
+      null,
       null,
       null,
       null,
@@ -1326,6 +1344,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Relación PP‑Vox": [
@@ -1390,6 +1409,7 @@
       3,
       2,
       null,
+      3,
       3,
       3,
       3,
@@ -1472,6 +1492,7 @@
       2,
       null,
       null,
+      null,
       null
     ],
     "Bloqueo": [
@@ -1545,6 +1566,7 @@
       2,
       2,
       2,
+      2,
       2
     ]
   },
@@ -1605,6 +1627,7 @@
       null,
       null,
       2,
+      null,
       null,
       null,
       null,
@@ -1693,6 +1716,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Veto/bisagra territorial": [
@@ -1759,6 +1783,7 @@
       3,
       null,
       2,
+      null,
       null,
       null,
       null,
@@ -1839,6 +1864,7 @@
       2,
       3,
       3,
+      3,
       3
     ],
     "Agendas territoriales complementarias": [
@@ -1903,6 +1929,7 @@
       null,
       2,
       2,
+      null,
       null,
       null,
       null,
@@ -1987,6 +2014,7 @@
       3,
       2,
       2,
+      2,
       2
     ],
     "Vigilancia": [
@@ -2060,9 +2088,11 @@
       2,
       2,
       2,
+      2,
       2
     ],
     "Disruptivas": [
+      0,
       0,
       0,
       0,
@@ -2206,6 +2236,7 @@
       0,
       0,
       0,
+      0,
       0
     ]
   },
@@ -2216,12 +2247,12 @@
     "territorial": "ordinal_1_3",
     "signals": "counts"
   },
-  "validation": "Interpretación y codificación D-071 pendientes de validación humana",
+  "validation": "Interpretación y codificación D-072 pendientes de validación humana",
   "comparability_warning": "La nueva serie se reconstruye desde el 7 con la misma regla. No empalmar con las antiguas puntuaciones 0–100.",
   "note": "Rutina ordinaria al corte 09:30 CET. Sin recalibración de A-000, MICMAC, parámetros o DEC-IH.",
   "readings": {
-    "scenarios": "Continuidad explícita de D-070: G1/G2/G4/G5 = 2/2/3/1; etiquetas documentales, no probabilidades.",
-    "blocks": "PP‑Vox=3; PSOE + izquierda=0; Territoriales/bisagra=0; Garantías y procedimiento=1.",
+    "scenarios": "Continuidad explícita de D-071: G1/G2/G4/G5 = 2/2/3/1; etiquetas documentales, no probabilidades.",
+    "blocks": "PP‑Vox=2; PSOE + izquierda=0; Territoriales/bisagra=0; Garantías y procedimiento=2.",
     "variables": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=2.",
     "territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=3; Agendas territoriales complementarias=null (ausencia revisada).",
     "signals": "Confirmatorias=2; Vigilancia=2; Disruptivas=0; Recalibradoras=0."
@@ -3197,10 +3228,10 @@
     }
   ],
   "last_numeric_dates": {
-    "scenarios": "2026-12-16",
-    "blocks": "2026-12-16",
-    "variables": "2026-12-16",
-    "territorial": "2026-12-16",
-    "signals": "2026-12-16"
+    "scenarios": "2026-12-17",
+    "blocks": "2026-12-17",
+    "variables": "2026-12-17",
+    "territorial": "2026-12-17",
+    "signals": "2026-12-17"
   }
 }

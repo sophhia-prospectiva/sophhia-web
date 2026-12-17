@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-16",
+  "ultima_actualizacion": "2026-12-17",
   "entradas": [
+    {
+      "codigo": "D-072",
+      "fecha": "2026-12-17",
+      "titulo": "Vox participará en el traspaso, pero PP y Vox aún no han cerrado su acuerdo",
+      "url": "diario/2026-12-17.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-071",
       "fecha": "2026-12-16",
