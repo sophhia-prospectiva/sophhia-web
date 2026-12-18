@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-17",
+  "ultima_actualizacion": "2026-12-18",
   "entradas": [
+    {
+      "codigo": "D-073",
+      "fecha": "2026-12-18",
+      "titulo": "El traspaso entra en fase técnica mientras PP y Vox reclaman documentación pendiente",
+      "url": "diario/2026-12-18.html",
+      "estado": "Interpretación y codificación D-073 pendientes de validación humana"
+    },
     {
       "codigo": "D-072",
       "fecha": "2026-12-17",

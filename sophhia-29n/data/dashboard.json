@@ -1,25 +1,25 @@
 {
-  "version": "v0.91-D072",
-  "updated": "2026-12-17",
+  "version": "v0.91-D073",
+  "updated": "2026-12-18",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 17 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 18 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-072",
+  "current_entry": "D-073",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-072 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-073 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "La participación de Vox en el traspaso no acredita su entrada en el Gobierno.",
-  "watch_variable": "Relación PP–Vox; Bloqueo; Compatibilidad programática-territorial",
-  "social_axis": "Traspaso institucional y negociación programática PP-Vox bajo seguimiento documental.",
+  "main_uncertainty": "El acuerdo sobre el traspaso no acredita una coalición ni un texto programático común.",
+  "watch_variable": "Relación PP–Vox; Bloqueo; Garantías y procedimiento; Compatibilidad programática-territorial",
+  "social_axis": "Traspaso institucional y negociación PP-Vox bajo seguimiento documental.",
   "current_bullets": [
-    "Vox concreta que Montserrat Lluís participará en la primera reunión presencial del traspaso.",
-    "El PP identifica perfiles sectoriales para recibir documentación económica, presupuestaria, de infraestructuras y política exterior.",
-    "PP y Vox sitúan la negociación en la comparación técnica de programas y reconocen que la fórmula de colaboración sigue sin evaluar.",
-    "La remigración continúa sin una interpretación común y Vox rebaja la expectativa de un pacto inmediato.",
-    "Se mantienen A-000, MICMAC, parámetros, escenarios y DEC-IH; interpretación y codificación D-072 quedan pendientes de validación humana."
+    "La primera reunión presencial del traspaso concluye con un acuerdo para intercambiar documentos y abrir el martes una ronda técnica sobre economía y política exterior.",
+    "El Gobierno en funciones prepara dosieres de expedientes abiertos y una respuesta a las 93 peticiones de información del PP.",
+    "PP y Vox afirman que aún no han recibido el documento de 50 folios anunciado y reclaman información urgente para preparar el Consejo Europeo.",
+    "PP y Vox pidieron que no se indulte al ex fiscal general Álvaro García Ortiz; el ministro Félix Bolaños evitó comprometerse, según ambas formaciones.",
+    "Se mantienen A-000, MICMAC, parámetros, escenarios y DEC-IH; interpretación y codificación D-073 quedan pendientes de validación humana."
   ],
   "path": [
     {
@@ -396,6 +396,13 @@
       "title": "Vox concreta su presencia en el traspaso mientras PP y Vox mantienen abierta la negociación",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-073",
+      "date": "2026-12-18",
+      "title": "El traspaso entra en fase técnica mientras PP y Vox reclaman documentación pendiente",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -443,7 +450,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-072; pendiente IH.",
+    "mode": "Jornada ordinaria D-073; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -451,20 +458,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.91-D072",
-    "cutoff": "2026-12-17",
-    "last_numeric_date": "2026-12-17",
+    "version": "v0.91-D073",
+    "cutoff": "2026-12-18",
+    "last_numeric_date": "2026-12-18",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-072 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-073 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-17",
-      "blocks": "2026-12-17",
-      "variables": "2026-12-17",
-      "territorial": "2026-12-17",
-      "signals": "2026-12-17"
+      "scenarios": "2026-12-18",
+      "blocks": "2026-12-18",
+      "variables": "2026-12-18",
+      "territorial": "2026-12-18",
+      "signals": "2026-12-18"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -520,9 +527,9 @@
     ]
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-072; pendiente IH.",
-    "summary": "Vox designa a Montserrat Lluís para la primera reunión presencial del traspaso de poderes junto al PP. El PP prepara además perfiles sectoriales para economía, infraestructuras y política exterior. En paralelo, las partes siguen revisando sus programas punto por punto y reconocen que no existe una interpretación común de la remigración. La participación de Vox en el traspaso no acredita coalición, texto programático, reparto de carteras ni investidura cerrada.",
-    "validation": "Interpretación y codificación D-072 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-073; pendiente IH.",
+    "summary": "La primera reunión presencial del traspaso concluye con el compromiso de intercambiar documentos y celebrar el martes una ronda técnica sobre economía y política exterior. El Gobierno en funciones prepara dosieres ministeriales y una respuesta a 93 peticiones de información; PP y Vox sostienen que aún no han recibido el documento de 50 folios anunciado. La reunión fue descrita como cordial, pero no acredita acuerdo de Gobierno, texto programático común, reparto de carteras ni fecha de investidura.",
+    "validation": "Interpretación y codificación D-073 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -542,61 +549,63 @@
     ],
     "pending_record_scope": "Celeste Tel nacional y Senado; excluidos de la serie hasta completar ficha",
     "new_government_preference_publications": 0,
-    "existing_study_document_extensions": 0
+    "existing_study_document_extensions": 0,
+    "last_review": "2026-12-18",
+    "new_national_polls": 0
   },
-  "human_validation": "Interpretación y codificación D-072 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-073 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D072-F01",
+      "id": "D073-F01",
       "tipo": "confirmatoria",
-      "tema": "Vox designa a Montserrat Lluís para el traspaso",
-      "alcance": "Vox confirma que su secretaria general adjunta acudirá a la primera reunión presencial con los equipos del PP y del Gobierno en funciones. La formación precisa que esa asistencia no compromete su entrada en una coalición.",
+      "tema": "El traspaso abre una fase técnica",
+      "alcance": "Gobierno en funciones, PP y Vox acuerdan intercambiar documentación y celebrar el martes una reunión técnica sobre economía y política exterior.",
       "fuentes": [
-        "ep_lluis_17d",
-        "efe_lluis_16d"
+        "ep_traspaso_17t",
+        "efe_cordial_17t"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D072-F02",
+      "id": "D073-F02",
       "tipo": "confirmatoria",
-      "tema": "El PP prepara una recepción sectorial de documentación",
-      "alcance": "El PP anuncia que Juan Bravo y Alberto Nadal atenderán asuntos económicos, tributarios, presupuestarios e infraestructuras, e Ildefonso Castro política internacional, con atención al Consejo Europeo y al presupuesto plurianual de la UE.",
+      "tema": "El Gobierno prepara dosieres y respuesta a 93 peticiones",
+      "alcance": "El Ejecutivo en funciones anuncia dosieres sobre expedientes abiertos y asuntos pendientes de cada ministerio, además de una respuesta a las 93 solicitudes del PP.",
       "fuentes": [
-        "eldiario_perfiles_16d"
+        "ep_traspaso_17t",
+        "efe_cordial_17t"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D072-F03",
+      "id": "D073-F03",
       "tipo": "vigilancia",
-      "tema": "Los programas se negocian punto por punto",
-      "alcance": "PP y Vox describen una revisión técnica de sus programas. El PP reconoce que todavía no se han evaluado las fórmulas de colaboración y Vox afirma que no sabe si habrá acuerdo.",
+      "tema": "PP y Vox reclaman documentación todavía no recibida",
+      "alcance": "Ambas formaciones afirman que aún no disponen del documento de 50 folios anunciado y el PP subraya la urgencia de preparar el Consejo Europeo.",
       "fuentes": [
-        "rtve_programas_16d"
+        "ep_traspaso_17t",
+        "elpais_traspaso_18m"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D072-F04",
+      "id": "D073-F04",
       "tipo": "vigilancia",
-      "tema": "No existe una interpretación común de la remigración",
-      "alcance": "El PP pide separar políticas concretas y etiquetas; Vox mantiene su propia definición de remigración y prioridad nacional. La divergencia sigue abierta dentro de la negociación programática.",
+      "tema": "La agenda del traspaso incorpora una petición sobre el posible indulto",
+      "alcance": "PP y Vox pidieron que no se indulte a Álvaro García Ortiz; según las dos formaciones, Félix Bolaños evitó adquirir ese compromiso. No consta decisión del Consejo de Ministros.",
       "fuentes": [
-        "rtve_programas_16d"
+        "efe_cordial_17t",
+        "elpais_traspaso_18m"
       ],
       "validacion": "pendiente_IH"
     }
   ],
   "publication_verification": {
-    "status": "preparada_pendiente_despliegue",
-    "verified_at": null,
-    "editorial_commit": null,
-    "canonical_bytes_match": false,
-    "entry": "D-070",
-    "cutoff": "2026-12-15T09:30:00+01:00"
+    "entry": "D-073",
+    "date": "2026-12-18",
+    "status": "pendiente_verificacion_canonica_post_despliegue"
   }
 }
