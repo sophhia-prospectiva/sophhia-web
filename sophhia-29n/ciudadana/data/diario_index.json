@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-18",
+  "ultima_actualizacion": "2026-12-19",
   "entradas": [
+    {
+      "codigo": "D-074",
+      "fecha": "2026-12-19",
+      "titulo": "El traspaso recibe 2.200 páginas, pero PP y Vox aún no han cerrado su acuerdo",
+      "url": "diario/2026-12-19.html",
+      "estado": "Interpretación y codificación D-074 pendientes de validación humana"
+    },
     {
       "codigo": "D-073",
       "fecha": "2026-12-18",

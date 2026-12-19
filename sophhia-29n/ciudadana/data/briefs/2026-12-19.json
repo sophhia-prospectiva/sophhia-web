@@ -1,0 +1,200 @@
+{
+  "contrato": "CP-29N-F0 v0.1 + Anexo A",
+  "protocolo": "P001 + P001-E001",
+  "capa": "F2-MICMAC-001 v0.2",
+  "modo": "Modo A · Aproximación heurística estructurada",
+  "revision_abierta": true,
+  "protocolos_consultados": [
+    "P001-E001: texto disponible",
+    "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
+  ],
+  "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
+  "codigo": "D-074",
+  "fecha": "2026-12-19",
+  "fecha_legible": "19 de diciembre de 2026",
+  "hora_corte": "09:30",
+  "timezone": "Europe/Madrid",
+  "titulo": "El traspaso recibe 2.200 páginas, pero PP y Vox aún no han cerrado su acuerdo",
+  "recalibracion": false,
+  "micmac_modificada": false,
+  "validacion": "Interpretación y codificación D-074 pendientes de validación humana",
+  "decision_id": null,
+  "estado_publicacion": "publicada_pendiente_verificacion",
+  "resumen": "El Gobierno en funciones remitió 28 documentos, con 2.200 páginas, para responder a las peticiones del traspaso. Quedaron fuera los informes del CNI por falta de acreditación de los receptores. Vox afirma que las conversaciones avanzan, pero que aún queda camino; a cuatro días de constituirse las Cortes no consta un avance concreto sobre programa, forma de Gobierno o carteras.",
+  "resumen_ciudadana": "El Gobierno en funciones ha enviado a PP y Vox 28 documentos con 2.200 páginas. Los informes del CNI no se entregan todavía porque sus receptores no están acreditados. PP y Vox siguen negociando, pero no han anunciado un acuerdo de Gobierno, un programa común ni el reparto de responsabilidades.",
+  "senal_principal": "El Gobierno entrega 2.200 páginas mientras PP y Vox mantienen abierto el acuerdo",
+  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=2.",
+  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=2; Agendas territoriales complementarias=null (ausencia revisada).",
+  "decision": "D-074 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-12-19.html",
+  "fuentes_temporales": [
+    {
+      "id": "ep_docs_18n",
+      "medio": "Europa Press",
+      "titulo": "El Gobierno remite 2.200 páginas a PP y Vox con las que dice responder a las peticiones para el traspaso de poderes",
+      "url": "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html",
+      "fecha_publicacion": "2026-12-18T20:00:00+01:00",
+      "fecha_consulta_real": "2026-12-19",
+      "evidencia_temporal": "Actualizada a las 20:00 CET del 18/12, después del corte D-073 y antes del corte D-074.",
+      "reserva_temporal": "La entrega documental no acredita que PP o Vox consideren satisfechas todas sus necesidades ni equivale a acuerdo de Gobierno.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "elpais_docs_18n",
+      "medio": "El País",
+      "titulo": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
+      "url": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
+      "fecha_publicacion": "2026-12-18T19:08:00+01:00",
+      "fecha_consulta_real": "2026-12-19",
+      "evidencia_temporal": "Publicada el 18/12 a las 19:08 CET, antes del corte D-074.",
+      "reserva_temporal": "La expectativa periodística de investidura en enero no es una fecha oficial ni una decisión institucional.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "ep_vox_18m",
+      "medio": "Europa Press",
+      "titulo": "Vox, sobre las negociaciones con el PP tras el 29N: «Aún queda camino por andar»",
+      "url": "https://www.europapress.es/nacional/noticia-vox-negociaciones-pp-29n-aun-queda-camino-andar-20261218101044.html",
+      "fecha_publicacion": "2026-12-18T13:15:00+01:00",
+      "fecha_consulta_real": "2026-12-19",
+      "evidencia_temporal": "Actualizada a las 13:15 CET del 18/12, después del corte D-073 y antes del corte D-074.",
+      "reserva_temporal": "Es una declaración partidista sobre el estado de la negociación; no acredita acuerdo programático, coalición ni reparto de cargos.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "elpais_directo_19m",
+      "medio": "El País",
+      "titulo": "Última hora de la actualidad política, en directo",
+      "url": "https://elpais.com/espana/2026-12-19/ultima-hora-de-la-actualidad-politica-en-directo.html",
+      "fecha_publicacion": "2026-12-19T08:07:00+01:00",
+      "fecha_consulta_real": "2026-12-19",
+      "evidencia_temporal": "Entrada publicada a las 08:07 CET del 19/12, antes del corte D-074.",
+      "reserva_temporal": "La ausencia de un avance hecho público no demuestra ruptura, bloqueo definitivo ni contenido de las conversaciones reservadas.",
+      "admitida_como_hecho_al_corte": true
+    }
+  ],
+  "sync_version": "2026-12-19-D074",
+  "ventana_novedades": {
+    "desde_exclusivo": "2026-12-18T09:30:00+01:00",
+    "hasta_inclusivo": "2026-12-19T09:30:00+01:00",
+    "timezone": "Europe/Madrid"
+  },
+  "anterior": {
+    "codigo": "D-073",
+    "fecha": "2026-12-18",
+    "fecha_legible": "18 de diciembre de 2026",
+    "titulo": "El traspaso entra en fase técnica mientras PP y Vox reclaman documentación pendiente",
+    "url": "diario/2026-12-18.html",
+    "estado": "Interpretación y codificación D-073 pendientes de validación humana"
+  },
+  "demoscopia": {
+    "estudios_de_voto_incorporados_hoy": 0,
+    "estudios_en_historico": 33,
+    "casas_en_panel": 9,
+    "nuevas_estimaciones_nacionales_voto_verificadas": 0,
+    "nuevas_publicaciones_preferencias_gobierno": 0,
+    "ampliaciones_documentales_estudios_existentes": 0,
+    "ultima_incorporacion_cuantitativa_voto": "2026-11-23",
+    "resultado_busqueda": "No se incorpora ninguna estimación primaria nueva de voto. Los agregados diarios revisados conservan las mismas encuestas de base y no constituyen una nueva encuesta.",
+    "agregacion": "Sin agregación nueva; se conserva el histórico con sus fechas, autores y reservas.",
+    "limite": "Las estimaciones vigentes pertenecen a sus institutos. NC Report, Data10, Celeste Tel, CIS y el estudio del Senado mantienen reservas específicas.",
+    "documentos_excluidos_del_corte": [],
+    "documentos_no_incorporados_por_ficha_incompleta": [
+      "Sondeos internos citados sin ficha técnica pública completa"
+    ],
+    "modelos_secundarios_revisados": [
+      "Pulso electoral · corte diario 19/12 sin nueva encuesta primaria"
+    ],
+    "fecha_revision": "2026-12-19",
+    "hora_revision": "09:30 CET",
+    "nuevas_encuestas_nacionales_admitidas": 0,
+    "exclusiones": [
+      "Ikerfel · País Vasco · ámbito territorial",
+      "SyM Consulting · Comunitat Valenciana · ámbito territorial"
+    ]
+  },
+  "codificacion": {
+    "metodo": "REG-SERIES-29N-001",
+    "version_regla": "1.0",
+    "estado": "codificacion_D074_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-19",
+    "nota": "Valores calculados desde cuatro unidades documentales y cuatro fuentes. Null por ausencia revisada. Sin recalibración."
+  },
+  "corte_iso": "2026-12-19T09:30:00+01:00",
+  "zona_corte": "CET",
+  "cambios": [
+    "La remisión de 28 documentos y 2.200 páginas acredita un avance material del traspaso respecto de D-073.",
+    "Los informes del CNI quedan fuera por falta de acreditación de los receptores; no se infiere su contenido ni una negativa definitiva.",
+    "Vox declara que la negociación avanza, pero mantiene que aún queda camino y que las políticas preceden a los cargos.",
+    "A cuatro días de constituirse las Cortes no consta un acuerdo programático, una fórmula de Gobierno, carteras ni fecha oficial de investidura.",
+    "No se incorpora ninguna encuesta nueva: los agregados diarios localizados no contienen una publicación primaria nueva admitida al corte."
+  ],
+  "senales": [
+    {
+      "id": "D074-F01",
+      "tipo": "confirmatoria",
+      "tema": "El Gobierno remite 28 documentos con 2.200 páginas",
+      "alcance": "El Ejecutivo en funciones afirma que la remisión responde a las solicitudes formuladas para el traspaso. La documentación aborda, entre otros asuntos, el marco financiero europeo, Gibraltar, Ceuta, presupuestos, contabilidad estatal y fondos europeos.",
+      "fuentes": [
+        "ep_docs_18n",
+        "elpais_docs_18n"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D074-F02",
+      "tipo": "vigilancia",
+      "tema": "Los informes del CNI quedan fuera de la remisión",
+      "alcance": "El Gobierno justifica que los informes del CNI no pueden compartirse con personal no acreditado. La exclusión se registra como límite de acceso, no como negativa definitiva ni como valoración de su contenido.",
+      "fuentes": [
+        "ep_docs_18n",
+        "elpais_docs_18n"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D074-F03",
+      "tipo": "vigilancia",
+      "tema": "Vox afirma que las conversaciones avanzan, pero que aún queda camino",
+      "alcance": "Vox mantiene que debe cerrarse primero el acuerdo programático y después abordar responsabilidades. No confirma si entrará en el Gobierno ni acredita un texto común terminado.",
+      "fuentes": [
+        "ep_vox_18m"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D074-F04",
+      "tipo": "vigilancia",
+      "tema": "A cuatro días de constituirse las Cortes no trasciende un avance concreto",
+      "alcance": "PP y Vox continúan negociando sin anunciar un acuerdo programático, la forma del futuro Gobierno, carteras o una fecha oficial de investidura. Tampoco consta su valoración pública de las 2.200 páginas al corte.",
+      "fuentes": [
+        "elpais_directo_19m",
+        "ep_vox_18m"
+      ],
+      "validacion": "pendiente_IH"
+    }
+  ],
+  "escenarios_lectura_documental": {
+    "id": "D-074-CTX",
+    "type": "context",
+    "origin": "D-073",
+    "text": "G1/G2/G4/G5 = 2/2/3/1 conservados; no son probabilidades ni autorizan recalibración.",
+    "scenario_levels": {
+      "G1 · PP‑Vox coalición": 2,
+      "G2 · PP apoyo Vox": 2,
+      "G4 · Reconstrucción progresista": 3,
+      "G5 · Bloqueo/repetición": 1
+    }
+  },
+  "dimension_territorial": "Compatibilidad programática-territorial=2 por seguimiento explícito de las condiciones de negociación; no acredita acuerdo. Las demás series territoriales quedan en null justificado.",
+  "incertidumbres": [
+    "No consta si PP y Vox consideran suficiente la documentación recibida ni qué observaciones formularán.",
+    "No consta un texto programático común cerrado, la fórmula de Gobierno, el reparto de responsabilidades o una fecha oficial de investidura.",
+    "La documentación del CNI permanece sujeta a acreditación y no se infiere su contenido."
+  ],
+  "proximas_comprobaciones": [
+    "Comprobar la valoración de PP y Vox sobre los 28 documentos sin presumir conformidad.",
+    "Seguir la constitución de las Cortes del 23 de diciembre y los acuerdos de Mesa con fuentes institucionales.",
+    "Verificar la reunión técnica del martes sobre economía y política exterior sin anticipar su resultado."
+  ]
+}

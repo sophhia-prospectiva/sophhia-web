@@ -1,25 +1,25 @@
 {
-  "version": "v0.91-D073",
-  "updated": "2026-12-18",
+  "version": "v0.92-D074",
+  "updated": "2026-12-19",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 18 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 19 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-073",
+  "current_entry": "D-074",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-073 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-074 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "El acuerdo sobre el traspaso no acredita una coalición ni un texto programático común.",
-  "watch_variable": "Relación PP–Vox; Bloqueo; Garantías y procedimiento; Compatibilidad programática-territorial",
+  "main_uncertainty": "No consta si PP y Vox consideran suficiente la documentación recibida ni qué observaciones formularán.",
+  "watch_variable": "Relación PP‑Vox; Bloqueo",
   "social_axis": "Traspaso institucional y negociación PP-Vox bajo seguimiento documental.",
   "current_bullets": [
-    "La primera reunión presencial del traspaso concluye con un acuerdo para intercambiar documentos y abrir el martes una ronda técnica sobre economía y política exterior.",
-    "El Gobierno en funciones prepara dosieres de expedientes abiertos y una respuesta a las 93 peticiones de información del PP.",
-    "PP y Vox afirman que aún no han recibido el documento de 50 folios anunciado y reclaman información urgente para preparar el Consejo Europeo.",
-    "PP y Vox pidieron que no se indulte al ex fiscal general Álvaro García Ortiz; el ministro Félix Bolaños evitó comprometerse, según ambas formaciones.",
-    "Se mantienen A-000, MICMAC, parámetros, escenarios y DEC-IH; interpretación y codificación D-073 quedan pendientes de validación humana."
+    "La remisión de 28 documentos y 2.200 páginas acredita un avance material del traspaso respecto de D-073.",
+    "Los informes del CNI quedan fuera por falta de acreditación de los receptores; no se infiere su contenido ni una negativa definitiva.",
+    "Vox declara que la negociación avanza, pero mantiene que aún queda camino y que las políticas preceden a los cargos.",
+    "A cuatro días de constituirse las Cortes no consta un acuerdo programático, una fórmula de Gobierno, carteras ni fecha oficial de investidura.",
+    "No se incorpora ninguna encuesta nueva: los agregados diarios localizados no contienen una publicación primaria nueva admitida al corte."
   ],
   "path": [
     {
@@ -403,6 +403,13 @@
       "title": "El traspaso entra en fase técnica mientras PP y Vox reclaman documentación pendiente",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-074",
+      "date": "2026-12-19",
+      "title": "El traspaso recibe 2.200 páginas, pero PP y Vox aún no han cerrado su acuerdo",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -450,7 +457,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-073; pendiente IH.",
+    "mode": "Jornada ordinaria D-074; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -458,20 +465,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.91-D073",
-    "cutoff": "2026-12-18",
-    "last_numeric_date": "2026-12-18",
+    "version": "v0.92-D074",
+    "cutoff": "2026-12-19",
+    "last_numeric_date": "2026-12-19",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-073 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-074 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-18",
-      "blocks": "2026-12-18",
-      "variables": "2026-12-18",
-      "territorial": "2026-12-18",
-      "signals": "2026-12-18"
+      "scenarios": "2026-12-19",
+      "blocks": "2026-12-19",
+      "variables": "2026-12-19",
+      "territorial": "2026-12-19",
+      "signals": "2026-12-19"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -516,20 +523,12 @@
     "reservation": "V4 · Fragmentación / recomposición de la izquierda alternativa queda pendiente de revisión IH por posible infravaloración.",
     "base_reference_date": "2026-10-09",
     "base_label": "Referencia estructural MICMAC v0.2; sus estados no son puntuaciones nuevas del día.",
-    "daily_observations": [
-      {
-        "date": "2026-12-17",
-        "factor": "Compatibilidad programática y territorial",
-        "value": 3,
-        "reason": "Negociación programática activa y desacuerdo migratorio explícito; no acredita acuerdo.",
-        "validation": "pendiente_IH"
-      }
-    ]
+    "daily_observations": []
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-073; pendiente IH.",
-    "summary": "Gobierno, PP y Vox han iniciado el traspaso presencial. Han acordado intercambiar documentos y reunirse el martes para tratar economía y política exterior. Aún falta parte de la información solicitada y PP y Vox no han cerrado un pacto de Gobierno ni el reparto de responsabilidades.",
-    "validation": "Interpretación y codificación D-073 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-074; pendiente IH.",
+    "summary": "El Gobierno en funciones ha enviado a PP y Vox 28 documentos con 2.200 páginas. Los informes del CNI no se entregan todavía porque sus receptores no están acreditados. PP y Vox siguen negociando, pero no han anunciado un acuerdo de Gobierno, un programa común ni el reparto de responsabilidades.",
+    "validation": "Interpretación y codificación D-074 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -553,52 +552,51 @@
     "last_review": "2026-12-18",
     "new_national_polls": 0
   },
-  "human_validation": "Interpretación y codificación D-073 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-074 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D073-F01",
+      "id": "D074-F01",
       "tipo": "confirmatoria",
-      "tema": "El traspaso abre una fase técnica",
-      "alcance": "Gobierno en funciones, PP y Vox acuerdan intercambiar documentación y celebrar el martes una reunión técnica sobre economía y política exterior.",
+      "tema": "El Gobierno remite 28 documentos con 2.200 páginas",
+      "alcance": "El Ejecutivo en funciones afirma que la remisión responde a las solicitudes formuladas para el traspaso. La documentación aborda, entre otros asuntos, el marco financiero europeo, Gibraltar, Ceuta, presupuestos, contabilidad estatal y fondos europeos.",
       "fuentes": [
-        "ep_traspaso_17t",
-        "efe_cordial_17t"
+        "ep_docs_18n",
+        "elpais_docs_18n"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D073-F02",
-      "tipo": "confirmatoria",
-      "tema": "El Gobierno prepara dosieres y respuesta a 93 peticiones",
-      "alcance": "El Ejecutivo en funciones anuncia dosieres sobre expedientes abiertos y asuntos pendientes de cada ministerio, además de una respuesta a las 93 solicitudes del PP.",
-      "fuentes": [
-        "ep_traspaso_17t",
-        "efe_cordial_17t"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D073-F03",
+      "id": "D074-F02",
       "tipo": "vigilancia",
-      "tema": "PP y Vox reclaman documentación todavía no recibida",
-      "alcance": "Ambas formaciones afirman que aún no disponen del documento de 50 folios anunciado y el PP subraya la urgencia de preparar el Consejo Europeo.",
+      "tema": "Los informes del CNI quedan fuera de la remisión",
+      "alcance": "El Gobierno justifica que los informes del CNI no pueden compartirse con personal no acreditado. La exclusión se registra como límite de acceso, no como negativa definitiva ni como valoración de su contenido.",
       "fuentes": [
-        "ep_traspaso_17t",
-        "elpais_traspaso_18m"
+        "ep_docs_18n",
+        "elpais_docs_18n"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D073-F04",
+      "id": "D074-F03",
       "tipo": "vigilancia",
-      "tema": "La agenda del traspaso incorpora una petición sobre el posible indulto",
-      "alcance": "PP y Vox pidieron que no se indulte a Álvaro García Ortiz; según las dos formaciones, Félix Bolaños evitó adquirir ese compromiso. No consta decisión del Consejo de Ministros.",
+      "tema": "Vox afirma que las conversaciones avanzan, pero que aún queda camino",
+      "alcance": "Vox mantiene que debe cerrarse primero el acuerdo programático y después abordar responsabilidades. No confirma si entrará en el Gobierno ni acredita un texto común terminado.",
       "fuentes": [
-        "efe_cordial_17t",
-        "elpais_traspaso_18m"
+        "ep_vox_18m"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D074-F04",
+      "tipo": "vigilancia",
+      "tema": "A cuatro días de constituirse las Cortes no trasciende un avance concreto",
+      "alcance": "PP y Vox continúan negociando sin anunciar un acuerdo programático, la forma del futuro Gobierno, carteras o una fecha oficial de investidura. Tampoco consta su valoración pública de las 2.200 páginas al corte.",
+      "fuentes": [
+        "elpais_directo_19m",
+        "ep_vox_18m"
       ],
       "validacion": "pendiente_IH"
     }

@@ -1,13 +1,13 @@
 {
-  "version": "v0.91-D073",
-  "mode": "Jornada ordinaria D-073; pendiente IH.",
+  "version": "v0.92-D074",
+  "mode": "Jornada ordinaria D-074; pendiente IH.",
   "method": "REG-SERIES-29N-001",
-  "cutoff": "2026-12-18",
-  "current_entry": "D-073",
-  "last_numeric_date": "2026-12-18",
-  "updated": "2026-12-18",
+  "cutoff": "2026-12-19",
+  "current_entry": "D-074",
+  "last_numeric_date": "2026-12-19",
+  "updated": "2026-12-19",
   "reconstruction_date": "2026-11-20",
-  "interpretation_cutoff": "2026-12-18T09:30:00+01:00",
+  "interpretation_cutoff": "2026-12-19T09:30:00+01:00",
   "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
   "timeline": [
     {
@@ -534,6 +534,14 @@
       "retrospective": false,
       "cutoff": "2026-12-18T09:30:00+01:00",
       "elaborated_at": "2026-12-18T09:40:00+01:00"
+    },
+    {
+      "date": "2026-12-19",
+      "entry": "D-074",
+      "source_status": "rutina_ordinaria_codificacion_pendiente_IH",
+      "retrospective": false,
+      "cutoff": "2026-12-19T09:30:00+01:00",
+      "elaborated_at": "2026-12-19T09:44:44+01:00"
     }
   ],
   "scenarios": {
@@ -575,6 +583,7 @@
       1,
       1,
       1,
+      2,
       2,
       2,
       2,
@@ -685,6 +694,7 @@
       2,
       2,
       2,
+      2,
       2
     ],
     "G4 · Reconstrucción progresista": [
@@ -760,6 +770,7 @@
       3,
       3,
       3,
+      3,
       3
     ],
     "G5 · Bloqueo/repetición": [
@@ -772,6 +783,7 @@
       1,
       1,
       null,
+      1,
       1,
       1,
       1,
@@ -912,7 +924,8 @@
       3,
       3,
       2,
-      3
+      3,
+      2
     ],
     "PSOE + izquierda": [
       0,
@@ -985,6 +998,7 @@
       null,
       null,
       null,
+      0,
       0,
       0,
       0
@@ -1062,6 +1076,7 @@
       null,
       0,
       0,
+      0,
       0
     ],
     "Garantías y procedimiento": [
@@ -1137,7 +1152,8 @@
       2,
       1,
       2,
-      3
+      3,
+      2
     ]
   },
   "variables": {
@@ -1214,6 +1230,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Inflación/coste de vida": [
@@ -1274,6 +1291,7 @@
       null,
       null,
       1,
+      null,
       null,
       null,
       null,
@@ -1364,6 +1382,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Relación PP‑Vox": [
@@ -1428,6 +1447,7 @@
       3,
       2,
       null,
+      3,
       3,
       3,
       3,
@@ -1514,6 +1534,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Bloqueo": [
@@ -1589,6 +1610,7 @@
       2,
       2,
       2,
+      2,
       2
     ]
   },
@@ -1649,6 +1671,7 @@
       null,
       null,
       2,
+      null,
       null,
       null,
       null,
@@ -1741,6 +1764,7 @@
       null,
       null,
       null,
+      null,
       null
     ],
     "Veto/bisagra territorial": [
@@ -1807,6 +1831,7 @@
       3,
       null,
       2,
+      null,
       null,
       null,
       null,
@@ -1891,6 +1916,7 @@
       3,
       3,
       3,
+      2,
       2
     ],
     "Agendas territoriales complementarias": [
@@ -1955,6 +1981,7 @@
       null,
       2,
       2,
+      null,
       null,
       null,
       null,
@@ -2043,7 +2070,8 @@
       2,
       2,
       2,
-      2
+      2,
+      1
     ],
     "Vigilancia": [
       0,
@@ -2118,9 +2146,11 @@
       2,
       2,
       2,
-      2
+      2,
+      3
     ],
     "Disruptivas": [
+      0,
       0,
       0,
       0,
@@ -2268,6 +2298,7 @@
       0,
       0,
       0,
+      0,
       0
     ]
   },
@@ -2278,15 +2309,15 @@
     "territorial": "ordinal_1_3",
     "signals": "counts"
   },
-  "validation": "Interpretación y codificación D-073 pendientes de validación humana",
+  "validation": "Interpretación y codificación D-074 pendientes de validación humana",
   "comparability_warning": "La nueva serie se reconstruye desde el 7 con la misma regla. No empalmar con las antiguas puntuaciones 0–100.",
-  "note": "D-073 añade una observación documental al corte; A-000, MICMAC, parámetros y escenarios permanecen sin recalibración.",
+  "note": "Rutina ordinaria al corte 09:30 CET. Sin recalibración de A-000, MICMAC, parámetros o DEC-IH.",
   "readings": {
-    "scenarios": "Niveles G1/G2/G4/G5 conservados; no son probabilidades ni autorizan recalibración.",
-    "blocks": "Atención documental alta a la coordinación PP-Vox y a las garantías y procedimientos del traspaso.",
-    "variables": "Relación PP-Vox en atención alta; bloqueo en seguimiento explícito. Null en variables sin unidad documental sustentada.",
-    "territorial": "Compatibilidad programática-territorial en seguimiento explícito; las demás series quedan en null justificado.",
-    "signals": "Dos unidades confirmatorias y dos de vigilancia; cero disruptivas y recalibradoras."
+    "scenarios": "Continuidad explícita de D-073: G1/G2/G4/G5 = 2/2/3/1; etiquetas documentales, no probabilidades.",
+    "blocks": "PP‑Vox=2; PSOE + izquierda=0; Territoriales/bisagra=0; Garantías y procedimiento=2.",
+    "variables": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=2.",
+    "territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=2; Agendas territoriales complementarias=null (ausencia revisada).",
+    "signals": "Confirmatorias=1; Vigilancia=3; Disruptivas=0; Recalibradoras=0."
   },
   "reconstructions": [
     {
@@ -3259,10 +3290,10 @@
     }
   ],
   "last_numeric_dates": {
-    "scenarios": "2026-12-18",
-    "blocks": "2026-12-18",
-    "variables": "2026-12-18",
-    "territorial": "2026-12-18",
-    "signals": "2026-12-18"
+    "scenarios": "2026-12-19",
+    "blocks": "2026-12-19",
+    "variables": "2026-12-19",
+    "territorial": "2026-12-19",
+    "signals": "2026-12-19"
   }
 }
