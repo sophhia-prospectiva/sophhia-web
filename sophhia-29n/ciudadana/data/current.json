@@ -9,83 +9,94 @@
     "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
   ],
   "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
-  "codigo": "D-074",
-  "fecha": "2026-12-19",
-  "fecha_legible": "19 de diciembre de 2026",
+  "codigo": "D-075",
+  "fecha": "2026-12-20",
+  "fecha_legible": "20 de diciembre de 2026",
   "hora_corte": "09:30",
   "timezone": "Europe/Madrid",
-  "titulo": "El traspaso recibe 2.200 páginas, pero PP y Vox aún no han cerrado su acuerdo",
+  "titulo": "PP y Vox acercan el acuerdo sobre las Cortes, pero aún no han cerrado el Gobierno",
   "recalibracion": false,
   "micmac_modificada": false,
-  "validacion": "Interpretación y codificación D-074 pendientes de validación humana",
+  "validacion": "Interpretación y codificación D-075 pendientes de validación humana",
   "decision_id": null,
   "estado_publicacion": "publicada_pendiente_verificacion",
-  "resumen": "El Gobierno en funciones remitió 28 documentos, con 2.200 páginas, para responder a las peticiones del traspaso. Quedaron fuera los informes del CNI por falta de acreditación de los receptores. Vox afirma que las conversaciones avanzan, pero que aún queda camino; a cuatro días de constituirse las Cortes no consta un avance concreto sobre programa, forma de Gobierno o carteras.",
-  "resumen_ciudadana": "El Gobierno en funciones ha enviado a PP y Vox 28 documentos con 2.200 páginas. Los informes del CNI no se entregan todavía porque sus receptores no están acreditados. PP y Vox siguen negociando, pero no han anunciado un acuerdo de Gobierno, un programa común ni el reparto de responsabilidades.",
-  "senal_principal": "El Gobierno entrega 2.200 páginas mientras PP y Vox mantienen abierto el acuerdo",
-  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=2.",
-  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=2; Agendas territoriales complementarias=null (ausencia revisada).",
-  "decision": "D-074 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
-  "url": "diario/2026-12-19.html",
+  "resumen": "PP y Vox tienen prácticamente encarrilado el acuerdo para las Mesas del Congreso y del Senado antes de su constitución el 23 de diciembre. Sus 186 diputados permiten asegurar la mayoría de la Mesa del Congreso, pero las fuentes consultadas mantienen abiertos el programa, la fórmula y la composición del Gobierno. Vox anuncia que no revelará detalles hasta la sesión constitutiva.",
+  "resumen_ciudadana": "PP y Vox están cerca de cerrar cómo se repartirán las Mesas del Congreso y del Senado. Ese acuerdo parlamentario no significa que hayan resuelto todavía el programa común, la forma del Gobierno o los ministerios. Vox mantiene el silencio hasta el 23 de diciembre.",
+  "senal_principal": "PP y Vox encarrilan el control de las Cortes mientras el acuerdo de Gobierno sigue abierto",
+  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=2; Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=1.",
+  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=2; Compatibilidad programática-territorial=3; Agendas territoriales complementarias=null (ausencia revisada).",
+  "decision": "D-075 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-12-20.html",
   "fuentes_temporales": [
     {
-      "id": "ep_docs_18n",
+      "id": "ep_mesa_edad_19t",
       "medio": "Europa Press",
-      "titulo": "El Gobierno remite 2.200 páginas a PP y Vox con las que dice responder a las peticiones para el traspaso de poderes",
-      "url": "https://www.europapress.es/nacional/noticia-gobierno-remite-2200-paginas-pp-vox-dice-responder-peticiones-traspaso-poderes-20261218191018.html",
-      "fecha_publicacion": "2026-12-18T20:00:00+01:00",
-      "fecha_consulta_real": "2026-12-19",
-      "evidencia_temporal": "Actualizada a las 20:00 CET del 18/12, después del corte D-073 y antes del corte D-074.",
-      "reserva_temporal": "La entrega documental no acredita que PP o Vox consideren satisfechas todas sus necesidades ni equivale a acuerdo de Gobierno.",
+      "titulo": "Un militar de Vox y dos jóvenes de PSOE y Vox dirigirán el primer Pleno del Congreso de la nueva legislatura",
+      "url": "https://www.europapress.es/nacional/noticia-militar-vox-dos-jovenes-psoe-vox-dirigiran-primer-pleno-congreso-nueva-legislatura-20261219125955.html",
+      "fecha_publicacion": "2026-12-19T12:59:00+01:00",
+      "fecha_consulta_real": "2026-12-20",
+      "evidencia_temporal": "Publicada a las 12:59 CET del 19/12, después del corte D-074 y antes del corte D-075.",
+      "reserva_temporal": "La Mesa de Edad se determina por edad y no acredita un pacto sobre la Mesa permanente ni sobre el Gobierno.",
       "admitida_como_hecho_al_corte": true
     },
     {
-      "id": "elpais_docs_18n",
+      "id": "ser_izquierdas_19m",
+      "medio": "Cadena SER",
+      "titulo": "Las izquierdas activan la maquinaria para definir la aritmética parlamentaria",
+      "url": "https://cadenaser.com/nacional/2026/12/19/las-izquierdas-activan-la-maquinaria-para-definir-la-aritmetica-parlamentaria-asi-estan-las-negociaciones-para-hacer-frente-a-la-mayoria-absoluta-de-pp-y-vox-cadena-ser/",
+      "fecha_publicacion": "2026-12-19T10:34:44+01:00",
+      "fecha_consulta_real": "2026-12-20",
+      "evidencia_temporal": "Publicada el 19/12 después del corte D-074; la marca recuperada equivale a las 10:34 CET.",
+      "reserva_temporal": "Las conversaciones de la izquierda son posiciones y negociaciones, no un acuerdo definitivo ni una votación consumada.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "vozpopuli_mesas_19t",
+      "medio": "Vozpópuli",
+      "titulo": "PP y Vox afrontan horas clave en las negociaciones mientras la izquierda se enreda por la Mesa del Congreso",
+      "url": "https://www.vozpopuli.com/espana/politica/pp-y-vox-afrontan-horas-clave-en-las-negociaciones-mientras-la-izquierda-se-enreda-por-la-mesa-del-congreso.html",
+      "fecha_publicacion": "2026-12-19T18:23:00+01:00",
+      "fecha_consulta_real": "2026-12-20",
+      "evidencia_temporal": "Publicada a las 18:23 CET del 19/12, antes del corte D-075.",
+      "reserva_temporal": "La previsión de anuncio y el estado de la negociación proceden de fuentes periodísticas; no equivalen a acuerdo firmado.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "larazon_silencio_20m",
+      "medio": "La Razón",
+      "titulo": "Vox no revelará el sentido de sus negociaciones con el PP hasta el 23 de diciembre",
+      "url": "https://www.larazon.es/espana/vox-revelara-sentido-negociaciones-pp-hasta-23-diciembre-ese-dia-vera-mesas_202612206b22f501ca3ee244ee060758.html",
+      "fecha_publicacion": "2026-12-20T03:00:00+01:00",
+      "fecha_consulta_real": "2026-12-20",
+      "evidencia_temporal": "Creada y actualizada a las 03:00 CET del 20/12, antes del corte D-075.",
+      "reserva_temporal": "Las afirmaciones se atribuyen a fuentes de Vox y no acreditan el contenido reservado de la negociación.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "elpais_mesas_20m",
       "medio": "El País",
-      "titulo": "El Gobierno envía a PP y Vox documentación con 2.200 páginas de datos e informes que solicitaron",
-      "url": "https://elpais.com/espana/2026-12-18/el-gobierno-envia-a-pp-y-vox-la-documentacion-2200-paginas-de-datos-e-informes-que-solicitaron.html",
-      "fecha_publicacion": "2026-12-18T19:08:00+01:00",
-      "fecha_consulta_real": "2026-12-19",
-      "evidencia_temporal": "Publicada el 18/12 a las 19:08 CET, antes del corte D-074.",
-      "reserva_temporal": "La expectativa periodística de investidura en enero no es una fecha oficial ni una decisión institucional.",
-      "admitida_como_hecho_al_corte": true
-    },
-    {
-      "id": "ep_vox_18m",
-      "medio": "Europa Press",
-      "titulo": "Vox, sobre las negociaciones con el PP tras el 29N: «Aún queda camino por andar»",
-      "url": "https://www.europapress.es/nacional/noticia-vox-negociaciones-pp-29n-aun-queda-camino-andar-20261218101044.html",
-      "fecha_publicacion": "2026-12-18T13:15:00+01:00",
-      "fecha_consulta_real": "2026-12-19",
-      "evidencia_temporal": "Actualizada a las 13:15 CET del 18/12, después del corte D-073 y antes del corte D-074.",
-      "reserva_temporal": "Es una declaración partidista sobre el estado de la negociación; no acredita acuerdo programático, coalición ni reparto de cargos.",
-      "admitida_como_hecho_al_corte": true
-    },
-    {
-      "id": "elpais_directo_19m",
-      "medio": "El País",
-      "titulo": "Última hora de la actualidad política, en directo",
-      "url": "https://elpais.com/espana/2026-12-19/ultima-hora-de-la-actualidad-politica-en-directo.html",
-      "fecha_publicacion": "2026-12-19T08:07:00+01:00",
-      "fecha_consulta_real": "2026-12-19",
-      "evidencia_temporal": "Entrada publicada a las 08:07 CET del 19/12, antes del corte D-074.",
-      "reserva_temporal": "La ausencia de un avance hecho público no demuestra ruptura, bloqueo definitivo ni contenido de las conversaciones reservadas.",
+      "titulo": "El PP y Vox ultiman su primer reparto de poder con el control de las Cortes",
+      "url": "https://elpais.com/espana/2026-12-20/el-pp-y-vox-ultiman-su-primer-reparto-de-poder-con-el-control-de-las-cortes.html",
+      "fecha_publicacion": "2026-12-20T05:30:00+01:00",
+      "fecha_consulta_real": "2026-12-20",
+      "evidencia_temporal": "Publicada a las 05:30 CET del 20/12, antes del corte D-075.",
+      "reserva_temporal": "El acuerdo sobre las Mesas se atribuye a fuentes de la negociación; no está firmado ni resuelve el programa o la composición del Gobierno.",
       "admitida_como_hecho_al_corte": true
     }
   ],
-  "sync_version": "2026-12-19-D074",
+  "sync_version": "2026-12-20-D075",
   "ventana_novedades": {
-    "desde_exclusivo": "2026-12-18T09:30:00+01:00",
-    "hasta_inclusivo": "2026-12-19T09:30:00+01:00",
+    "desde_exclusivo": "2026-12-19T09:30:00+01:00",
+    "hasta_inclusivo": "2026-12-20T09:30:00+01:00",
     "timezone": "Europe/Madrid"
   },
   "anterior": {
-    "codigo": "D-073",
-    "fecha": "2026-12-18",
-    "fecha_legible": "18 de diciembre de 2026",
-    "titulo": "El traspaso entra en fase técnica mientras PP y Vox reclaman documentación pendiente",
-    "url": "diario/2026-12-18.html",
-    "estado": "Interpretación y codificación D-073 pendientes de validación humana"
+    "codigo": "D-074",
+    "fecha": "2026-12-19",
+    "fecha_legible": "19 de diciembre de 2026",
+    "titulo": "El traspaso recibe 2.200 páginas, pero PP y Vox aún no han cerrado su acuerdo",
+    "url": "diario/2026-12-19.html",
+    "estado": "Interpretación y codificación D-074 pendientes de validación humana"
   },
   "demoscopia": {
     "estudios_de_voto_incorporados_hoy": 0,
@@ -105,7 +116,7 @@
     "modelos_secundarios_revisados": [
       "Pulso electoral · corte diario 19/12 sin nueva encuesta primaria"
     ],
-    "fecha_revision": "2026-12-19",
+    "fecha_revision": "2026-12-20",
     "hora_revision": "09:30 CET",
     "nuevas_encuestas_nacionales_admitidas": 0,
     "exclusiones": [
@@ -116,68 +127,79 @@
   "codificacion": {
     "metodo": "REG-SERIES-29N-001",
     "version_regla": "1.0",
-    "estado": "codificacion_D074_pendiente_IH",
-    "ultima_fecha_codificada": "2026-12-19",
-    "nota": "Valores calculados desde cuatro unidades documentales y cuatro fuentes. Null por ausencia revisada. Sin recalibración."
+    "estado": "codificacion_D075_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-20",
+    "nota": "Valores calculados desde cinco unidades documentales y cinco fuentes. Null por ausencia revisada. Sin recalibración."
   },
-  "corte_iso": "2026-12-19T09:30:00+01:00",
+  "corte_iso": "2026-12-20T09:30:00+01:00",
   "zona_corte": "CET",
   "cambios": [
-    "La remisión de 28 documentos y 2.200 páginas acredita un avance material del traspaso respecto de D-073.",
-    "Los informes del CNI quedan fuera por falta de acreditación de los receptores; no se infiere su contenido ni una negativa definitiva.",
-    "Vox declara que la negociación avanza, pero mantiene que aún queda camino y que las políticas preceden a los cargos.",
-    "A cuatro días de constituirse las Cortes no consta un acuerdo programático, una fórmula de Gobierno, carteras ni fecha oficial de investidura.",
+    "La Mesa de Edad del Congreso queda determinada por la composición electa y dirigirá el primer Pleno del 23 de diciembre.",
+    "PP y Vox tienen prácticamente encarrilado el acuerdo para las Mesas del Congreso y del Senado, según fuentes coincidentes.",
+    "El acuerdo parlamentario no resuelve el programa, la fórmula ni la composición del Gobierno.",
+    "Vox mantiene el silencio hasta el 23 de diciembre y remite la primera evidencia pública a la composición y votaciones de las Mesas.",
+    "PSOE y fuerzas de izquierda coordinan su aritmética parlamentaria, sin reparto definitivo acreditado al corte.",
     "No se incorpora ninguna encuesta nueva: los agregados diarios localizados no contienen una publicación primaria nueva admitida al corte."
   ],
   "senales": [
     {
-      "id": "D074-F01",
+      "id": "D075-F01",
       "tipo": "confirmatoria",
-      "tema": "El Gobierno remite 28 documentos con 2.200 páginas",
-      "alcance": "El Ejecutivo en funciones afirma que la remisión responde a las solicitudes formuladas para el traspaso. La documentación aborda, entre otros asuntos, el marco financiero europeo, Gibraltar, Ceuta, presupuestos, contabilidad estatal y fondos europeos.",
+      "tema": "La Mesa de Edad del Congreso queda determinada por la composición electa",
+      "alcance": "El primer Pleno será presidido por Alberto Asarta, diputado de Vox y miembro de mayor edad, con Elisa Gómez-Caminero, de Vox, y María Álvarez Collada, del PSOE, como secretarias más jóvenes.",
       "fuentes": [
-        "ep_docs_18n",
-        "elpais_docs_18n"
+        "ep_mesa_edad_19t"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D074-F02",
-      "tipo": "vigilancia",
-      "tema": "Los informes del CNI quedan fuera de la remisión",
-      "alcance": "El Gobierno justifica que los informes del CNI no pueden compartirse con personal no acreditado. La exclusión se registra como límite de acceso, no como negativa definitiva ni como valoración de su contenido.",
+      "id": "D075-F02",
+      "tipo": "confirmatoria",
+      "tema": "PP y Vox tienen encarrilado el acuerdo para las Mesas",
+      "alcance": "Fuentes conocedoras de la negociación sitúan cerca el reparto de los órganos de gobierno del Congreso y el Senado. Los 186 diputados de PP y Vox bastan para asegurar la mayoría de la Mesa del Congreso.",
       "fuentes": [
-        "ep_docs_18n",
-        "elpais_docs_18n"
+        "elpais_mesas_20m",
+        "vozpopuli_mesas_19t"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D074-F03",
+      "id": "D075-F03",
       "tipo": "vigilancia",
-      "tema": "Vox afirma que las conversaciones avanzan, pero que aún queda camino",
-      "alcance": "Vox mantiene que debe cerrarse primero el acuerdo programático y después abordar responsabilidades. No confirma si entrará en el Gobierno ni acredita un texto común terminado.",
+      "tema": "El pacto parlamentario no resuelve todavía el Gobierno",
+      "alcance": "El programa, la fórmula de apoyo o coalición y la composición del futuro Consejo de Ministros siguen abiertos. El acuerdo sobre las Mesas es un primer reparto institucional, no un pacto ejecutivo completo.",
       "fuentes": [
-        "ep_vox_18m"
+        "elpais_mesas_20m",
+        "larazon_silencio_20m"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D074-F04",
+      "id": "D075-F04",
       "tipo": "vigilancia",
-      "tema": "A cuatro días de constituirse las Cortes no trasciende un avance concreto",
-      "alcance": "PP y Vox continúan negociando sin anunciar un acuerdo programático, la forma del futuro Gobierno, carteras o una fecha oficial de investidura. Tampoco consta su valoración pública de las 2.200 páginas al corte.",
+      "tema": "Vox mantiene el silencio hasta la constitución de las Cortes",
+      "alcance": "Fuentes de Vox afirman que no revelarán el sentido de la negociación hasta el 23 de diciembre y que los detalles se observarán en la composición y las votaciones de las Mesas.",
       "fuentes": [
-        "elpais_directo_19m",
-        "ep_vox_18m"
+        "larazon_silencio_20m"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D075-F05",
+      "tipo": "vigilancia",
+      "tema": "La izquierda coordina su respuesta parlamentaria",
+      "alcance": "PSOE y fuerzas situadas a su izquierda negocian la aritmética de la Mesa para preservar representación y responder a la mayoría absoluta de PP y Vox; no consta un reparto definitivo al corte.",
+      "fuentes": [
+        "ser_izquierdas_19m",
+        "elpais_mesas_20m"
       ],
       "validacion": "pendiente_IH"
     }
   ],
   "escenarios_lectura_documental": {
-    "id": "D-074-CTX",
+    "id": "D-075-CTX",
     "type": "context",
-    "origin": "D-073",
+    "origin": "D-074",
     "text": "G1/G2/G4/G5 = 2/2/3/1 conservados; no son probabilidades ni autorizan recalibración.",
     "scenario_levels": {
       "G1 · PP‑Vox coalición": 2,
@@ -186,15 +208,15 @@
       "G5 · Bloqueo/repetición": 1
     }
   },
-  "dimension_territorial": "Compatibilidad programática-territorial=2 por seguimiento explícito de las condiciones de negociación; no acredita acuerdo. Las demás series territoriales quedan en null justificado.",
+  "dimension_territorial": "Compatibilidad programática-territorial=3 por la negociación explícita del reparto institucional; veto/bisagra territorial=2 por la aritmética de la Mesa. Las demás series territoriales quedan en null justificado.",
   "incertidumbres": [
-    "No consta si PP y Vox consideran suficiente la documentación recibida ni qué observaciones formularán.",
+    "No consta un acuerdo firmado sobre las Mesas ni la identidad definitiva de todos sus miembros.",
     "No consta un texto programático común cerrado, la fórmula de Gobierno, el reparto de responsabilidades o una fecha oficial de investidura.",
-    "La documentación del CNI permanece sujeta a acreditación y no se infiere su contenido."
+    "Las fuentes describen negociaciones reservadas; no permiten validar cargos o concesiones concretas."
   ],
   "proximas_comprobaciones": [
-    "Comprobar la valoración de PP y Vox sobre los 28 documentos sin presumir conformidad.",
-    "Seguir la constitución de las Cortes del 23 de diciembre y los acuerdos de Mesa con fuentes institucionales.",
-    "Verificar la reunión técnica del martes sobre economía y política exterior sin anticipar su resultado."
+    "Comprobar el acuerdo definitivo sobre las Mesas y sus nombres mediante fuentes parlamentarias.",
+    "Seguir la constitución de las Cortes del 23 de diciembre sin confundir la Mesa de Edad con la Mesa permanente.",
+    "Verificar por separado cualquier acuerdo programático o fórmula de Gobierno y la reunión técnica del martes."
   ]
 }

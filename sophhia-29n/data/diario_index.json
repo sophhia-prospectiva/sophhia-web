@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-19",
+  "ultima_actualizacion": "2026-12-20",
   "entradas": [
+    {
+      "codigo": "D-075",
+      "fecha": "2026-12-20",
+      "titulo": "PP y Vox encarrilan el control de las Cortes mientras el acuerdo de Gobierno sigue abierto",
+      "url": "diario/2026-12-20.html",
+      "estado": "Interpretación y codificación D-075 pendientes de validación humana"
+    },
     {
       "codigo": "D-074",
       "fecha": "2026-12-19",
