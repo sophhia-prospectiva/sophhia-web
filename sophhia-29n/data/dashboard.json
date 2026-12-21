@@ -1,26 +1,26 @@
 {
-  "version": "v0.92-D075",
-  "updated": "2026-12-20",
+  "version": "v0.93-D076",
+  "updated": "2026-12-21",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 20 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 21 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-075",
+  "current_entry": "D-076",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-075 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-076 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "No consta un acuerdo firmado sobre las Mesas ni la identidad definitiva de todos sus miembros.",
-  "watch_variable": "Relación PP‑Vox; Fragmentación izquierda; Bloqueo",
+  "main_uncertainty": "No consta al corte un acuerdo firmado y público sobre las Mesas ni la identidad definitiva de todos sus miembros.",
+  "watch_variable": "Relación PP‑Vox; compatibilidad programática; procedimiento de traspaso",
   "social_axis": "Traspaso institucional y negociación PP-Vox bajo seguimiento documental.",
   "current_bullets": [
-    "La Mesa de Edad del Congreso queda determinada por la composición electa y dirigirá el primer Pleno del 23 de diciembre.",
-    "PP y Vox tienen prácticamente encarrilado el acuerdo para las Mesas del Congreso y del Senado, según fuentes coincidentes.",
-    "El acuerdo parlamentario no resuelve el programa, la fórmula ni la composición del Gobierno.",
-    "Vox mantiene el silencio hasta el 23 de diciembre y remite la primera evidencia pública a la composición y votaciones de las Mesas.",
-    "PSOE y fuerzas de izquierda coordinan su aritmética parlamentaria, sin reparto definitivo acreditado al corte.",
-    "No se incorpora ninguna encuesta nueva: los agregados diarios localizados no contienen una publicación primaria nueva admitida al corte."
+    "PP y Vox coordinan su crítica a la documentación del traspaso: el PP cifra en 98,9 % las páginas ya públicas, 23 de 28 documentos públicos y 20 archivos idénticos a los descargables.",
+    "El Gobierno sostiene que entregó exactamente la información solicitada y atribuye el carácter público de parte de los papeles a las peticiones recibidas.",
+    "La reunión sectorial del martes sobre economía y política exterior se mantiene, con equipos técnicos identificados.",
+    "El acuerdo sobre las Mesas debe concretarse antes de la constitución de las Cortes del miércoles; programa, fórmula y composición del Gobierno siguen sin texto público acreditado.",
+    "El PSOE reúne hoy a su gestora y a sus barones para organizar las direcciones y portavocías parlamentarias.",
+    "No se incorpora ninguna encuesta nacional primaria nueva: los agregados diarios revisados no constituyen una nueva encuesta."
   ],
   "path": [
     {
@@ -418,6 +418,13 @@
       "title": "PP y Vox encarrilan el control de las Cortes mientras el acuerdo de Gobierno sigue abierto",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-076",
+      "date": "2026-12-21",
+      "title": "PP y Vox endurecen el traspaso mientras el pacto de Gobierno sigue sin texto público",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -465,7 +472,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-075; pendiente IH.",
+    "mode": "Jornada ordinaria D-076; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -473,9 +480,9 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.92-D075",
-    "cutoff": "2026-12-20",
-    "last_numeric_date": "2026-12-20",
+    "version": "v0.93-D076",
+    "cutoff": "2026-12-21",
+    "last_numeric_date": "2026-12-21",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
@@ -534,9 +541,9 @@
     "daily_observations": []
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-075; pendiente IH.",
-    "summary": "PP y Vox tienen prácticamente encarrilado el acuerdo para las Mesas del Congreso y del Senado antes de su constitución el 23 de diciembre. Sus 186 diputados permiten asegurar la mayoría de la Mesa del Congreso, pero las fuentes consultadas mantienen abiertos el programa, la fórmula y la composición del Gobierno. Vox anuncia que no revelará detalles hasta la sesión constitutiva.",
-    "validation": "Interpretación y codificación D-075 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-076; pendiente IH.",
+    "summary": "PP y Vox han coordinado sus críticas a las 2.200 páginas recibidas del Gobierno: el PP sostiene que el 98,9 % de las páginas ya estaba en Internet, que 23 de 28 documentos eran públicos y que 20 coincidían con archivos descargables. El Ejecutivo responde que remitió exactamente lo solicitado. La reunión sectorial del martes se mantiene, mientras el acuerdo sobre las Mesas debe concretarse antes del miércoles y el programa y la composición del Gobierno siguen sin texto público.",
+    "validation": "Interpretación y codificación D-076 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -557,10 +564,10 @@
     "pending_record_scope": "Celeste Tel nacional y Senado; excluidos de la serie hasta completar ficha",
     "new_government_preference_publications": 0,
     "existing_study_document_extensions": 0,
-    "last_review": "2026-12-18",
+    "last_review": "2026-12-21",
     "new_national_polls": 0
   },
-  "human_validation": "Interpretación y codificación D-075 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-076 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
