@@ -1,26 +1,25 @@
 {
-  "version": "v0.93-D076",
-  "updated": "2026-12-21",
+  "version": "v0.94-D077",
+  "updated": "2026-12-22",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 21 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 22 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-076",
+  "current_entry": "D-077",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-076 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-077 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "No consta al corte un acuerdo firmado y público sobre las Mesas ni la identidad definitiva de todos sus miembros.",
-  "watch_variable": "Relación PP‑Vox; compatibilidad programática; procedimiento de traspaso",
-  "social_axis": "Traspaso institucional y negociación PP-Vox bajo seguimiento documental.",
+  "main_uncertainty": "No consta al corte un texto público completo del acuerdo programático o de Gobierno entre PP y Vox.",
+  "watch_variable": "Relación PP‑Vox; compatibilidad programática; procedimiento parlamentario",
+  "social_axis": "Constitución de las Cortes, traspaso institucional y negociación de Gobierno bajo seguimiento documental.",
   "current_bullets": [
-    "PP y Vox coordinan su crítica a la documentación del traspaso: el PP cifra en 98,9 % las páginas ya públicas, 23 de 28 documentos públicos y 20 archivos idénticos a los descargables.",
-    "El Gobierno sostiene que entregó exactamente la información solicitada y atribuye el carácter público de parte de los papeles a las peticiones recibidas.",
-    "La reunión sectorial del martes sobre economía y política exterior se mantiene, con equipos técnicos identificados.",
-    "El acuerdo sobre las Mesas debe concretarse antes de la constitución de las Cortes del miércoles; programa, fórmula y composición del Gobierno siguen sin texto público acreditado.",
-    "El PSOE reúne hoy a su gestora y a sus barones para organizar las direcciones y portavocías parlamentarias.",
-    "No se incorpora ninguna encuesta nacional primaria nueva: los agregados diarios revisados no constituyen una nueva encuesta."
+    "PP y Vox cierran un acuerdo institucional para las Mesas: el PP asumirá las presidencias del Congreso y del Senado y Vox tendrá puestos en ambos órganos.",
+    "El acuerdo sobre las Cámaras no acredita un pacto programático completo, una fórmula definitiva de Gobierno, el reparto de ministerios ni una fecha oficial de investidura.",
+    "El PSOE mantiene a Patxi López como portavoz en el Congreso y a Juan Espadas en el Senado; Francina Armengol dará la réplica a Feijóo en la investidura.",
+    "La agenda oficial fija reuniones del traspaso a las 17:00 y 18:30 del día 22; al corte eran actos futuros y no se registra ningún resultado.",
+    "No se incorpora ninguna encuesta nacional primaria nueva: los promedios y modelos secundarios revisados no constituyen una nueva encuesta con ficha primaria completa."
   ],
   "path": [
     {
@@ -425,6 +424,13 @@
       "title": "PP y Vox endurecen el traspaso mientras el pacto de Gobierno sigue sin texto público",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-077",
+      "date": "2026-12-22",
+      "title": "PP y Vox acuerdan el control de las Cortes mientras el pacto de Gobierno sigue abierto",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -472,7 +478,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-076; pendiente IH.",
+    "mode": "Jornada ordinaria D-077; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -480,20 +486,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.93-D076",
-    "cutoff": "2026-12-21",
-    "last_numeric_date": "2026-12-21",
+    "version": "v0.94-D077",
+    "cutoff": "2026-12-22",
+    "last_numeric_date": "2026-12-22",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-075 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-077 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-20",
-      "blocks": "2026-12-20",
-      "variables": "2026-12-20",
-      "territorial": "2026-12-20",
-      "signals": "2026-12-20"
+      "scenarios": "2026-12-22",
+      "blocks": "2026-12-22",
+      "variables": "2026-12-22",
+      "territorial": "2026-12-22",
+      "signals": "2026-12-22"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -541,9 +547,9 @@
     "daily_observations": []
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-076; pendiente IH.",
-    "summary": "PP y Vox han coordinado sus críticas a las 2.200 páginas recibidas del Gobierno: el PP sostiene que el 98,9 % de las páginas ya estaba en Internet, que 23 de 28 documentos eran públicos y que 20 coincidían con archivos descargables. El Ejecutivo responde que remitió exactamente lo solicitado. La reunión sectorial del martes se mantiene, mientras el acuerdo sobre las Mesas debe concretarse antes del miércoles y el programa y la composición del Gobierno siguen sin texto público.",
-    "validation": "Interpretación y codificación D-076 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-077; pendiente IH.",
+    "summary": "PP y Vox han acordado que el PP presida el Congreso y el Senado y que Vox obtenga puestos en ambas Mesas. El acuerdo institucional llega antes de la constitución de las Cortes del 23 de diciembre, pero no acredita todavía un texto programático común, la fórmula del Ejecutivo ni su composición. El PSOE mantiene a Patxi López y Juan Espadas como portavoces parlamentarios. La agenda oficial sitúa hoy dos reuniones técnicas del traspaso, posteriores al corte.",
+    "validation": "Interpretación y codificación D-077 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -567,61 +573,48 @@
     "last_review": "2026-12-21",
     "new_national_polls": 0
   },
-  "human_validation": "Interpretación y codificación D-076 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-077 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D075-F01",
-      "tipo": "confirmatoria",
-      "tema": "La Mesa de Edad del Congreso queda determinada por la composición electa",
-      "alcance": "El primer Pleno será presidido por Alberto Asarta, diputado de Vox y miembro de mayor edad, con Elisa Gómez-Caminero, de Vox, y María Álvarez Collada, del PSOE, como secretarias más jóvenes.",
+      "id": "D077-S01",
+      "tipo": "Confirmatoria",
+      "tema": "Acuerdo institucional PP-Vox",
+      "alcance": "PP y Vox cierran un acuerdo institucional para las Mesas: el PP asumirá las presidencias del Congreso y del Senado y Vox tendrá puestos en ambos órganos.",
       "fuentes": [
-        "ep_mesa_edad_19t"
+        "elpais_mesas_21"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D075-F02",
-      "tipo": "confirmatoria",
-      "tema": "PP y Vox tienen encarrilado el acuerdo para las Mesas",
-      "alcance": "Fuentes conocedoras de la negociación sitúan cerca el reparto de los órganos de gobierno del Congreso y el Senado. Los 186 diputados de PP y Vox bastan para asegurar la mayoría de la Mesa del Congreso.",
+      "id": "D077-S02",
+      "tipo": "Vigilancia",
+      "tema": "Gobernabilidad ejecutiva",
+      "alcance": "El acuerdo sobre las Cámaras no acredita un pacto programático completo, una fórmula definitiva de Gobierno, el reparto de ministerios ni una fecha oficial de investidura.",
       "fuentes": [
-        "elpais_mesas_20m",
-        "vozpopuli_mesas_19t"
+        "elpais_mesas_21"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D075-F03",
-      "tipo": "vigilancia",
-      "tema": "El pacto parlamentario no resuelve todavía el Gobierno",
-      "alcance": "El programa, la fórmula de apoyo o coalición y la composición del futuro Consejo de Ministros siguen abiertos. El acuerdo sobre las Mesas es un primer reparto institucional, no un pacto ejecutivo completo.",
+      "id": "D077-S03",
+      "tipo": "Confirmatoria",
+      "tema": "Portavocías socialistas",
+      "alcance": "El PSOE mantiene a Patxi López como portavoz en el Congreso y a Juan Espadas en el Senado; Francina Armengol dará la réplica a Feijóo en la investidura.",
       "fuentes": [
-        "elpais_mesas_20m",
-        "larazon_silencio_20m"
+        "ep_psoe_portavoces_21"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D075-F04",
-      "tipo": "vigilancia",
-      "tema": "Vox mantiene el silencio hasta la constitución de las Cortes",
-      "alcance": "Fuentes de Vox afirman que no revelarán el sentido de la negociación hasta el 23 de diciembre y que los detalles se observarán en la composición y las votaciones de las Mesas.",
+      "id": "D077-S04",
+      "tipo": "Vigilancia",
+      "tema": "Agenda del traspaso",
+      "alcance": "La agenda oficial fija reuniones del traspaso a las 17:00 y 18:30 del día 22; al corte eran actos futuros y no se registra ningún resultado.",
       "fuentes": [
-        "larazon_silencio_20m"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D075-F05",
-      "tipo": "vigilancia",
-      "tema": "La izquierda coordina su respuesta parlamentaria",
-      "alcance": "PSOE y fuerzas situadas a su izquierda negocian la aritmética de la Mesa para preservar representación y responder a la mayoría absoluta de PP y Vox; no consta un reparto definitivo al corte.",
-      "fuentes": [
-        "ser_izquierdas_19m",
-        "elpais_mesas_20m"
+        "moncloa_agenda_22"
       ],
       "validacion": "pendiente_IH"
     }
