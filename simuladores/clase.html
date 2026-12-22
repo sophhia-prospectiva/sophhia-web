@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La clase de mañana · SOPHHIA</title>
+<style>
+@font-face{font-family:CG;src:url(../a/serif.ttf)}@font-face{font-family:DM;src:url(../a/sans.ttf)}@font-face{font-family:DM;src:url(../a/bold.ttf);font-weight:bold}
+*{box-sizing:border-box}
+body{margin:0;color:#09353b;background:#faf8f1;font:1rem/1.48 DM,Arial,sans-serif}
+header{background:#062f35;color:#fffdf6;padding:clamp(24px,4vw,47px) 0}
+main,header div{width:min(90%,1080px);margin:auto}
+small{display:block;color:#ffcf88;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:bold}
+h1,h2,p{margin:0}
+h1,h2{font:400 clamp(2.4rem,5vw,4.2rem)/1.03 CG,Georgia,serif;margin:15px 0}
+header p{max-width:760px;font-size:1.07rem}
+h2{font-size:clamp(1.95rem,3vw,2.4rem);margin:0 0 20px}
+main{padding:32px 0;display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px);align-items:start}
+label{display:flex;align-items:flex-start;gap:9px;cursor:pointer;margin:12px 0}
+input{width:20px;height:20px;accent-color:#08665f;margin:2px 0 0;flex-shrink:0}
+select,button{font:inherit;border:1px solid #87a19b;background:white;color:inherit;padding:10px 12px;border-radius:6px;cursor:pointer}
+select{display:block;width:100%;margin-bottom:20px;appearance:none;padding-right:35px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 7l6 6 6-6' fill='none' stroke='%2309353b' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center/18px}
+strong{font-weight:bold}
+section{padding:clamp(19px,3vw,33px);border:1px solid #cedad1;border-radius:12px;background:white}
+article{border-top:1px solid #d5dad4;padding:15px 0}
+article b{color:#8e411e}article b.ok{color:#006452}
+#why{background:#e8f2ec;padding:16px;border-radius:5px}
+footer{padding:16px 0;border-top:1px solid #ccd4c8;grid-column:1/-1;font-size:.92rem}
+button{margin:10px 5px 0 0;background:#07383b;color:white}button+button{background:none;color:#07383b}
+:focus-visible{outline:3px solid #bd6b14;outline-offset:3px}
+@media(max-width:750px){main{grid-template-columns:1fr;padding-top:22px}header p{font-size:1rem}}
+@media print{button{display:none}header,small{color:#09353b}section{break-inside:avoid}}
+</style></head>
+<body>
+<header><div><small>SOPHHIA · Una decisión a prueba</small>
+<h1>La clase de mañana se decide hoy</h1>
+<p>Son las 18.00 y tienes que avisar al alumnado. Mañana a las 9.00 se dará clase, pero habrá una incidencia. O se cerrará el aula o fallará la conexión a internet. ¿Qué anuncias?</p></div></header>
+<main>
+<form>
+<h2>Hoy, a las 18.00</h2>
+<label for="plan"><strong>Elige tu respuesta</strong></label>
+<select autocomplete="off" id="plan"><option value="room">Clase presencial</option><option value="online">Clase a distancia</option><option value="info">Elegir según el diagnóstico</option><option value="task">Actividad sin aula ni internet</option></select>
+<strong>¿Qué puedes preparar antes del aviso?</strong>
+<label><input autocomplete="off" id="early" type="checkbox">Conozco el fallo a tiempo y puedo activar cualquiera de las dos modalidades.</label>
+<label><input autocomplete="off" id="ready" type="checkbox">He distribuido una actividad que todo el alumnado puede realizar sin aula ni conexión y que cumple el objetivo docente.</label>
+<button type="button" data-reiniciar>Restablecer</button><button type="button" onclick="window.print()">Imprimir</button>
+</form>
+<section aria-live="polite" aria-atomic="true">
+<h2>Mañana, a las 9.00</h2>
+<article><strong>Si se cierra el aula</strong><p id="a"></p></article>
+<article><strong>Si falla la conexión</strong><p id="b"></p></article>
+<p id="why"></p>
+</section>
+<footer>Ejercicio hipotético de <em>El momento de decidir</em>, páginas 6 y 7. El aviso es definitivo. Si no adelantas el diagnóstico, llegará mañana a las 8.00. Solo se contempla uno de los dos fallos en cada escenario.</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+function run(){
+ const p=el('plan').value,early=el('early').checked,ready=el('ready').checked;
+ function test(id,closed){
+  let mode=p;
+  if(mode==='info'&&early)mode=closed?'online':'room';
+  const [ok,reason]={
+    room:[!closed,closed?'El aula está cerrada.':'La clase puede hacerse en el aula.'],
+    online:[closed,closed?'La conexión permite dar la clase a distancia.':'La clase a distancia necesita conexión.'],
+    info:[false,'A las 18.00 aún se desconoce el fallo.'],
+    task:[ready,ready?'Se puede realizar la actividad ya distribuida.':'Falta garantizar que la actividad esté preparada y sea accesible.']
+  }[mode];
+  const mark=document.createElement('b');
+  mark.className=ok?'ok':'';
+  mark.textContent=ok?'Viable. ':'Sin cubrir. ';
+  el(id).replaceChildren(mark,reason);
+  return ok;
+ }
+ const a=test('a',true),b=test('b',false);
+ el('why').textContent=a&&b?(p==='info'?'Cubres los dos escenarios. Al conocer el fallo antes del aviso, puedes elegir una modalidad distinta para cada caso.':'Cubres los dos escenarios con una misma actividad, aunque el diagnóstico llegue tarde.'):(early?'Prueba «Elegir según el diagnóstico». Ya tienes la información a tiempo para adaptar la respuesta.':ready?'Prueba «Actividad sin aula ni internet». Ya dispones de una respuesta común para los dos casos.':'¿Qué cambiaría si conocieras el fallo antes de las 18.00? Prueba a adelantar el diagnóstico y elige según el resultado. También puedes preparar una actividad común y anunciarla.');
+}
+document.querySelector('form').oninput=run;
+document.querySelector('form').onreset=()=>setTimeout(run,0);
+run();
+</script>
+<script src="modelo.js" data-case="clase"></script>
+<script src="informe.js?v=6"></script>
+<script src="cuaderno.js?v=6"></script>
+<script async src="vendor/pdf.js"></script></body></html>
