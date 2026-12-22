@@ -1,0 +1,67 @@
+:host{color:#102537;font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:normal}
+*{box-sizing:border-box}
+button,input,select{font:inherit;color:inherit;min-height:42px;border:1px solid #bdc9c7;background:#fff;border-radius:7px;padding:8px 13px}
+button{cursor:pointer;font-weight:600;line-height:1.2}
+button:hover{background:#e5efea;border-color:#42736d}
+button.main{background:#006354;color:white;border-color:#006354}
+button.main:hover{background:#004139}
+:focus-visible{outline:3px solid #c08032;outline-offset:2px}
+.tools,.actions,.top,.toggle{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tools{max-width:1510px;margin:auto;padding:9px 3%;font-size:14px}
+.tools button{min-height:40px;padding:7px 11px}
+#more{display:none}
+#state,.link{border:none;background:none;text-decoration:underline;text-underline-offset:4px;font-weight:500;color:#086151}
+#state{margin-left:auto;font-size:13px}
+#state:before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin:0 7px 1px 0}
+#state.warn,.danger,#error{color:#923d1a}
+#state:hover,.link:hover{background:#e5ece6}
+dialog{border:none;border-radius:13px;background:#fffdf9;color:inherit;width:min(550px,96%);max-width:96vw;max-height:92vh;max-height:92dvh;overscroll-behavior:contain;padding:clamp(16px,3vw,30px);box-shadow:0 12px 70px #0003}
+dialog.wide{width:min(920px,96%)}
+dialog::backdrop{background:#051325b8}
+.top{justify-content:space-between;align-items:flex-start;margin-bottom:20px;flex-wrap:nowrap}
+small{font-size:12px;letter-spacing:.1em;color:#006354;text-transform:uppercase;font-weight:bold}
+h2{font:normal clamp(1.6rem,3vw,2.1rem)/1.1 Georgia,serif;margin:6px 0 0;letter-spacing:-.03em}
+#close{background:none;font-size:25px;border:0;padding:0 8px;min-width:40px}
+p{margin:12px 0;overflow-wrap:anywhere}
+label{display:block;font-weight:600}
+input,select{display:block;width:100%;margin-top:6px;font-size:16px;font-weight:400}
+select{appearance:none;padding-right:32px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 7l6 6 6-6' fill='none' stroke='%2309353b' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center/18px}
+.toggle input{width:20px;min-height:20px;margin:0;accent-color:#006354}
+.toggle span{flex:1}
+.actions{margin:18px 0 8px}
+.hint{font-size:14px;color:#49615d}
+.saved{border-top:1px solid #d5dad4;padding:15px 0 8px;overflow-wrap:anywhere}
+.saved .actions{margin-top:10px}
+[hidden],#error:empty{display:none}
+.selectors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:14px;margin-top:18px;overflow-wrap:anywhere}
+th,td{text-align:left;vertical-align:top;padding:10px;border-bottom:1px solid #d1dcd8;white-space:pre-wrap}
+thead{background:#102537;color:white;position:sticky;top:0}
+thead th{white-space:normal}
+.group{background:#e0ede7;color:#075547}
+.changed{background:#fff0d5}
+@media(max-width:1110px){
+ .tools{padding:7px 2%;gap:5px;font-size:13px}
+ .tools button{padding-inline:7px}
+}
+@media(max-width:940px){
+ .tools{padding:6px 10px;justify-content:center}
+ #more{display:inline-block;order:1}
+ #keep{order:0}
+ #state{order:2;margin:0}
+ .tools:not(.open) button:is(#compare,#pdf,#reset,#recover){display:none}
+ .tools.open button:is(#compare,#pdf,#reset,#recover){order:3}
+}
+@media(max-width:580px){
+ .tools button{flex:1 1 43%;padding:5px 3px;min-height:38px}
+ #state{flex-basis:100%;min-height:22px;padding:2px}
+ .selectors{grid-template-columns:1fr}
+ td,th{padding:7px 5px;font-size:13px}
+ .actions button{flex:1 1 auto}
+}
+@media(max-height:500px){:host{position:relative!important}.tools.open{max-height:75vh;overflow:auto}}
+ .explorer{display:flex;align-items:baseline;gap:14px;padding:8px 3%;background:#fff1d6;color:#493713;font-size:14px;line-height:1.4;border-bottom:1px solid #e6d3ad}
+.explorer strong{font-weight:700;color:#70400e;white-space:nowrap}
+@media(max-width:850px){.explorer{display:block;font-size:13px;padding:6px 12px}.explorer strong{margin-right:6px}}
+@media(max-width:510px){.explorer strong{display:block}}
+@media print{:host{display:block!important;position:static!important}.tools,dialog{display:none!important}.explorer{background:white;color:black;border:1px solid #ccc;padding:8px;display:block}.explorer strong{margin-right:8px}}
