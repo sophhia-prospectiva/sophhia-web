@@ -9,83 +9,94 @@
     "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
   ],
   "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
-  "codigo": "D-077",
-  "fecha": "2026-12-22",
-  "fecha_legible": "22 de diciembre de 2026",
+  "codigo": "D-078",
+  "fecha": "2026-12-23",
+  "fecha_legible": "23 de diciembre de 2026",
   "hora_corte": "09:30",
   "timezone": "Europe/Madrid",
-  "titulo": "PP y Vox acuerdan el control de las Cortes mientras el pacto de Gobierno sigue abierto",
+  "titulo": "Álvarez de Toledo y Rollán llegan a la constitución de las Cortes con mayorías pactadas, pero sin acuerdo de Gobierno",
   "recalibracion": false,
   "micmac_modificada": false,
-  "validacion": "Interpretación y codificación D-077 pendientes de validación humana",
+  "validacion": "Interpretación y codificación D-078 pendientes de validación humana",
   "decision_id": null,
   "estado_publicacion": "publicada_pendiente_verificacion",
-  "resumen": "PP y Vox han acordado que el PP presida el Congreso y el Senado y que Vox obtenga puestos en ambas Mesas. El acuerdo institucional llega antes de la constitución de las Cortes del 23 de diciembre, pero no acredita todavía un texto programático común, la fórmula del Ejecutivo ni su composición. El PSOE mantiene a Patxi López y Juan Espadas como portavoces parlamentarios. La agenda oficial sitúa hoy dos reuniones técnicas del traspaso, posteriores al corte.",
-  "resumen_ciudadana": "PP y Vox han acordado cómo repartirse la dirección de las dos Cámaras: el PP tendrá las presidencias y Vox contará con puestos en las Mesas. Este acuerdo no significa que el programa y la composición del futuro Gobierno estén cerrados. El PSOE mantiene a Patxi López en el Congreso y a Juan Espadas en el Senado. Las reuniones técnicas previstas para esta tarde aún no se habían celebrado al corte de las 09:30.",
-  "senal_principal": "PP y Vox acuerdan el control de las Cortes mientras el pacto de Gobierno sigue abierto",
-  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=1.",
-  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=1; Compatibilidad programática-territorial=2; Agendas territoriales complementarias=null (ausencia revisada).",
-  "decision": "D-077 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
-  "url": "diario/2026-12-22.html",
+  "resumen": "El PP ha propuesto a Cayetana Álvarez de Toledo para presidir el Congreso y a Pedro Rollán para continuar al frente del Senado. Los acuerdos de los dos bloques anticipan cinco puestos de PP y Vox frente a tres del PSOE y uno de ERC en el Congreso; en el Senado, cuatro de PP y Vox, dos del PSOE y uno del Frente Amplio. Las sesiones comienzan a las 10:00, después del corte, por lo que D-078 registra candidaturas y pactos previos, no resultados electorales. La negociación del Gobierno continúa sin texto programático completo.",
+  "resumen_ciudadana": "Las dos Cámaras se constituyen hoy a las 10:00. Antes del corte, el PP había anunciado a Cayetana Álvarez de Toledo para el Congreso y a Pedro Rollán para el Senado, y los partidos habían pactado cómo distribuir sus apoyos. Como las votaciones son posteriores a las 09:30, esta edición no presenta a nadie como elegido. El programa y la composición del futuro Gobierno tampoco estaban cerrados.",
+  "senal_principal": "Álvarez de Toledo y Rollán llegan a la constitución de las Cortes con mayorías pactadas, pero sin acuerdo de Gobierno",
+  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=2; Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=1.",
+  "variable_territorial": "Agenda nacionalista catalana=2; Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=2; Compatibilidad programática-territorial=2; Agendas territoriales complementarias=1.",
+  "decision": "D-078 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-12-23.html",
   "fuentes_temporales": [
     {
-      "id": "elpais_mesas_21",
-      "medio": "El País",
-      "titulo": "El PP asumirá las presidencias del Congreso y el Senado y Vox tendrá puestos en las Mesas",
-      "url": "https://elpais.com/espana/2026-12-21/el-pp-asumira-las-presidencias-del-congreso-y-el-senado-y-vox-tendra-puestos-en-las-mesas.html",
-      "fecha_publicacion": "2026-12-21T16:13:00+01:00",
-      "evidencia_temporal": "Publicada el 21/12 a las 16:13 CET, después del corte D-076 y antes del corte D-077.",
-      "reserva_temporal": "Acredita el acuerdo institucional comunicado por Vox; no prueba un acuerdo programático o ejecutivo completo.",
-      "fecha_consulta_real": "2026-12-22",
-      "admitida_como_hecho_al_corte": true
-    },
-    {
-      "id": "ep_psoe_portavoces_21",
-      "medio": "Europa Press",
-      "titulo": "El PSOE opta por Patxi López y Juan Espadas para continuar como portavoces en Congreso y Senado",
-      "url": "https://www.europapress.es/nacional/noticia-psoe-opta-patxi-lopez-juan-espadas-continuar-portavoces-congreso-senado-20261221204212.html",
-      "fecha_publicacion": "2026-12-21T20:42:00+01:00",
-      "evidencia_temporal": "Publicada el 21/12 a las 20:42 CET, después del corte D-076 y antes del corte D-077.",
-      "reserva_temporal": "Acredita la decisión orgánica comunicada; no permite inferir toda la estrategia parlamentaria del PSOE.",
-      "fecha_consulta_real": "2026-12-22",
-      "admitida_como_hecho_al_corte": true
-    },
-    {
-      "id": "moncloa_agenda_22",
-      "medio": "La Moncloa",
-      "titulo": "Agenda del Gobierno en funciones del 22 de diciembre de 2026",
-      "url": "https://www.lamoncloa.gob.es/gobierno/agenda/Paginas/agenda.aspx?d=20261222",
+      "id": "efe_candidaturas_22",
+      "medio": "EFE",
+      "titulo": "Feijóo propone a Álvarez de Toledo y a Pedro Rollán para presidir el Congreso y el Senado",
+      "url": "https://efe.com/espana/2026-12-22/cayetana-alvarez-toledo-rollan-presidentes-congreso-senado-automatico-10/",
       "fecha_publicacion": "2026-12-22T00:00:00+01:00",
-      "evidencia_temporal": "Agenda oficial disponible antes del corte; fija reuniones del traspaso a las 17:00 y 18:30.",
-      "reserva_temporal": "Los horarios acreditan actos previstos, no su celebración ni sus resultados; ambos quedan fuera del corte.",
-      "fecha_consulta_real": "2026-12-22",
+      "evidencia_temporal": "Publicada el 22/12 y disponible antes del corte D-078.",
+      "reserva_temporal": "Acredita las propuestas del PP; no acredita la elección, que se celebra después del corte.",
+      "fecha_consulta_real": "2026-12-23",
       "admitida_como_hecho_al_corte": true
     },
     {
-      "id": "vox_mesa_edad_21",
-      "medio": "Vox",
-      "titulo": "Asarta presidirá la sesión constitutiva del Congreso y pronunciará el discurso de apertura",
-      "url": "https://www.voxespana.es/castellon/asarta-vox-presidira-la-sesion-constitutiva-del-congreso-y-pronunciara-el-discurso-de-apertura-20261221?provincia=castellon",
-      "fecha_publicacion": "2026-12-21T00:00:00+01:00",
-      "evidencia_temporal": "Comunicado del 21/12 disponible antes del corte D-077.",
-      "reserva_temporal": "Describe la Mesa de Edad por criterio reglamentario; no identifica a la futura Presidencia electa de la Cámara.",
-      "fecha_consulta_real": "2026-12-22",
+      "id": "huff_reparto_23",
+      "medio": "HuffPost / seguimiento en directo",
+      "titulo": "Constitución de las Cortes: reparto previsto de las Mesas",
+      "url": "https://www.huffingtonpost.es/politica/ultima-hora-congreso-senado-constitucion-cortes-directo-f202612-d.html",
+      "fecha_publicacion": "2026-12-23T09:11:00+01:00",
+      "evidencia_temporal": "Actualización fechada a las 09:11 CET, dentro del corte D-078.",
+      "reserva_temporal": "Documenta acuerdos de apoyo previos; no sustituye el resultado oficial de las votaciones posteriores a las 10:00.",
+      "fecha_consulta_real": "2026-12-23",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "ep_hito_22",
+      "medio": "Europa Press",
+      "titulo": "Feijóo dice que la negociación con Vox avanza tras el acuerdo en Congreso y Senado",
+      "url": "https://www.europapress.es/nacional/noticia-feijoo-dice-negociacion-vox-avanza-acuerdo-congreso-senado-primer-hito-hemos-cumplido-20261222164217.html",
+      "fecha_publicacion": "2026-12-22T16:42:00+01:00",
+      "evidencia_temporal": "Publicada el 22/12 a las 16:42 CET, después del corte D-077 y antes del corte D-078.",
+      "reserva_temporal": "Recoge declaraciones y apoyo anunciado; no prueba un programa completo ni una composición cerrada del Gobierno.",
+      "fecha_consulta_real": "2026-12-23",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "boe_constitucion_23",
+      "medio": "BOE",
+      "titulo": "Real Decreto 806/2026: sesiones constitutivas el 23 de diciembre a las 10:00",
+      "url": "https://boe.es/buscar/doc.php?id=BOE-A-2026-20742",
+      "fecha_publicacion": "2026-10-06T00:00:00+02:00",
+      "evidencia_temporal": "Fuente oficial vigente antes del corte; fija la reunión de las Cámaras a las 10:00.",
+      "reserva_temporal": "El horario oficial acredita el acto futuro; no permite atribuir resultados antes de su celebración.",
+      "fecha_consulta_real": "2026-12-23",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "moncloa_agenda_23",
+      "medio": "La Moncloa",
+      "titulo": "Agenda del Gobierno en funciones del 23 de diciembre de 2026",
+      "url": "https://www.lamoncloa.gob.es/gobierno/agenda/paginas/agenda.aspx",
+      "fecha_publicacion": "2026-12-23T00:00:00+01:00",
+      "evidencia_temporal": "Agenda oficial disponible antes del corte.",
+      "reserva_temporal": "Acredita la asistencia prevista a la sesión constitutiva, no el resultado de las votaciones.",
+      "fecha_consulta_real": "2026-12-23",
       "admitida_como_hecho_al_corte": true
     }
   ],
-  "sync_version": "2026-12-22-D077",
+  "sync_version": "2026-12-23-D078",
   "ventana_novedades": {
-    "desde_exclusivo": "2026-12-21T09:30:00+01:00",
-    "hasta_inclusivo": "2026-12-22T09:30:00+01:00",
+    "desde_exclusivo": "2026-12-22T09:30:00+01:00",
+    "hasta_inclusivo": "2026-12-23T09:30:00+01:00",
     "timezone": "Europe/Madrid"
   },
   "anterior": {
-    "codigo": "D-076",
-    "fecha": "2026-12-21",
-    "fecha_legible": "21 de diciembre de 2026",
-    "titulo": "PP y Vox endurecen el traspaso mientras el pacto de Gobierno sigue sin texto público",
-    "url": "diario/2026-12-21.html",
-    "estado": "Interpretación y codificación D-076 pendientes de validación humana"
+    "codigo": "D-077",
+    "fecha": "2026-12-22",
+    "fecha_legible": "22 de diciembre de 2026",
+    "titulo": "PP y Vox acuerdan el control de las Cortes mientras el pacto de Gobierno sigue abierto",
+    "url": "diario/2026-12-22.html",
+    "estado": "Interpretación y codificación D-077 pendientes de validación humana"
   },
   "demoscopia": {
     "estudios_de_voto_incorporados_hoy": 0,
@@ -95,7 +106,7 @@
     "nuevas_publicaciones_preferencias_gobierno": 0,
     "ampliaciones_documentales_estudios_existentes": 0,
     "ultima_incorporacion_cuantitativa_voto": "2026-11-23",
-    "resultado_busqueda": "No se incorpora ninguna estimación primaria nueva de voto. Los promedios diarios y el modelo secundario revisado no constituyen una encuesta primaria nueva con ficha completa.",
+    "resultado_busqueda": "No se incorpora ninguna estimación primaria nueva de voto. Los promedios y modelos secundarios revisados no constituyen una encuesta primaria nueva con ficha completa.",
     "agregacion": "Sin agregación nueva; se conserva el histórico con sus fechas, autores y reservas.",
     "limite": "Las estimaciones vigentes pertenecen a sus institutos. NC Report, Data10, Celeste Tel, CIS y el estudio del Senado mantienen reservas específicas.",
     "documentos_excluidos_del_corte": [],
@@ -103,10 +114,10 @@
       "Sondeos internos citados sin ficha técnica pública completa"
     ],
     "modelos_secundarios_revisados": [
-      "Pulso electoral · promedio 21/12, sin encuesta primaria nueva",
+      "Pulso electoral · sin encuesta primaria nueva",
       "Polling Forecast · EM-Analytics, publicación secundaria sin ficha primaria completa accesible"
     ],
-    "fecha_revision": "2026-12-22",
+    "fecha_revision": "2026-12-23",
     "hora_revision": "09:30 CET",
     "nuevas_encuestas_nacionales_admitidas": 0,
     "exclusiones": [
@@ -117,65 +128,66 @@
   "codificacion": {
     "metodo": "REG-SERIES-29N-001",
     "version_regla": "1.0",
-    "estado": "codificacion_D077_pendiente_IH",
-    "ultima_fecha_codificada": "2026-12-22",
+    "estado": "codificacion_D078_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-23",
     "nota": "Valores calculados desde cuatro unidades documentales admitidas. Null por ausencia revisada. Sin recalibración."
   },
-  "corte_iso": "2026-12-22T09:30:00+01:00",
+  "corte_iso": "2026-12-23T09:30:00+01:00",
   "zona_corte": "CET",
   "cambios": [
-    "PP y Vox cierran un acuerdo institucional para las Mesas: el PP asumirá las presidencias del Congreso y del Senado y Vox tendrá puestos en ambos órganos.",
-    "El acuerdo sobre las Cámaras no acredita un pacto programático completo, una fórmula definitiva de Gobierno, el reparto de ministerios ni una fecha oficial de investidura.",
-    "El PSOE mantiene a Patxi López como portavoz en el Congreso y a Juan Espadas en el Senado; Francina Armengol dará la réplica a Feijóo en la investidura.",
-    "La agenda oficial fija reuniones del traspaso a las 17:00 y 18:30 del día 22; al corte eran actos futuros y no se registra ningún resultado.",
+    "El PP propone a Cayetana Álvarez de Toledo para la Presidencia del Congreso y a Pedro Rollán para continuar al frente del Senado.",
+    "Los pactos previos distribuyen la Mesa del Congreso en cinco puestos para PP-Vox, tres para el PSOE y uno para ERC; en el Senado, cuatro para PP-Vox, dos para el PSOE y uno para el Frente Amplio.",
+    "Las sesiones constitutivas empiezan a las 10:00 del día 23, después del corte: las candidaturas y apoyos están documentados, pero no se anticipan resultados de las votaciones.",
+    "Feijóo describe el acuerdo parlamentario como un primer hito y afirma que la negociación con Vox avanza; no consta al corte un texto programático completo ni el reparto del Ejecutivo.",
     "No se incorpora ninguna encuesta nacional primaria nueva: los promedios y modelos secundarios revisados no constituyen una nueva encuesta con ficha primaria completa."
   ],
   "senales": [
     {
-      "id": "D077-S01",
+      "id": "D078-S01",
       "tipo": "Confirmatoria",
-      "tema": "Acuerdo institucional PP-Vox",
-      "alcance": "PP y Vox cierran un acuerdo institucional para las Mesas: el PP asumirá las presidencias del Congreso y del Senado y Vox tendrá puestos en ambos órganos.",
+      "tema": "Candidaturas a las Presidencias",
+      "alcance": "El PP propone a Cayetana Álvarez de Toledo para la Presidencia del Congreso y a Pedro Rollán para continuar al frente del Senado.",
       "fuentes": [
-        "elpais_mesas_21"
+        "efe_candidaturas_22"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D077-S02",
+      "id": "D078-S02",
+      "tipo": "Confirmatoria",
+      "tema": "Reparto previsto de las Mesas",
+      "alcance": "Los pactos previos distribuyen la Mesa del Congreso en cinco puestos para PP-Vox, tres para el PSOE y uno para ERC; en el Senado, cuatro para PP-Vox, dos para el PSOE y uno para el Frente Amplio.",
+      "fuentes": [
+        "huff_reparto_23"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D078-S03",
+      "tipo": "Vigilancia",
+      "tema": "Votaciones posteriores al corte",
+      "alcance": "Las sesiones constitutivas empiezan a las 10:00 del día 23, después del corte: las candidaturas y apoyos están documentados, pero no se anticipan resultados de las votaciones.",
+      "fuentes": [
+        "boe_constitucion_23",
+        "moncloa_agenda_23"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D078-S04",
       "tipo": "Vigilancia",
       "tema": "Gobernabilidad ejecutiva",
-      "alcance": "El acuerdo sobre las Cámaras no acredita un pacto programático completo, una fórmula definitiva de Gobierno, el reparto de ministerios ni una fecha oficial de investidura.",
+      "alcance": "Feijóo describe el acuerdo parlamentario como un primer hito y afirma que la negociación con Vox avanza; no consta al corte un texto programático completo ni el reparto del Ejecutivo.",
       "fuentes": [
-        "elpais_mesas_21"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D077-S03",
-      "tipo": "Confirmatoria",
-      "tema": "Portavocías socialistas",
-      "alcance": "El PSOE mantiene a Patxi López como portavoz en el Congreso y a Juan Espadas en el Senado; Francina Armengol dará la réplica a Feijóo en la investidura.",
-      "fuentes": [
-        "ep_psoe_portavoces_21"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D077-S04",
-      "tipo": "Vigilancia",
-      "tema": "Agenda del traspaso",
-      "alcance": "La agenda oficial fija reuniones del traspaso a las 17:00 y 18:30 del día 22; al corte eran actos futuros y no se registra ningún resultado.",
-      "fuentes": [
-        "moncloa_agenda_22"
+        "ep_hito_22"
       ],
       "validacion": "pendiente_IH"
     }
   ],
   "escenarios_lectura_documental": {
-    "id": "D-077-CTX",
+    "id": "D-078-CTX",
     "type": "context",
-    "origin": "D-076",
+    "origin": "D-077",
     "text": "Se mantiene expresamente la lectura documental heredada: G1/G2/G4/G5 = 2/2/3/1. Son etiquetas de seguimiento, no probabilidades. El acuerdo sobre las Mesas confirma cooperación institucional, pero no justifica recalibrar A-000, MICMAC, parámetros o DEC-IH.",
     "scenario_levels": {
       "G1 · PP‑Vox coalición": 2,
@@ -184,16 +196,16 @@
       "G5 · Bloqueo/repetición": 1
     }
   },
-  "dimension_territorial": "No se acredita al corte una novedad específica sobre las agendas catalana o vasca ni sobre agendas territoriales complementarias. La capacidad de Vox como bisagra institucional recibe mención contextual; la compatibilidad programática-territorial permanece en seguimiento porque el acuerdo sobre las Mesas no equivale a un programa de Gobierno.",
+  "dimension_territorial": "La entrada prevista de ERC en la Mesa del Congreso y del Frente Amplio en la del Senado acredita una articulación institucional territorial. No se atribuye una agenda vasca nueva al corte. La función de bisagra territorial sube a seguimiento explícito, sin convertir esos acuerdos parlamentarios en compatibilidad programática general ni en un pacto de Gobierno.",
   "incertidumbres": [
     "No consta al corte un texto público completo del acuerdo programático o de Gobierno entre PP y Vox.",
-    "El acuerdo sobre las presidencias no identifica todavía a todos los miembros de las Mesas ni anticipa por sí solo la investidura.",
-    "Las reuniones técnicas de las 17:00 y 18:30 son posteriores al corte; no se atribuye ningún resultado.",
-    "La continuidad de portavoces no permite inferir la estrategia completa de la oposición ni la cohesión de la izquierda alternativa."
+    "Las votaciones de las Mesas empiezan a las 10:00; al corte las Presidencias y el reparto seguían siendo candidaturas y acuerdos previos.",
+    "No se conocen todavía todos los efectos del reparto sobre la organización de los grupos parlamentarios.",
+    "La coordinación de las izquierdas para las Mesas no acredita una estrategia común completa para la legislatura."
   ],
   "proximas_comprobaciones": [
-    "Verificar la elección efectiva de las Mesas en las sesiones constitutivas del 23 de diciembre.",
-    "Comprobar los resultados documentados de las reuniones técnicas del traspaso sin anticiparlos.",
+    "Verificar después del corte los resultados oficiales de las votaciones de las Mesas y el acatamiento de los parlamentarios.",
+    "Comprobar la composición completa de ambas Mesas en las fuentes oficiales de Congreso y Senado.",
     "Distinguir cualquier texto programático o acuerdo ejecutivo de la coordinación institucional ya acreditada.",
     "Mantener excluidos los modelos secundarios si no aportan una encuesta primaria nueva con ficha completa."
   ]
