@@ -1,0 +1,242 @@
+{
+  "contrato": "CP-29N-F0 v0.1 + Anexo A",
+  "protocolo": "P001 + P001-E001",
+  "capa": "F2-MICMAC-001 v0.2",
+  "modo": "Modo A · Aproximación heurística estructurada",
+  "revision_abierta": true,
+  "protocolos_consultados": [
+    "P001-E001: texto disponible",
+    "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
+  ],
+  "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
+  "codigo": "D-079",
+  "fecha": "2026-12-24",
+  "fecha_legible": "24 de diciembre de 2026",
+  "hora_corte": "09:30",
+  "timezone": "Europe/Madrid",
+  "titulo": "Las Cortes quedan constituidas bajo mayoría PP–Vox y la investidura entra en un calendario aún abierto",
+  "recalibracion": false,
+  "micmac_modificada": false,
+  "validacion": "Interpretación y codificación D-079 pendientes de validación humana",
+  "decision_id": null,
+  "estado_publicacion": "publicada_pendiente_verificacion",
+  "resumen": "El Congreso eligió a Cayetana Álvarez de Toledo con 186 votos y PP y Vox obtuvieron cinco de los nueve puestos de su Mesa. El Senado reeligió a Pedro Rollán con 156 votos y quedó también bajo mayoría de ambos partidos. El rey convocó consultas para el 28 y 29 de diciembre. Vox garantiza la investidura de Alberto Núñez Feijóo, pero el programa, la fórmula de Gobierno y la fecha del debate siguen abiertos y se remiten a enero.",
+  "resumen_ciudadana": "Las nuevas Cortes ya están constituidas. PP y Vox tienen mayoría en las Mesas del Congreso y del Senado, y el rey consultará a los partidos los días 28 y 29. Vox dice que apoyará la investidura de Feijóo, pero todavía no se conocen el programa completo, la composición del Gobierno ni la fecha definitiva del debate.",
+  "senal_principal": "Las Cortes quedan constituidas bajo mayoría PP–Vox y la investidura entra en un calendario aún abierto",
+  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=1.",
+  "variable_territorial": "Agenda nacionalista catalana=1; Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=2; Compatibilidad programática-territorial=2; Agendas territoriales complementarias=1.",
+  "decision": "D-079 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-12-24.html",
+  "fuentes_temporales": [
+    {
+      "id": "rtve_cortes_23",
+      "medio": "RTVE",
+      "titulo": "Las Cortes eligen a Cayetana Álvarez de Toledo y Pedro Rollán como presidentes",
+      "url": "https://www.rtve.es/noticias/20261223/constitucion-cortes-generales-directo-congreso-senado-resumen/17370739.shtml",
+      "fecha_publicacion": "2026-12-23T21:00:00+01:00",
+      "evidencia_temporal": "Publicación y actualización del 23/12, anteriores al corte D-079; documenta los resultados y la convocatoria de consultas.",
+      "reserva_temporal": "El seguimiento periodístico se contrasta con las fuentes parlamentarias; no acredita por sí solo un acuerdo de Gobierno.",
+      "fecha_consulta_real": "2026-12-24",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "senado_oficial_23",
+      "medio": "Senado de España",
+      "titulo": "Constitución del Senado de la XVI Legislatura",
+      "url": "https://www.senado.es/web/actividadparlamentaria/actualidad/noticias/NoticiasDetalle/index.html?id=2026_12_23_SCONSTI",
+      "fecha_publicacion": "2026-12-23",
+      "evidencia_temporal": "Fuente institucional publicada el 23/12 y disponible antes del corte; aporta resultados nominales y cifras de la Mesa.",
+      "reserva_temporal": "La composición parlamentaria no equivale a un programa de Gobierno ni valida escenarios.",
+      "fecha_consulta_real": "2026-12-24",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "rtve_legislatura_23",
+      "medio": "RTVE",
+      "titulo": "La nueva legislatura echa a andar con las Cortes en manos de PP y Vox",
+      "url": "https://www.rtve.es/noticias/20261223/constitucion-cortes-generales-2026/17371979.shtml",
+      "fecha_publicacion": "2026-12-23",
+      "evidencia_temporal": "Publicada el 23/12; documenta cinco de nueve puestos para PP y Vox y la entrada de ERC en la Mesa.",
+      "reserva_temporal": "Las mayorías de las Mesas no determinan automáticamente la forma del Ejecutivo.",
+      "fecha_consulta_real": "2026-12-24",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "efe_investidura_22",
+      "medio": "EFE",
+      "titulo": "Feijóo será investido con el apoyo de Vox, que mantiene la incógnita sobre la coalición",
+      "url": "https://efe.com/espana/2026-12-22/abascal-investidura-feijoo-acuerdo-pp-vox/",
+      "fecha_publicacion": "2026-12-22",
+      "evidencia_temporal": "Publicada el 22/12, antes del corte; recoge el apoyo anunciado por Vox y la remisión del acuerdo a enero.",
+      "reserva_temporal": "El apoyo declarado no aporta un texto programático firmado ni decide coalición o apoyo externo.",
+      "fecha_consulta_real": "2026-12-24",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "ep_calendario_22",
+      "medio": "Europa Press",
+      "titulo": "Vox apunta a la primera quincena de enero para decidir si entra en el Gobierno",
+      "url": "https://www.europapress.es/nacional/noticia-vox-apunta-primera-quincena-enero-dar-conocer-decision-entrar-gobierno-20261222163806.html",
+      "fecha_publicacion": "2026-12-22T16:38:00+01:00",
+      "evidencia_temporal": "Publicada el 22/12 a las 16:38 CET; anterior al corte.",
+      "reserva_temporal": "Es una previsión política, no una fecha institucional definitiva.",
+      "fecha_consulta_real": "2026-12-24",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "rtve_calendario_23",
+      "medio": "RTVE",
+      "titulo": "Abascal enfría un acuerdo con el PP antes de fin de año",
+      "url": "https://www.rtve.es/noticias/20261223/abascal-feijoo-negociaciones-vox-pp-gobierno-fin-ano/17371953.shtml",
+      "fecha_publicacion": "2026-12-23",
+      "evidencia_temporal": "Publicada el 23/12; recoge que el PP desea la semana del 11 de enero, sin tener capacidad exclusiva para fijarla.",
+      "reserva_temporal": "La semana indicada es una preferencia del PP y no una convocatoria oficial del debate.",
+      "fecha_consulta_real": "2026-12-24",
+      "admitida_como_hecho_al_corte": true
+    }
+  ],
+  "sync_version": "2026-12-24-D079",
+  "ventana_novedades": {
+    "desde_exclusivo": "2026-12-23T09:30:00+01:00",
+    "hasta_inclusivo": "2026-12-24T09:30:00+01:00",
+    "timezone": "Europe/Madrid"
+  },
+  "anterior": {
+    "codigo": "D-078",
+    "fecha": "2026-12-23",
+    "fecha_legible": "23 de diciembre de 2026",
+    "titulo": "Álvarez de Toledo y Rollán llegan a la constitución de las Cortes con mayorías pactadas, pero sin acuerdo de Gobierno",
+    "url": "diario/2026-12-23.html",
+    "estado": "Interpretación y codificación D-078 pendientes de validación humana"
+  },
+  "demoscopia": {
+    "estudios_de_voto_incorporados_hoy": 0,
+    "estudios_en_historico": 33,
+    "casas_en_panel": 9,
+    "nuevas_estimaciones_nacionales_voto_verificadas": 0,
+    "nuevas_publicaciones_preferencias_gobierno": 0,
+    "ampliaciones_documentales_estudios_existentes": 0,
+    "ultima_incorporacion_cuantitativa_voto": "2026-11-23",
+    "resultado_busqueda": "No se incorpora una encuesta nacional primaria nueva con ficha completa y publicación temporalmente admisible al corte.",
+    "agregacion": "Sin agregación nueva; se conserva el histórico con sus fechas, autores y reservas.",
+    "limite": "Las estimaciones vigentes pertenecen a sus institutos. NC Report, Data10, Celeste Tel, CIS y el estudio del Senado mantienen reservas específicas.",
+    "documentos_excluidos_del_corte": [],
+    "documentos_no_incorporados_por_ficha_incompleta": [
+      "Sondeos internos citados sin ficha técnica pública completa"
+    ],
+    "modelos_secundarios_revisados": [
+      "Pulso electoral · sin encuesta primaria nueva",
+      "Polling Forecast · EM-Analytics, publicación secundaria sin ficha primaria completa accesible"
+    ],
+    "fecha_revision": "2026-12-24",
+    "hora_revision": "09:30 CET",
+    "nuevas_encuestas_nacionales_admitidas": 0,
+    "exclusiones": [
+      "Ikerfel · País Vasco · ámbito territorial",
+      "SyM Consulting · Comunitat Valenciana · ámbito territorial"
+    ]
+  },
+  "codificacion": {
+    "metodo": "REG-SERIES-29N-001",
+    "version_regla": "1.0",
+    "estado": "codificacion_D079_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-24",
+    "nota": "Valores calculados desde unidades documentales admisibles; null por ausencia revisada; cero sólo en recuentos. Sin recalibración."
+  },
+  "corte_iso": "2026-12-24T09:30:00+01:00",
+  "zona_corte": "CET",
+  "cambios": [
+    "D-078 registró candidaturas y acuerdos previos; D-079 incorpora los resultados ya consumados de las Mesas del Congreso y del Senado.",
+    "PP y Vox pasan a controlar cinco de los nueve puestos de la Mesa del Congreso y consolidan también la mayoría de la Mesa del Senado.",
+    "La ronda de consultas queda fijada para los días 28 y 29 de diciembre.",
+    "Vox garantiza su apoyo a la investidura, pero programa, coalición o apoyo externo y fecha oficial del debate continúan abiertos.",
+    "No se incorpora una encuesta nacional primaria nueva ni se recalibran A-000, MICMAC, parámetros o DEC-IH."
+  ],
+  "senales": [
+    {
+      "id": "D079-F01",
+      "tipo": "Confirmatoria",
+      "tema": "Álvarez de Toledo preside un Congreso cuya Mesa controlan PP y Vox",
+      "alcance": "Cayetana Álvarez de Toledo fue elegida presidenta con 186 votos. PP y Vox reúnen cinco de los nueve puestos de la Mesa; Pepa Millán, de Vox, ocupa la Vicepresidencia primera.",
+      "fuentes": [
+        "rtve_cortes_23",
+        "rtve_legislatura_23"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D079-F02",
+      "tipo": "Confirmatoria",
+      "tema": "Rollán es reelegido y la Mesa del Senado queda constituida",
+      "alcance": "Pedro Rollán obtuvo 156 votos. Enrique García-Máiquez y María Jesús Montero fueron elegidos vicepresidentes con 152 y 109 votos; las cuatro Secretarías recayeron en PP, Vox, PSOE e IU.",
+      "fuentes": [
+        "senado_oficial_23"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D079-F03",
+      "tipo": "Confirmatoria",
+      "tema": "La ronda de consultas se celebrará el 28 y 29 de diciembre",
+      "alcance": "Tras recibir a las presidencias de las Cámaras, el rey fijó para el 28 y 29 de diciembre la ronda prevista en el artículo 99.1 de la Constitución.",
+      "fuentes": [
+        "rtve_cortes_23"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D079-F04",
+      "tipo": "Vigilancia",
+      "tema": "Vox garantiza sus votos para la investidura de Feijóo",
+      "alcance": "La dirección de Vox da por asegurado su apoyo a la investidura, reduciendo la incertidumbre sobre esa votación, sin resolver todavía si habrá coalición o apoyo externo.",
+      "fuentes": [
+        "efe_investidura_22"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D079-F05",
+      "tipo": "Vigilancia",
+      "tema": "Programa y fórmula de Gobierno se remiten a enero",
+      "alcance": "Vox sitúa en la primera quincena de enero la publicación del acuerdo programático y la decisión sobre su entrada en el Gobierno. No consta al corte un texto completo firmado.",
+      "fuentes": [
+        "efe_investidura_22",
+        "ep_calendario_22"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D079-F06",
+      "tipo": "Vigilancia",
+      "tema": "La fecha de investidura aún no es oficial",
+      "alcance": "El PP desea celebrar el debate en la semana del 11 de enero, pero reconoce que no depende sólo de él. D-079 registra la preferencia, no una convocatoria.",
+      "fuentes": [
+        "rtve_calendario_23"
+      ],
+      "validacion": "pendiente_IH"
+    }
+  ],
+  "escenarios_lectura_documental": {
+    "id": "D079-CTX",
+    "type": "context",
+    "origin": "marco heredado",
+    "text": "Continuidad explícita: G1/G2/G4/G5 = 2/2/3/1; etiquetas documentales, no probabilidades.",
+    "scenario_levels": {
+      "G1 · PP‑Vox coalición": 2,
+      "G2 · PP apoyo Vox": 2,
+      "G4 · Reconstrucción progresista": 3,
+      "G5 · Bloqueo/repetición": 1
+    }
+  },
+  "dimension_territorial": "Atención limitada a representación catalana y pluralidad territorial; no se infieren apoyos de investidura ni compatibilidad suficiente.",
+  "incertidumbres": [
+    "No consta al corte un texto público completo y firmado del acuerdo programático PP–Vox.",
+    "No está decidida públicamente la entrada de Vox en el Gobierno ni la distribución de carteras.",
+    "La semana del 11 de enero es una preferencia política, no una convocatoria oficial de investidura."
+  ],
+  "proximas_comprobaciones": [
+    "Comprobar la lista y el resultado de las consultas del 28 y 29 de diciembre.",
+    "Esperar a la propuesta formal de candidato y a la convocatoria oficial del debate.",
+    "Codificar el acuerdo programático y la fórmula de Gobierno sólo cuando exista texto o anuncio inequívoco y temporalmente admisible."
+  ]
+}

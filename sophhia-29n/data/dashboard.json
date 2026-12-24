@@ -1,25 +1,25 @@
 {
-  "version": "v0.95-D078",
-  "updated": "2026-12-23",
+  "version": "v0.96-D079",
+  "updated": "2026-12-24",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 23 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 24 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-078",
+  "current_entry": "D-079",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-078 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-079 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "No consta al corte un texto público completo del acuerdo programático o de Gobierno entre PP y Vox.",
-  "watch_variable": "Relación PP‑Vox; coordinación de la izquierda; bisagra territorial; procedimiento parlamentario",
-  "social_axis": "Constitución de las Cortes y negociación de Gobierno bajo seguimiento documental.",
+  "main_uncertainty": "No consta al corte un texto público completo y firmado del acuerdo programático PP–Vox.",
+  "watch_variable": "Relación PP‑Vox; forma de Gobierno; calendario de investidura; bisagra territorial",
+  "social_axis": "Constitución de las Cortes, consultas e investidura bajo seguimiento documental.",
   "current_bullets": [
-    "El PP propone a Cayetana Álvarez de Toledo para la Presidencia del Congreso y a Pedro Rollán para continuar al frente del Senado.",
-    "Los pactos previos distribuyen la Mesa del Congreso en cinco puestos para PP-Vox, tres para el PSOE y uno para ERC; en el Senado, cuatro para PP-Vox, dos para el PSOE y uno para el Frente Amplio.",
-    "Las sesiones constitutivas empiezan a las 10:00 del día 23, después del corte: las candidaturas y apoyos están documentados, pero no se anticipan resultados de las votaciones.",
-    "Feijóo describe el acuerdo parlamentario como un primer hito y afirma que la negociación con Vox avanza; no consta al corte un texto programático completo ni el reparto del Ejecutivo.",
-    "No se incorpora ninguna encuesta nacional primaria nueva: los promedios y modelos secundarios revisados no constituyen una nueva encuesta con ficha primaria completa."
+    "D-078 registró candidaturas y acuerdos previos; D-079 incorpora los resultados ya consumados de las Mesas del Congreso y del Senado.",
+    "PP y Vox pasan a controlar cinco de los nueve puestos de la Mesa del Congreso y consolidan también la mayoría de la Mesa del Senado.",
+    "La ronda de consultas queda fijada para los días 28 y 29 de diciembre.",
+    "Vox garantiza su apoyo a la investidura, pero programa, coalición o apoyo externo y fecha oficial del debate continúan abiertos.",
+    "No se incorpora una encuesta nacional primaria nueva ni se recalibran A-000, MICMAC, parámetros o DEC-IH."
   ],
   "path": [
     {
@@ -438,6 +438,13 @@
       "title": "Álvarez de Toledo y Rollán llegan a la constitución de las Cortes con mayorías pactadas, pero sin acuerdo de Gobierno",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-079",
+      "date": "2026-12-24",
+      "title": "Las Cortes quedan constituidas bajo mayoría PP–Vox y la investidura entra en un calendario aún abierto",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -485,7 +492,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-078; pendiente IH.",
+    "mode": "Jornada ordinaria D-079; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -493,20 +500,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.95-D078",
-    "cutoff": "2026-12-23",
-    "last_numeric_date": "2026-12-23",
+    "version": "v0.96-D079",
+    "cutoff": "2026-12-24",
+    "last_numeric_date": "2026-12-24",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-078 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-079 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-23",
-      "blocks": "2026-12-23",
-      "variables": "2026-12-23",
-      "territorial": "2026-12-23",
-      "signals": "2026-12-23"
+      "scenarios": "2026-12-24",
+      "blocks": "2026-12-24",
+      "variables": "2026-12-24",
+      "territorial": "2026-12-24",
+      "signals": "2026-12-24"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -551,12 +558,25 @@
     "reservation": "V4 · Fragmentación / recomposición de la izquierda alternativa queda pendiente de revisión IH por posible infravaloración.",
     "base_reference_date": "2026-10-09",
     "base_label": "Referencia estructural MICMAC v0.2; sus estados no son puntuaciones nuevas del día.",
-    "daily_observations": []
+    "daily_observations": [
+      {
+        "date": "2026-12-24",
+        "entry": "D-079",
+        "values": {
+          "Agenda nacionalista catalana": 1,
+          "Agenda nacionalista vasca": null,
+          "Veto/bisagra territorial": 2,
+          "Compatibilidad programática-territorial": 2,
+          "Agendas territoriales complementarias": 1
+        },
+        "validation": "pendiente_IH"
+      }
+    ]
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-078; pendiente IH.",
-    "summary": "El PP ha propuesto a Cayetana Álvarez de Toledo para presidir el Congreso y a Pedro Rollán para continuar al frente del Senado. Los acuerdos de los dos bloques anticipan cinco puestos de PP y Vox frente a tres del PSOE y uno de ERC en el Congreso; en el Senado, cuatro de PP y Vox, dos del PSOE y uno del Frente Amplio. Las sesiones comienzan a las 10:00, después del corte, por lo que D-078 registra candidaturas y pactos previos, no resultados electorales. La negociación del Gobierno continúa sin texto programático completo.",
-    "validation": "Interpretación y codificación D-078 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-079; pendiente IH.",
+    "summary": "El Congreso eligió a Cayetana Álvarez de Toledo con 186 votos y PP y Vox obtuvieron cinco de los nueve puestos de su Mesa. El Senado reeligió a Pedro Rollán con 156 votos y quedó también bajo mayoría de ambos partidos. El rey convocó consultas para el 28 y 29 de diciembre. Vox garantiza la investidura de Alberto Núñez Feijóo, pero el programa, la fórmula de Gobierno y la fecha del debate siguen abiertos y se remiten a enero.",
+    "validation": "Interpretación y codificación D-079 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -580,49 +600,70 @@
     "last_review": "2026-12-21",
     "new_national_polls": 0
   },
-  "human_validation": "Interpretación y codificación D-078 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-079 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D078-S01",
+      "id": "D079-F01",
       "tipo": "Confirmatoria",
-      "tema": "Candidaturas a las Presidencias",
-      "alcance": "El PP propone a Cayetana Álvarez de Toledo para la Presidencia del Congreso y a Pedro Rollán para continuar al frente del Senado.",
+      "tema": "Álvarez de Toledo preside un Congreso cuya Mesa controlan PP y Vox",
+      "alcance": "Cayetana Álvarez de Toledo fue elegida presidenta con 186 votos. PP y Vox reúnen cinco de los nueve puestos de la Mesa; Pepa Millán, de Vox, ocupa la Vicepresidencia primera.",
       "fuentes": [
-        "efe_candidaturas_22"
+        "rtve_cortes_23",
+        "rtve_legislatura_23"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D078-S02",
+      "id": "D079-F02",
       "tipo": "Confirmatoria",
-      "tema": "Reparto previsto de las Mesas",
-      "alcance": "Los pactos previos distribuyen la Mesa del Congreso en cinco puestos para PP-Vox, tres para el PSOE y uno para ERC; en el Senado, cuatro para PP-Vox, dos para el PSOE y uno para el Frente Amplio.",
+      "tema": "Rollán es reelegido y la Mesa del Senado queda constituida",
+      "alcance": "Pedro Rollán obtuvo 156 votos. Enrique García-Máiquez y María Jesús Montero fueron elegidos vicepresidentes con 152 y 109 votos; las cuatro Secretarías recayeron en PP, Vox, PSOE e IU.",
       "fuentes": [
-        "huff_reparto_23"
+        "senado_oficial_23"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D078-S03",
-      "tipo": "Vigilancia",
-      "tema": "Votaciones posteriores al corte",
-      "alcance": "Las sesiones constitutivas empiezan a las 10:00 del día 23, después del corte: las candidaturas y apoyos están documentados, pero no se anticipan resultados de las votaciones.",
+      "id": "D079-F03",
+      "tipo": "Confirmatoria",
+      "tema": "La ronda de consultas se celebrará el 28 y 29 de diciembre",
+      "alcance": "Tras recibir a las presidencias de las Cámaras, el rey fijó para el 28 y 29 de diciembre la ronda prevista en el artículo 99.1 de la Constitución.",
       "fuentes": [
-        "boe_constitucion_23",
-        "moncloa_agenda_23"
+        "rtve_cortes_23"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D078-S04",
+      "id": "D079-F04",
       "tipo": "Vigilancia",
-      "tema": "Gobernabilidad ejecutiva",
-      "alcance": "Feijóo describe el acuerdo parlamentario como un primer hito y afirma que la negociación con Vox avanza; no consta al corte un texto programático completo ni el reparto del Ejecutivo.",
+      "tema": "Vox garantiza sus votos para la investidura de Feijóo",
+      "alcance": "La dirección de Vox da por asegurado su apoyo a la investidura, reduciendo la incertidumbre sobre esa votación, sin resolver todavía si habrá coalición o apoyo externo.",
       "fuentes": [
-        "ep_hito_22"
+        "efe_investidura_22"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D079-F05",
+      "tipo": "Vigilancia",
+      "tema": "Programa y fórmula de Gobierno se remiten a enero",
+      "alcance": "Vox sitúa en la primera quincena de enero la publicación del acuerdo programático y la decisión sobre su entrada en el Gobierno. No consta al corte un texto completo firmado.",
+      "fuentes": [
+        "efe_investidura_22",
+        "ep_calendario_22"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D079-F06",
+      "tipo": "Vigilancia",
+      "tema": "La fecha de investidura aún no es oficial",
+      "alcance": "El PP desea celebrar el debate en la semana del 11 de enero, pero reconoce que no depende sólo de él. D-079 registra la preferencia, no una convocatoria.",
+      "fuentes": [
+        "rtve_calendario_23"
       ],
       "validacion": "pendiente_IH"
     }

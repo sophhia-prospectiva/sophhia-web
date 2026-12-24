@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-23",
+  "ultima_actualizacion": "2026-12-24",
   "entradas": [
+    {
+      "codigo": "D-079",
+      "fecha": "2026-12-24",
+      "titulo": "PP y Vox controlan las Mesas de las Cortes, pero el acuerdo de Gobierno tendrá que esperar",
+      "url": "diario/2026-12-24.html",
+      "estado": "Interpretación y codificación D-079 pendientes de validación humana"
+    },
     {
       "codigo": "D-078",
       "fecha": "2026-12-23",
