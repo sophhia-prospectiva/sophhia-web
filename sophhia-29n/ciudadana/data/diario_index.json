@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-24",
+  "ultima_actualizacion": "2026-12-25",
   "entradas": [
+    {
+      "codigo": "D-080",
+      "fecha": "2026-12-25",
+      "titulo": "El Rey recibirá a nueve partidos y Vox aún no decide si apoyará desde fuera o entrará en el Gobierno",
+      "url": "diario/2026-12-25.html",
+      "estado": "Interpretación y codificación D-080 pendientes de validación humana"
+    },
     {
       "codigo": "D-079",
       "fecha": "2026-12-24",

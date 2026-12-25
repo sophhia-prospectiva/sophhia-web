@@ -1,25 +1,25 @@
 {
-  "version": "v0.96-D079",
-  "updated": "2026-12-24",
+  "version": "v0.100-D080",
+  "updated": "2026-12-25",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 24 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 25 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-079",
+  "current_entry": "D-080",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-079 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-080 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "No consta al corte un texto público completo y firmado del acuerdo programático PP–Vox.",
-  "watch_variable": "Relación PP‑Vox; forma de Gobierno; calendario de investidura; bisagra territorial",
+  "main_uncertainty": "No consta una propuesta formal de candidato emitida por el Rey.",
+  "watch_variable": "Relación PP‑Vox; Bloqueo",
   "social_axis": "Constitución de las Cortes, consultas e investidura bajo seguimiento documental.",
   "current_bullets": [
-    "D-078 registró candidaturas y acuerdos previos; D-079 incorpora los resultados ya consumados de las Mesas del Congreso y del Senado.",
-    "PP y Vox pasan a controlar cinco de los nueve puestos de la Mesa del Congreso y consolidan también la mayoría de la Mesa del Senado.",
-    "La ronda de consultas queda fijada para los días 28 y 29 de diciembre.",
-    "Vox garantiza su apoyo a la investidura, pero programa, coalición o apoyo externo y fecha oficial del debate continúan abiertos.",
-    "No se incorpora una encuesta nacional primaria nueva ni se recalibran A-000, MICMAC, parámetros o DEC-IH."
+    "D-079 dejó constituidas las Cortes; D-080 desplaza la atención al calendario concreto de las consultas del artículo 99.",
+    "La agenda comprende nueve audiencias: seis el 28 y tres el 29 de diciembre.",
+    "Cinco formaciones no acudirán, una decisión política documentada que no equivale a bloqueo automático.",
+    "Vox mantiene abiertas dos fórmulas: apoyo parlamentario caso a caso o entrada en una coalición con acuerdo escrito.",
+    "No existe al corte convocatoria oficial de investidura, programa firmado, reparto de carteras ni encuesta nacional primaria nueva."
   ],
   "path": [
     {
@@ -445,6 +445,13 @@
       "title": "PP y Vox controlan las Mesas de las Cortes, pero el acuerdo de Gobierno tendrá que esperar",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-080",
+      "date": "2026-12-25",
+      "title": "El Rey recibirá a nueve partidos y Vox aún no decide si apoyará desde fuera o entrará en el Gobierno",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -492,7 +499,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-079; pendiente IH.",
+    "mode": "Jornada ordinaria D-080; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -500,20 +507,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.96-D079",
-    "cutoff": "2026-12-24",
-    "last_numeric_date": "2026-12-24",
+    "version": "v0.100-D080",
+    "cutoff": "2026-12-25",
+    "last_numeric_date": "2026-12-25",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-079 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-080 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-24",
-      "blocks": "2026-12-24",
-      "variables": "2026-12-24",
-      "territorial": "2026-12-24",
-      "signals": "2026-12-24"
+      "scenarios": "2026-12-25",
+      "blocks": "2026-12-25",
+      "variables": "2026-12-25",
+      "territorial": "2026-12-25",
+      "signals": "2026-12-25"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -559,24 +566,13 @@
     "base_reference_date": "2026-10-09",
     "base_label": "Referencia estructural MICMAC v0.2; sus estados no son puntuaciones nuevas del día.",
     "daily_observations": [
-      {
-        "date": "2026-12-24",
-        "entry": "D-079",
-        "values": {
-          "Agenda nacionalista catalana": 1,
-          "Agenda nacionalista vasca": null,
-          "Veto/bisagra territorial": 2,
-          "Compatibilidad programática-territorial": 2,
-          "Agendas territoriales complementarias": 1
-        },
-        "validation": "pendiente_IH"
-      }
+      "Cinco formaciones no acudirán a las consultas"
     ]
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-079; pendiente IH.",
-    "summary": "Las nuevas Cortes ya están constituidas. PP y Vox tienen mayoría en las Mesas del Congreso y del Senado, y el rey consultará a los partidos los días 28 y 29. Vox dice que apoyará la investidura de Feijóo, pero todavía no se conocen el programa completo, la composición del Gobierno ni la fecha definitiva del debate.",
-    "validation": "Interpretación y codificación D-079 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-080; pendiente IH.",
+    "summary": "El Rey recibirá a nueve representantes políticos los días 28 y 29 de diciembre antes de proponer un candidato. Cinco partidos no acudirán. Vox dice que facilitará la investidura de Feijóo, pero todavía estudia si entra en el Gobierno o negocia cada medida desde el Parlamento.",
+    "validation": "Interpretación y codificación D-080 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -600,70 +596,49 @@
     "last_review": "2026-12-21",
     "new_national_polls": 0
   },
-  "human_validation": "Interpretación y codificación D-079 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-080 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D079-F01",
+      "id": "D080-F01",
       "tipo": "Confirmatoria",
-      "tema": "Álvarez de Toledo preside un Congreso cuya Mesa controlan PP y Vox",
-      "alcance": "Cayetana Álvarez de Toledo fue elegida presidenta con 186 votos. PP y Vox reúnen cinco de los nueve puestos de la Mesa; Pepa Millán, de Vox, ocupa la Vicepresidencia primera.",
+      "tema": "La ronda comprende nueve consultas en dos jornadas",
+      "alcance": "La agenda prevé seis audiencias el lunes 28 y tres el martes 29. El orden culmina con Santiago Abascal, Francina Armengol y Alberto Núñez Feijóo en la segunda jornada.",
       "fuentes": [
-        "rtve_cortes_23",
-        "rtve_legislatura_23"
+        "elpais_25_0530",
+        "casareal_agenda_28_29"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D079-F02",
+      "id": "D080-F02",
       "tipo": "Confirmatoria",
-      "tema": "Rollán es reelegido y la Mesa del Senado queda constituida",
-      "alcance": "Pedro Rollán obtuvo 156 votos. Enrique García-Máiquez y María Jesús Montero fueron elegidos vicepresidentes con 152 y 109 votos; las cuatro Secretarías recayeron en PP, Vox, PSOE e IU.",
+      "tema": "Cinco formaciones no acudirán a las consultas",
+      "alcance": "Adelante Andalucía, EH Bildu, ERC, Junts y BNG no participarán en la ronda. La ausencia no impide el trámite ni acredita por sí sola bloqueo de la investidura.",
       "fuentes": [
-        "senado_oficial_23"
+        "elpais_25_0530"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D079-F03",
-      "tipo": "Confirmatoria",
-      "tema": "La ronda de consultas se celebrará el 28 y 29 de diciembre",
-      "alcance": "Tras recibir a las presidencias de las Cámaras, el rey fijó para el 28 y 29 de diciembre la ronda prevista en el artículo 99.1 de la Constitución.",
-      "fuentes": [
-        "rtve_cortes_23"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D079-F04",
+      "id": "D080-F03",
       "tipo": "Vigilancia",
-      "tema": "Vox garantiza sus votos para la investidura de Feijóo",
-      "alcance": "La dirección de Vox da por asegurado su apoyo a la investidura, reduciendo la incertidumbre sobre esa votación, sin resolver todavía si habrá coalición o apoyo externo.",
+      "tema": "Vox mantiene dos estrategias después de garantizar la investidura",
+      "alcance": "Vox estudia apoyar al PP desde el Parlamento y negociar cada medida o entrar en un Ejecutivo de coalición con compromisos programáticos escritos. La decisión no consta adoptada al corte.",
       "fuentes": [
-        "efe_investidura_22"
+        "elpais_25_0530"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D079-F05",
+      "id": "D080-F04",
       "tipo": "Vigilancia",
-      "tema": "Programa y fórmula de Gobierno se remiten a enero",
-      "alcance": "Vox sitúa en la primera quincena de enero la publicación del acuerdo programático y la decisión sobre su entrada en el Gobierno. No consta al corte un texto completo firmado.",
+      "tema": "La investidura y el cierre del acuerdo conservan fechas no oficiales",
+      "alcance": "El PP desea un debate los días 11 y 12 de enero, mientras fuentes de Vox sitúan la definición del acuerdo en la primera quincena. Son previsiones, no una convocatoria parlamentaria ni un acuerdo firmado.",
       "fuentes": [
-        "efe_investidura_22",
-        "ep_calendario_22"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D079-F06",
-      "tipo": "Vigilancia",
-      "tema": "La fecha de investidura aún no es oficial",
-      "alcance": "El PP desea celebrar el debate en la semana del 11 de enero, pero reconoce que no depende sólo de él. D-079 registra la preferencia, no una convocatoria.",
-      "fuentes": [
-        "rtve_calendario_23"
+        "elpais_25_0530"
       ],
       "validacion": "pendiente_IH"
     }
