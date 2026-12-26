@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-25",
+  "ultima_actualizacion": "2026-12-26",
   "entradas": [
+    {
+      "codigo": "D-081",
+      "fecha": "2026-12-26",
+      "titulo": "Vox gana peso en cuatro gobiernos autonómicos, pero aún no decide si entrará en el Ejecutivo de Feijóo",
+      "url": "diario/2026-12-26.html",
+      "estado": "Interpretación y codificación D-081 pendientes de validación humana"
+    },
     {
       "codigo": "D-080",
       "fecha": "2026-12-25",
