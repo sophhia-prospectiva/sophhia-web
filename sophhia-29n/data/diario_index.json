@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-26",
+  "ultima_actualizacion": "2026-12-27",
   "entradas": [
+    {
+      "codigo": "D-082",
+      "fecha": "2026-12-27",
+      "titulo": "Vox enfría el calendario de investidura del PP mientras mantiene abierta su entrada en el Gobierno",
+      "url": "diario/2026-12-27.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-081",
       "fecha": "2026-12-26",

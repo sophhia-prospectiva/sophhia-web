@@ -1,0 +1,178 @@
+{
+  "contrato": "CP-29N-F0 v0.1 + Anexo A",
+  "protocolo": "P001 + P001-E001",
+  "capa": "F2-MICMAC-001 v0.2",
+  "modo": "Modo A · Aproximación heurística estructurada",
+  "revision_abierta": true,
+  "protocolos_consultados": [
+    "P001-E001: texto disponible",
+    "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
+  ],
+  "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
+  "codigo": "D-082",
+  "fecha": "2026-12-27",
+  "fecha_legible": "27 de diciembre de 2026",
+  "hora_corte": "09:30",
+  "timezone": "Europe/Madrid",
+  "titulo": "Vox enfría el calendario de investidura del PP mientras mantiene abierta su entrada en el Gobierno",
+  "recalibracion": false,
+  "micmac_modificada": false,
+  "validacion": "Interpretación y codificación D-082 pendientes de validación humana",
+  "decision_id": null,
+  "estado_publicacion": "publicada_pendiente_verificacion",
+  "resumen": "El PP pretende celebrar la investidura los días 11 y 12 de enero, pero Vox rehúsa comprometer una fecha y sitúa el posible acuerdo en enero. Siguen abiertos la entrada en el Ejecutivo, el alcance del pacto programático y el compromiso presupuestario; no existe convocatoria oficial ni acuerdo firmado al corte.",
+  "resumen_ciudadana": "El PP quiere que la investidura sea el 11 y 12 de enero. Vox no acepta fijar todavía una fecha y tampoco ha decidido públicamente si entrará en el Gobierno. Las conversaciones continúan, pero al corte no hay acuerdo firmado ni convocatoria oficial.",
+  "senal_principal": "Vox enfría el calendario de investidura del PP mientras mantiene abierta su entrada en el Gobierno",
+  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=null (ausencia revisada); Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=2.",
+  "variable_territorial": "Agenda nacionalista catalana=null (ausencia revisada); Agenda nacionalista vasca=null (ausencia revisada); Veto/bisagra territorial=null (ausencia revisada); Compatibilidad programática-territorial=null (ausencia revisada); Agendas territoriales complementarias=null (ausencia revisada).",
+  "decision": "D-082 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-12-27.html",
+  "fuentes_temporales": [
+    {
+      "id": "elpais_27_0530",
+      "medio": "El País",
+      "titulo": "Vox enfría las prisas del PP por cerrar un acuerdo: «Dar una fecha es imposible»",
+      "url": "https://elpais.com/espana/2026-12-27/vox-enfria-las-prisas-del-pp-por-cerrar-un-acuerdo-dar-una-fecha-es-imposible.html",
+      "fecha_publicacion": "2026-12-27T05:30:01+01:00",
+      "fecha_consulta_real": "2026-12-27",
+      "evidencia_temporal": "Publicación fechada a las 05:30 CET del 27/12, anterior al corte de las 09:30; documenta la divergencia de calendarios y que siguen abiertas la entrada de Vox en el Ejecutivo y las condiciones del acuerdo.",
+      "reserva_temporal": "Las fechas 11–12 y semana del 18 son objetivos o posibilidades atribuidas a las partes, no una convocatoria oficial del Congreso; las fuentes de negociación no equivalen a un pacto firmado.",
+      "admitida_como_hecho_al_corte": true
+    },
+    {
+      "id": "europapress_26_0929",
+      "medio": "Europa Press",
+      "titulo": "PP y Vox alargan los plazos para su pacto programático mientras Abascal mantiene la incógnita de si gobernará con Feijóo",
+      "url": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html",
+      "fecha_publicacion": "2026-12-26T09:29:51+01:00",
+      "fecha_consulta_real": "2026-12-27",
+      "evidencia_temporal": "Publicación anterior al corte D-081 y conservada como contexto temporal acreditado; confirma que el pacto programático y la decisión sobre coalición seguían abiertos.",
+      "reserva_temporal": "No se trata como novedad de la ventana D-082 ni acredita acuerdo, reparto ministerial o fecha oficial de investidura.",
+      "admitida_como_hecho_al_corte": true
+    }
+  ],
+  "sync_version": "2026-12-27-D082",
+  "ventana_novedades": {
+    "desde_exclusivo": "2026-12-26T09:30:00+01:00",
+    "hasta_inclusivo": "2026-12-27T09:30:00+01:00",
+    "timezone": "Europe/Madrid"
+  },
+  "anterior": {
+    "codigo": "D-081",
+    "fecha": "2026-12-26",
+    "fecha_legible": "26 de diciembre de 2026",
+    "titulo": "Vox cierra 2026 con cuatro vicepresidencias autonómicas mientras mantiene abierta su entrada en el Gobierno",
+    "url": "diario/2026-12-26.html",
+    "estado": "Interpretación y codificación D-081 pendientes de validación humana"
+  },
+  "demoscopia": {
+    "estudios_de_voto_incorporados_hoy": 0,
+    "estudios_en_historico": 33,
+    "casas_en_panel": 9,
+    "nuevas_estimaciones_nacionales_voto_verificadas": 0,
+    "nuevas_publicaciones_preferencias_gobierno": 0,
+    "ampliaciones_documentales_estudios_existentes": 0,
+    "ultima_incorporacion_cuantitativa_voto": "2026-11-23",
+    "resultado_busqueda": "No se incorpora una encuesta nacional primaria nueva con ficha completa y publicación temporalmente admisible al corte.",
+    "agregacion": "Sin agregación nueva; se conserva el histórico con sus fechas, autores y reservas.",
+    "limite": "Las estimaciones vigentes pertenecen a sus institutos. NC Report, Data10, Celeste Tel, CIS y el estudio del Senado mantienen reservas específicas.",
+    "documentos_excluidos_del_corte": [],
+    "documentos_no_incorporados_por_ficha_incompleta": [
+      "Sondeos internos citados sin ficha técnica pública completa"
+    ],
+    "modelos_secundarios_revisados": [
+      "Pulso electoral · sin encuesta primaria nueva",
+      "Polling Forecast · EM-Analytics, publicación secundaria sin ficha primaria completa accesible"
+    ],
+    "fecha_revision": "2026-12-27",
+    "hora_revision": "09:30 CET",
+    "nuevas_encuestas_nacionales_admitidas": 0,
+    "exclusiones": [
+      "Ikerfel · País Vasco · ámbito territorial",
+      "SyM Consulting · Comunitat Valenciana · ámbito territorial"
+    ]
+  },
+  "codificacion": {
+    "metodo": "REG-SERIES-29N-001",
+    "version_regla": "1.0",
+    "estado": "codificacion_D082_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-27",
+    "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. Sin recalibración."
+  },
+  "corte_iso": "2026-12-27T09:30:00+01:00",
+  "zona_corte": "CET",
+  "cambios": [
+    "D-082 incorpora una información publicada a las 05:30 CET, dentro de la ventana y anterior al corte.",
+    "El PP persigue la investidura del 11–12 de enero; Vox evita comprometer ese calendario y sitúa el acuerdo en enero.",
+    "La entrada de Vox en el Consejo de Ministros continúa sin decisión pública.",
+    "El compromiso sobre cinco proyectos presupuestarios y la política exterior aparecen como materias de fricción, no como acuerdos.",
+    "No hay novedad específica admisible sobre vivienda, coste de vida, izquierda alternativa o agendas territoriales; sus valores son null justificado."
+  ],
+  "senales": [
+    {
+      "id": "D082-F01",
+      "tipo": "Vigilancia",
+      "tema": "El PP pretende una investidura los días 11 y 12 de enero",
+      "alcance": "El PP sitúa como objetivo político celebrar la investidura de Alberto Núñez Feijóo los días 11 y 12 de enero para llegar con nuevo presidente al Consejo Europeo del 21 y 22. No consta al corte una convocatoria oficial del Congreso.",
+      "fuentes": [
+        "elpais_27_0530"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D082-F02",
+      "tipo": "Vigilancia",
+      "tema": "Vox rehúsa comprometer una fecha y desplaza el acuerdo a enero",
+      "alcance": "Fuentes de Vox sostienen que un acuerdo antes de la primera quincena de enero es prácticamente imposible y evitan fijar calendario. La semana del 18 aparece como posibilidad, no como fecha acordada.",
+      "fuentes": [
+        "elpais_27_0530"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D082-F03",
+      "tipo": "Vigilancia",
+      "tema": "La entrada de Vox en el Gobierno continúa sin decisión pública",
+      "alcance": "La negociación sigue condicionada por una alternativa no resuelta: coalición con presencia de Vox en el Consejo de Ministros o apoyo desde el Parlamento. No existe al corte decisión pública definitiva ni reparto de carteras.",
+      "fuentes": [
+        "elpais_27_0530",
+        "europapress_26_0929"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D082-F04",
+      "tipo": "Confirmatoria",
+      "tema": "Presupuestos y política exterior forman parte de las fricciones documentadas",
+      "alcance": "El PP busca un compromiso que abarque cinco proyectos presupuestarios, mientras Vox no lo acepta en esos términos y manifiesta interés por capacidad de influencia, incluida la política exterior. Son posiciones negociadoras, no medidas acordadas.",
+      "fuentes": [
+        "elpais_27_0530"
+      ],
+      "validacion": "pendiente_IH"
+    }
+  ],
+  "escenarios_lectura_documental": {
+    "id": "D-082-CTX",
+    "type": "context",
+    "origin": "D-040",
+    "text": "Se mantiene exactamente la lectura documental heredada: G1/G2/G4/G5 = 2/2/3/1. Las diferencias de calendario y contenido no son probabilidades SOPHHIA ni autorizan recalibrar A-000, MICMAC, parámetros o DEC-IH.",
+    "scenario_levels": {
+      "G1 · PP‑Vox coalición": 2,
+      "G2 · PP apoyo Vox": 2,
+      "G4 · Reconstrucción progresista": 3,
+      "G5 · Bloqueo/repetición": 1
+    }
+  },
+  "dimension_territorial": "No se acredita al corte una novedad territorial específica suficiente para codificar agendas catalana o vasca, veto/bisagra, compatibilidad programática-territorial o agendas complementarias. La negociación estatal no se traslada automáticamente a esas series; todos sus valores son null justificado.",
+  "incertidumbres": [
+    "No consta una propuesta formal de candidato ni una convocatoria oficial del Congreso.",
+    "Las fechas 11–12 y semana del 18 son objetivos o posibilidades, no decisiones institucionales.",
+    "No existe texto programático firmado, compromiso presupuestario acordado ni decisión definitiva sobre la entrada de Vox en el Gobierno.",
+    "No se incorpora encuesta nacional primaria nueva con ficha completa y admisible al corte."
+  ],
+  "proximas_comprobaciones": [
+    "Comprobar el desarrollo efectivo de la ronda de consultas sólo cuando exista evidencia posterior al corte propio de la siguiente entrega.",
+    "Exigir documento o declaración inequívoca antes de codificar coalición, apoyo externo, calendario oficial o reparto de carteras.",
+    "Mantener separadas las posiciones negociadoras, los acuerdos firmados y los actos institucionales."
+  ]
+}
