@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-27",
+  "ultima_actualizacion": "2026-12-28",
   "entradas": [
+    {
+      "codigo": "D-083",
+      "fecha": "2026-12-28",
+      "titulo": "Las consultas se abren después del corte con PP y Vox aún sin pacto y cinco fuerzas ausentes",
+      "url": "diario/2026-12-28.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-082",
       "fecha": "2026-12-27",

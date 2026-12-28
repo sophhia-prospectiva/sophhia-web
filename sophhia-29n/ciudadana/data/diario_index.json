@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-27",
+  "ultima_actualizacion": "2026-12-28",
   "entradas": [
+    {
+      "codigo": "D-083",
+      "fecha": "2026-12-28",
+      "titulo": "Empiezan las consultas del Rey, pero PP y Vox siguen sin acuerdo completo",
+      "url": "diario/2026-12-28.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-082",
       "fecha": "2026-12-27",

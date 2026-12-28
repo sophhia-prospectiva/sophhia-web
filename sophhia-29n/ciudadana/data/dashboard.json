@@ -1,25 +1,25 @@
 {
-  "version": "v0.102-D082",
-  "updated": "2026-12-27",
+  "version": "v0.103-D083",
+  "updated": "2026-12-28",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 27 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 28 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-082",
+  "current_entry": "D-083",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-082 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-083 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
-  "main_uncertainty": "No consta una propuesta formal de candidato ni una convocatoria oficial del Congreso.",
-  "watch_variable": "Relación PP‑Vox; Bloqueo",
+  "main_uncertainty": "No consta al corte una propuesta formal de candidato comunicada por la Casa del Rey a la presidenta del Congreso.",
+  "watch_variable": "Fragmentación izquierda; Relación PP‑Vox; Bloqueo",
   "social_axis": "Constitución de las Cortes, consultas e investidura bajo seguimiento documental.",
   "current_bullets": [
-    "D-082 incorpora una información publicada a las 05:30 CET, dentro de la ventana y anterior al corte.",
-    "El PP persigue la investidura del 11–12 de enero; Vox evita comprometer ese calendario y sitúa el acuerdo en enero.",
-    "La entrada de Vox en el Consejo de Ministros continúa sin decisión pública.",
-    "El compromiso sobre cinco proyectos presupuestarios y la política exterior aparecen como materias de fricción, no como acuerdos.",
-    "No hay novedad específica admisible sobre vivienda, coste de vida, izquierda alternativa o agendas territoriales; sus valores son null justificado."
+    "La agenda institucional activa el procedimiento de consultas, pero al corte aún no se había celebrado ninguna audiencia del día.",
+    "El apoyo anunciado de Vox permite distinguir una investidura previsiblemente viable de un pacto programático y una coalición todavía abiertos.",
+    "Cinco fuerzas territoriales declinan acudir; se registra la ausencia institucional sin convertirla en veto parlamentario.",
+    "La fragmentación de la izquierda alternativa alcanza atención alta por la apertura explícita de debates de estructura, estrategia y relación con el PSOE y el soberanismo.",
+    "No hay novedad específica admisible sobre vivienda, inflación/coste de vida o participación: se registran como null justificado, no como cero."
   ],
   "path": [
     {
@@ -466,6 +466,13 @@
       "title": "PP y Vox siguen negociando sin una fecha común ni una decisión sobre el Gobierno",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-083",
+      "date": "2026-12-28",
+      "title": "Empiezan las consultas del Rey, pero PP y Vox siguen sin acuerdo completo",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -513,7 +520,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-082; pendiente IH.",
+    "mode": "Jornada ordinaria D-083; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -521,20 +528,20 @@
       "Registro temporal de señales",
       "Pulso nacional-territorial"
     ],
-    "version": "v0.102-D082",
-    "cutoff": "2026-12-27",
-    "last_numeric_date": "2026-12-27",
+    "version": "v0.103-D083",
+    "cutoff": "2026-12-28",
+    "last_numeric_date": "2026-12-28",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-082 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-083 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-27",
-      "blocks": "2026-12-27",
-      "variables": "2026-12-27",
-      "territorial": "2026-12-27",
-      "signals": "2026-12-27"
+      "scenarios": "2026-12-28",
+      "blocks": "2026-12-28",
+      "variables": "2026-12-28",
+      "territorial": "2026-12-28",
+      "signals": "2026-12-28"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -579,12 +586,28 @@
     "reservation": "V4 · Fragmentación / recomposición de la izquierda alternativa queda pendiente de revisión IH por posible infravaloración.",
     "base_reference_date": "2026-10-09",
     "base_label": "Referencia estructural MICMAC v0.2; sus estados no son puntuaciones nuevas del día.",
-    "daily_observations": []
+    "daily_observations": [
+      {
+        "id": "D083-F01",
+        "title": "La ronda de consultas queda convocada para hoy y mañana",
+        "sources": [
+          "casareal_agenda_28_29",
+          "elpais_consultas_28_0530"
+        ]
+      },
+      {
+        "id": "D083-F03",
+        "title": "Cinco fuerzas no acudirán a la ronda",
+        "sources": [
+          "antena3_consultas_28_0654"
+        ]
+      }
+    ]
   },
   "current_reading": {
-    "mode": "Jornada ordinaria D-082; pendiente IH.",
-    "summary": "El PP quiere que la investidura sea el 11 y 12 de enero. Vox no acepta fijar todavía una fecha y tampoco ha decidido públicamente si entrará en el Gobierno. Las conversaciones continúan, pero al corte no hay acuerdo firmado ni convocatoria oficial.",
-    "validation": "Interpretación y codificación D-082 pendientes de validación humana"
+    "mode": "Jornada ordinaria D-083; pendiente IH.",
+    "summary": "El Rey inicia hoy las consultas, aunque la primera reunión estaba prevista para las 10:30 y queda fuera del corte de las 09:30. PP y Vox aún no han cerrado el programa ni la composición del Gobierno. Cinco partidos no acudirán y la izquierda alternativa sigue debatiendo cómo reorganizarse.",
+    "validation": "Interpretación y codificación D-083 pendientes de validación humana"
   },
   "explorer": {
     "status": "incorporado como pieza experimental",
@@ -608,49 +631,49 @@
     "last_review": "2026-12-21",
     "new_national_polls": 0
   },
-  "human_validation": "Interpretación y codificación D-082 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-083 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D082-F01",
-      "tipo": "Vigilancia",
-      "tema": "El PP pretende una investidura los días 11 y 12 de enero",
-      "alcance": "El PP sitúa como objetivo político celebrar la investidura de Alberto Núñez Feijóo los días 11 y 12 de enero para llegar con nuevo presidente al Consejo Europeo del 21 y 22. No consta al corte una convocatoria oficial del Congreso.",
-      "fuentes": [
-        "elpais_27_0530"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D082-F02",
-      "tipo": "Vigilancia",
-      "tema": "Vox rehúsa comprometer una fecha y desplaza el acuerdo a enero",
-      "alcance": "Fuentes de Vox sostienen que un acuerdo antes de la primera quincena de enero es prácticamente imposible y evitan fijar calendario. La semana del 18 aparece como posibilidad, no como fecha acordada.",
-      "fuentes": [
-        "elpais_27_0530"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D082-F03",
-      "tipo": "Vigilancia",
-      "tema": "La entrada de Vox en el Gobierno continúa sin decisión pública",
-      "alcance": "La negociación sigue condicionada por una alternativa no resuelta: coalición con presencia de Vox en el Consejo de Ministros o apoyo desde el Parlamento. No existe al corte decisión pública definitiva ni reparto de carteras.",
-      "fuentes": [
-        "elpais_27_0530",
-        "europapress_26_0929"
-      ],
-      "validacion": "pendiente_IH"
-    },
-    {
-      "id": "D082-F04",
+      "id": "D083-F01",
       "tipo": "Confirmatoria",
-      "tema": "Presupuestos y política exterior forman parte de las fricciones documentadas",
-      "alcance": "El PP busca un compromiso que abarque cinco proyectos presupuestarios, mientras Vox no lo acepta en esos términos y manifiesta interés por capacidad de influencia, incluida la política exterior. Son posiciones negociadoras, no medidas acordadas.",
+      "tema": "La ronda de consultas queda convocada para hoy y mañana",
+      "alcance": "La agenda oficial fija seis audiencias el lunes 28 y las reuniones con Vox, PSOE y PP el martes 29. La primera cita estaba prevista a las 10:30; por tanto, al corte de las 09:30 ninguna audiencia del día había comenzado.",
       "fuentes": [
-        "elpais_27_0530"
+        "casareal_agenda_28_29",
+        "elpais_consultas_28_0530"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D083-F02",
+      "tipo": "Vigilancia",
+      "tema": "PP y Vox llegan a las consultas sin pacto programático ni fórmula de Gobierno cerrados",
+      "alcance": "Vox ha anunciado su apoyo a la investidura de Feijóo, pero al corte no existe pacto programático público, fecha oficial del Congreso ni decisión comunicada sobre una coalición. La investidura y la composición del Ejecutivo siguen siendo planos distintos.",
+      "fuentes": [
+        "elpais_consultas_28_0530"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D083-F03",
+      "tipo": "Confirmatoria",
+      "tema": "Cinco fuerzas no acudirán a la ronda",
+      "alcance": "ERC, Junts, EH Bildu, BNG y Adelante Andalucía han declinado acudir. La ausencia afecta a la representación institucional de la pluralidad territorial en las consultas, pero no equivale a un veto parlamentario ni anticipa el sentido de votaciones futuras.",
+      "fuentes": [
+        "antena3_consultas_28_0654"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D083-F04",
+      "tipo": "Vigilancia",
+      "tema": "La izquierda alternativa abre una fase de recomposición sin decisión orgánica común",
+      "alcance": "Frente Amplio obtuvo 10 diputados frente a los 31 logrados por Sumar en 2023. El espacio debate su estructura, la relación con el PSOE y el encaje con las fuerzas soberanistas; Compromís no se integrará en el grupo de Frente Amplio. No consta todavía una nueva arquitectura acordada.",
+      "fuentes": [
+        "elpais_izquierda_28_0530"
       ],
       "validacion": "pendiente_IH"
     }
