@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-28",
+  "ultima_actualizacion": "2026-12-29",
   "entradas": [
+    {
+      "codigo": "D-084",
+      "fecha": "2026-12-29",
+      "titulo": "La ronda de consultas se cierra con apoyo de Vox, pero sin pacto programático ni fecha oficial de investidura",
+      "url": "diario/2026-12-29.html",
+      "estado": "Interpretación y codificación pendientes IH"
+    },
     {
       "codigo": "D-083",
       "fecha": "2026-12-28",

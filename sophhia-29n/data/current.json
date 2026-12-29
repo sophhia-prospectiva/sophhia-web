@@ -9,19 +9,19 @@
     "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
   ],
   "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
-  "codigo": "D-083",
-  "fecha": "2026-12-28",
-  "fecha_legible": "28 de diciembre de 2026",
-  "hora_corte": "09:30",
+  "codigo": "D-084",
+  "fecha": "2026-12-29",
+  "fecha_legible": "29 de diciembre de 2026",
+  "hora_corte": "09:30 CET",
   "timezone": "Europe/Madrid",
-  "titulo": "Las consultas se abren después del corte con PP y Vox aún sin pacto y cinco fuerzas ausentes",
+  "titulo": "La ronda de consultas se cierra con apoyo de Vox, pero sin pacto programático ni fecha oficial de investidura",
   "recalibracion": false,
   "micmac_modificada": false,
-  "validacion": "Interpretación y codificación D-083 pendientes de validación humana",
+  "validacion": "Interpretación y codificación D-084 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "publicada_pendiente_verificacion",
-  "resumen": "La ronda de consultas está convocada para los días 28 y 29, pero su primera audiencia comenzaba a las 10:30, una hora después del corte de SOPHHIA. PP y Vox llegan sin pacto programático ni fórmula de Gobierno cerrados; cinco fuerzas no acudirán y la izquierda alternativa abre una fase de recomposición sin decisión orgánica común.",
-  "resumen_ciudadana": "El Rey inicia hoy las consultas, aunque la primera reunión estaba prevista para las 10:30 y queda fuera del corte de las 09:30. PP y Vox aún no han cerrado el programa ni la composición del Gobierno. Cinco partidos no acudirán y la izquierda alternativa sigue debatiendo cómo reorganizarse.",
+  "estado_publicacion": "D-084 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "resumen": "Al corte de las 09:30, la ronda de consultas del Rey estaba en curso de jornada prevista, con las audiencias de Vox, PSOE y PP convocadas para después de esa hora. Vox mantiene el apoyo anunciado a la investidura de Feijóo, pero PP y Vox siguen negociando el programa y la fórmula de Gobierno; no consta convocatoria oficial de la investidura.",
+  "resumen_ciudadana": "Al corte de las 09:30, la ronda de consultas del Rey estaba en curso de jornada prevista, con las audiencias de Vox, PSOE y PP convocadas para después de esa hora. Vox mantiene el apoyo anunciado a la investidura de Feijóo, pero PP y Vox siguen negociando el programa y la fórmula de Gobierno; no consta convocatoria oficial de la investidura.",
   "senal_principal": "Las consultas se abren después del corte con PP y Vox aún sin pacto y cinco fuerzas ausentes",
   "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=3; Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=2.",
   "variable_territorial": "Agenda nacionalista catalana=2; Agenda nacionalista vasca=2; Veto/bisagra territorial=2; Compatibilidad programática-territorial=3; Agendas territoriales complementarias=2.",
@@ -29,64 +29,32 @@
   "url": "diario/2026-12-28.html",
   "fuentes_temporales": [
     {
-      "id": "casareal_agenda_28_29",
-      "medio": "Casa de S. M. el Rey",
-      "titulo": "Agenda prevista: ronda de consultas de los días 28 y 29 de diciembre",
-      "url": "https://www.casareal.es/ES/Actividades/Paginas/actividades_agenda-prevista.aspx",
-      "fecha_publicacion": "2026-12-25T00:00:00+01:00",
-      "fecha_consulta_real": "2026-12-28",
-      "evidencia_temporal": "Agenda oficial disponible antes del corte. Confirma seis audiencias el día 28 y las de Vox, PSOE y PP el día 29.",
-      "reserva_temporal": "La agenda acredita convocatorias, no el contenido ni el resultado de reuniones que todavía no habían comenzado a las 09:30.",
-      "admitida_como_hecho_al_corte": true
+      "id": "R84-01",
+      "titulo": "Ronda de consultas del Rey: turno de Vox, PSOE y PP",
+      "url": "https://www.rtve.es/noticias/20261229/ronda-consultas-rey-felipe-vi-directo-video-resumen/17376992.shtml",
+      "publicacion": "2026-12-29",
+      "admisible_al_corte": true
     },
     {
-      "id": "elpais_consultas_28_0530",
-      "medio": "El País",
-      "titulo": "El Rey comienza la ronda de consultas sin acuerdo cerrado entre PP y Vox",
-      "url": "https://elpais.com/espana/2026-12-28/el-rey-comienza-la-ronda-de-consultas-sin-acuerdo-cerrado-entre-pp-y-vox.html",
-      "fecha_publicacion": "2026-12-28T05:30:00+01:00",
-      "fecha_consulta_real": "2026-12-28",
-      "evidencia_temporal": "Publicado a las 05:30 CET, antes del corte. Documenta que la primera audiencia estaba prevista a las 10:30, la falta de calendario cerrado y que siguen abiertos el pacto programático y la fórmula de Gobierno.",
-      "reserva_temporal": "Las previsiones para enero no son convocatoria oficial del Congreso; el respaldo anunciado a la investidura no equivale a un pacto programático ni a una coalición cerrada.",
-      "admitida_como_hecho_al_corte": true
+      "id": "R84-02",
+      "titulo": "El Rey cierra la ronda de consultas con Abascal, Armengol y Feijóo",
+      "url": "https://efe.com/espana/2026-12-29/rey-cierre-ronda-consultas-investidura/",
+      "publicacion": "2026-12-29",
+      "admisible_al_corte": true
     },
     {
-      "id": "antena3_consultas_28_0654",
-      "medio": "Antena 3 Noticias",
-      "titulo": "El rey Felipe VI inicia la ronda de consultas con UPN, con el plantón de cinco grupos y sin fecha para una investidura",
-      "url": "https://www.antena3.com/noticias/espana/rey-felipe-inicia-ronda-consultas-upn-planton-5-grupos-fecha-investidura_202612286b31f9a7182d56027dbab88e.html",
-      "fecha_publicacion": "2026-12-28T06:54:00+01:00",
-      "fecha_consulta_real": "2026-12-28",
-      "evidencia_temporal": "Publicado a las 06:54 CET, antes del corte. Identifica las seis audiencias del día, la hora inicial de las 10:30 y los cinco grupos que declinan acudir.",
-      "reserva_temporal": "A las 09:30 la ronda no había comenzado; no se atribuyen declaraciones ni resultados posteriores al corte.",
-      "admitida_como_hecho_al_corte": true
-    },
-    {
-      "id": "elpais_izquierda_28_0530",
-      "medio": "El País",
-      "titulo": "La izquierda alternativa busca rumbo en plena digestión del golpe electoral",
-      "url": "https://elpais.com/espana/2026-12-28/la-izquierda-alternativa-busca-rumbo-en-plena-digestion-del-golpe-electoral.html",
-      "fecha_publicacion": "2026-12-28T05:30:00+01:00",
-      "fecha_consulta_real": "2026-12-28",
-      "evidencia_temporal": "Publicado a las 05:30 CET, antes del corte. Documenta la reducción de 31 a 10 diputados entre Sumar 2023 y Frente Amplio 2026 y debates internos de organización, relación con el PSOE y encaje con fuerzas soberanistas.",
-      "reserva_temporal": "Es una radiografía periodística basada en voces internas y analistas; no acredita una decisión orgánica, dirección común ni acuerdo de recomposición.",
-      "admitida_como_hecho_al_corte": true
+      "id": "R84-03",
+      "titulo": "Feijóo llega ante el Rey sin acuerdo de Gobierno con Vox",
+      "url": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html",
+      "publicacion": "2026-12-29",
+      "admisible_al_corte": true
     }
   ],
-  "sync_version": "2026-12-28-D083",
-  "ventana_novedades": {
-    "desde_exclusivo": "2026-12-27T09:30:00+01:00",
-    "hasta_inclusivo": "2026-12-28T09:30:00+01:00",
-    "timezone": "Europe/Madrid"
-  },
-  "anterior": {
-    "codigo": "D-082",
-    "fecha": "2026-12-27",
-    "fecha_legible": "27 de diciembre de 2026",
-    "titulo": "Vox enfría el calendario de investidura del PP mientras mantiene abierta su entrada en el Gobierno",
-    "url": "diario/2026-12-27.html",
-    "estado": "Interpretación y codificación D-082 pendientes de validación humana"
-  },
+  "sync_version": "sync-D-084-2026-12-29",
+  "ventana_novedades": [
+    "La ronda de consultas se cierra con apoyo de Vox, pero sin pacto programático ni fecha oficial de investidura"
+  ],
+  "anterior": "D-083",
   "demoscopia": {
     "estudios_de_voto_incorporados_hoy": 0,
     "estudios_en_historico": 33,
@@ -121,14 +89,12 @@
     "ultima_fecha_codificada": "2026-12-28",
     "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. Sin recalibración."
   },
-  "corte_iso": "2026-12-28T09:30:00+01:00",
+  "corte_iso": "2026-12-29T09:30:00+01:00",
   "zona_corte": "CET",
   "cambios": [
-    "La agenda institucional activa el procedimiento de consultas, pero al corte aún no se había celebrado ninguna audiencia del día.",
-    "El apoyo anunciado de Vox permite distinguir una investidura previsiblemente viable de un pacto programático y una coalición todavía abiertos.",
-    "Cinco fuerzas territoriales declinan acudir; se registra la ausencia institucional sin convertirla en veto parlamentario.",
-    "La fragmentación de la izquierda alternativa alcanza atención alta por la apertura explícita de debates de estructura, estrategia y relación con el PSOE y el soberanismo.",
-    "No hay novedad específica admisible sobre vivienda, inflación/coste de vida o participación: se registran como null justificado, no como cero."
+    "La ronda de consultas se cierra con apoyo de Vox, pero sin pacto programático ni fecha oficial de investidura",
+    "El apoyo anunciado de Vox no equivale a pacto programático ni a coalición cerrada.",
+    "La fecha de investidura queda pendiente de comunicación oficial del Congreso."
   ],
   "senales": [
     {

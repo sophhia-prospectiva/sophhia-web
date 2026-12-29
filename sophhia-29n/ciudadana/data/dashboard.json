@@ -1,14 +1,14 @@
 {
-  "version": "v0.103-D083",
-  "updated": "2026-12-28",
+  "version": "v0.104-D084",
+  "updated": "2026-12-29",
   "title": "Dashboard SOPHHIA 29-N",
-  "subtitle": "Corte 28 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
+  "subtitle": "Corte 29 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-083",
+  "current_entry": "D-084",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-083 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-084 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
   "main_uncertainty": "No consta al corte una propuesta formal de candidato comunicada por la Casa del Rey a la presidenta del Congreso.",
@@ -468,8 +468,8 @@
       "retrospective": false
     },
     {
-      "id": "D-083",
-      "date": "2026-12-28",
+      "id": "D-084",
+      "date": "2026-12-29",
       "title": "Empiezan las consultas del Rey, pero PP y Vox siguen sin acuerdo completo",
       "recalibration": "No",
       "retrospective": false
@@ -520,7 +520,7 @@
   ],
   "charts": {
     "timeseries_file": "data/dashboard_timeseries.json",
-    "mode": "Jornada ordinaria D-083; pendiente IH.",
+    "mode": "Jornada ordinaria D-084; pendiente IH.",
     "charts": [
       "Trayectoria de escenarios",
       "Balance dinámico de bloques",
@@ -529,19 +529,19 @@
       "Pulso nacional-territorial"
     ],
     "version": "v0.103-D083",
-    "cutoff": "2026-12-28",
-    "last_numeric_date": "2026-12-28",
+    "cutoff": "2026-12-29",
+    "last_numeric_date": "2026-12-29",
     "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
     "responsive": "Gráficos completos dentro de cada caja, sin barras de desplazamiento",
     "method": "REG-SERIES-29N-001",
-    "validation": "Interpretación y codificación D-083 pendientes de validación humana",
+    "validation": "Interpretación y codificación D-084 pendientes de validación humana",
     "reconstruction_date": null,
     "last_numeric_dates": {
-      "scenarios": "2026-12-28",
-      "blocks": "2026-12-28",
-      "variables": "2026-12-28",
-      "territorial": "2026-12-28",
-      "signals": "2026-12-28"
+      "scenarios": "2026-12-29",
+      "blocks": "2026-12-29",
+      "variables": "2026-12-29",
+      "territorial": "2026-12-29",
+      "signals": "2026-12-29"
     }
   },
   "methodological_layer": "F2-MICMAC-001 v0.2 conservado · REV-F2-003 abierta",
@@ -604,11 +604,7 @@
       }
     ]
   },
-  "current_reading": {
-    "mode": "Jornada ordinaria D-083; pendiente IH.",
-    "summary": "El Rey inicia hoy las consultas, aunque la primera reunión estaba prevista para las 10:30 y queda fuera del corte de las 09:30. PP y Vox aún no han cerrado el programa ni la composición del Gobierno. Cinco partidos no acudirán y la izquierda alternativa sigue debatiendo cómo reorganizarse.",
-    "validation": "Interpretación y codificación D-083 pendientes de validación humana"
-  },
+  "current_reading": "Al corte de las 09:30, la ronda de consultas del Rey estaba en curso de jornada prevista, con las audiencias de Vox, PSOE y PP convocadas para después de esa hora. Vox mantiene el apoyo anunciado a la investidura de Feijóo, pero PP y Vox siguen negociando el programa y la fórmula de Gobierno; no consta convocatoria oficial de la investidura.",
   "explorer": {
     "status": "incorporado como pieza experimental",
     "code": "FE.5-29N-001",
@@ -631,7 +627,7 @@
     "last_review": "2026-12-21",
     "new_national_polls": 0
   },
-  "human_validation": "Interpretación y codificación D-083 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-084 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
