@@ -9,52 +9,52 @@
     "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
   ],
   "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
-  "codigo": "D-084",
-  "fecha": "2026-12-29",
-  "fecha_legible": "29 de diciembre de 2026",
+  "codigo": "D-085",
+  "fecha": "2026-12-30",
+  "fecha_legible": "30 de diciembre de 2026",
   "hora_corte": "09:30 CET",
   "timezone": "Europe/Madrid",
-  "titulo": "La ronda de consultas se cierra con apoyo de Vox, pero sin pacto programático ni fecha oficial de investidura",
+  "titulo": "Feijóo ya tiene fecha de investidura, pero Vox mantiene abierta la fórmula de Gobierno",
   "recalibracion": false,
   "micmac_modificada": false,
-  "validacion": "Interpretación y codificación D-084 pendientes de validación humana",
+  "validacion": "Interpretación y codificación D-085 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "D-084 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
-  "resumen": "Al corte de las 09:30, la ronda de consultas del Rey estaba en curso de jornada prevista, con las audiencias de Vox, PSOE y PP convocadas para después de esa hora. Vox mantiene el apoyo anunciado a la investidura de Feijóo, pero PP y Vox siguen negociando el programa y la fórmula de Gobierno; no consta convocatoria oficial de la investidura.",
-  "resumen_ciudadana": "Al corte de las 09:30, la ronda de consultas del Rey estaba en curso de jornada prevista, con las audiencias de Vox, PSOE y PP convocadas para después de esa hora. Vox mantiene el apoyo anunciado a la investidura de Feijóo, pero PP y Vox siguen negociando el programa y la fórmula de Gobierno; no consta convocatoria oficial de la investidura.",
-  "senal_principal": "Las consultas se abren después del corte con PP y Vox aún sin pacto y cinco fuerzas ausentes",
-  "variable_vigilancia": "Vivienda=null (ausencia revisada); Inflación/coste de vida=null (ausencia revisada); Fragmentación izquierda=3; Relación PP‑Vox=3; Participación=null (ausencia revisada); Bloqueo=2.",
-  "variable_territorial": "Agenda nacionalista catalana=2; Agenda nacionalista vasca=2; Veto/bisagra territorial=2; Compatibilidad programática-territorial=3; Agendas territoriales complementarias=2.",
-  "decision": "D-083 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
-  "url": "diario/2026-12-28.html",
+  "estado_publicacion": "D-085 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "resumen": "Al corte de las 09:30, la investidura de Feijóo está convocada para los días 12 y 13 de enero. Vox garantiza su voto afirmativo, pero PP y Vox aún no han cerrado si habrá coalición, pacto de legislatura o apoyo externo ley a ley; el acuerdo programático y la composición del Ejecutivo siguen abiertos.",
+  "resumen_ciudadana": "La investidura de Feijóo ya tiene fechas oficiales: 12 y 13 de enero. Vox asegura que votará a favor, pero todavía no está decidido si entrará en el Gobierno ni qué acuerdo programático sostendrá la legislatura.",
+  "senal_principal": "Feijóo ya tiene fecha de investidura, pero Vox mantiene abierta la fórmula de Gobierno",
+  "variable_vigilancia": "Vivienda=null; Inflación/coste de vida=null; Fragmentación izquierda=null; Relación PP‑Vox=3; Participación=null; Bloqueo=2.",
+  "variable_territorial": "Agenda nacionalista catalana=null; Agenda nacionalista vasca=null; Veto/bisagra territorial=2; Compatibilidad programática-territorial=3; Agendas territoriales complementarias=null.",
+  "decision": "D-085 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-12-30.html",
   "fuentes_temporales": [
     {
-      "id": "R84-01",
-      "titulo": "Ronda de consultas del Rey: turno de Vox, PSOE y PP",
-      "url": "https://www.rtve.es/noticias/20261229/ronda-consultas-rey-felipe-vi-directo-video-resumen/17376992.shtml",
-      "publicacion": "2026-12-29",
+      "id": "R85-01",
+      "titulo": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
+      "url": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
+      "publicacion": "2026-12-29 17:17 CET",
       "admisible_al_corte": true
     },
     {
-      "id": "R84-02",
-      "titulo": "El Rey cierra la ronda de consultas con Abascal, Armengol y Feijóo",
-      "url": "https://efe.com/espana/2026-12-29/rey-cierre-ronda-consultas-investidura/",
-      "publicacion": "2026-12-29",
+      "id": "R85-02",
+      "titulo": "Álvarez de Toledo fija el debate de investidura de Feijóo para los días 12 y 13 de enero",
+      "url": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
+      "publicacion": "2026-12-29 17:06 CET",
       "admisible_al_corte": true
     },
     {
-      "id": "R84-03",
-      "titulo": "Feijóo llega ante el Rey sin acuerdo de Gobierno con Vox",
-      "url": "https://elpais.com/espana/2026-12-29/feijoo-llega-ante-el-rey-con-la-investidura-encarrilada-pero-sin-acuerdo-de-gobierno-con-vox.html",
-      "publicacion": "2026-12-29",
+      "id": "R85-03",
+      "titulo": "Feijóo acepta el encargo del Rey y propone la investidura la semana del 11 de enero",
+      "url": "https://www.rtve.es/noticias/20261229/feijoo-rey-investidura-propone-celebrarla-semana-11-enero-vox-gobierno/17377691.shtml",
+      "publicacion": "2026-12-29 15:38 CET",
       "admisible_al_corte": true
     }
   ],
-  "sync_version": "sync-D-084-2026-12-29",
+  "sync_version": "sync-D-085-2026-12-30",
   "ventana_novedades": [
-    "La ronda de consultas se cierra con apoyo de Vox, pero sin pacto programático ni fecha oficial de investidura"
+    "Feijóo ya tiene fecha de investidura, pero Vox mantiene abierta la fórmula de Gobierno"
   ],
-  "anterior": "D-083",
+  "anterior": "D-084",
   "demoscopia": {
     "estudios_de_voto_incorporados_hoy": 0,
     "estudios_en_historico": 33,
@@ -74,8 +74,8 @@
       "Pulso electoral · sin encuesta primaria nueva",
       "Polling Forecast · EM-Analytics, publicación secundaria sin ficha primaria completa accesible"
     ],
-    "fecha_revision": "2026-12-28",
-    "hora_revision": "09:52:09 CET",
+    "fecha_revision": "2026-12-30",
+    "hora_revision": "09:30 CET",
     "nuevas_encuestas_nacionales_admitidas": 0,
     "exclusiones": [
       "Ikerfel · País Vasco · ámbito territorial",
@@ -85,16 +85,16 @@
   "codificacion": {
     "metodo": "REG-SERIES-29N-001",
     "version_regla": "1.0",
-    "estado": "codificacion_D083_pendiente_IH",
-    "ultima_fecha_codificada": "2026-12-28",
+    "estado": "codificacion_D-085_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-30",
     "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. Sin recalibración."
   },
-  "corte_iso": "2026-12-29T09:30:00+01:00",
+  "corte_iso": "2026-12-30T09:30:00+01:00",
   "zona_corte": "CET",
   "cambios": [
-    "La ronda de consultas se cierra con apoyo de Vox, pero sin pacto programático ni fecha oficial de investidura",
-    "El apoyo anunciado de Vox no equivale a pacto programático ni a coalición cerrada.",
-    "La fecha de investidura queda pendiente de comunicación oficial del Congreso."
+    "Feijóo ya tiene fecha de investidura, pero Vox mantiene abierta la fórmula de Gobierno",
+    "La fecha del debate de investidura queda fijada oficialmente para el 12 y 13 de enero.",
+    "El voto favorable de Vox no resuelve la fórmula del Gobierno ni el alcance del pacto programático."
   ],
   "senales": [
     {
@@ -153,15 +153,15 @@
   },
   "dimension_territorial": "La ronda incorpora UPN, Coalición Canaria, Municipalistas Primero Canarias, PNV y Compromís el día 28; ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acudirán. Se codifica atención documental territorial sin inferir apoyos, vetos ni compatibilidades parlamentarias futuras.",
   "incertidumbres": [
-    "No consta al corte una propuesta formal de candidato comunicada por la Casa del Rey a la presidenta del Congreso.",
-    "La primera audiencia estaba prevista para después del corte; sus declaraciones y resultados quedan fuera de D-083.",
-    "No existe pacto programático público ni decisión comunicada sobre la entrada de Vox en el Gobierno.",
-    "Los debates en la izquierda alternativa no equivalen a una decisión orgánica ni a una nueva alianza."
+    "No consta un acuerdo público cerrado sobre la entrada de Vox en el Gobierno.",
+    "Las tres fórmulas de relación PP–Vox siguen abiertas: coalición, pacto de legislatura o apoyo externo ley a ley.",
+    "La garantía de investidura no equivale todavía a una composición de Ejecutivo ni a un programa de Gobierno acordado.",
+    "Las codificaciones de esta jornada permanecen pendientes de validación humana."
   ],
   "proximas_comprobaciones": [
-    "Comprobar en D-084 las audiencias celebradas y la eventual propuesta formal de candidato, separando la hora de cada hecho del corte editorial.",
-    "Verificar cualquier fecha de investidura únicamente cuando sea convocada oficialmente por el Congreso.",
-    "Distinguir apoyo a la investidura, pacto programático y composición del Ejecutivo.",
-    "Mantener en seguimiento la recomposición de la izquierda alternativa sin codificar como acuerdo las valoraciones periodísticas o individuales."
+    "Comprobar la negociación programática y la fórmula de Gobierno antes del debate del 12 de enero.",
+    "Distinguir apoyo a la investidura, pacto de legislatura y coalición efectiva.",
+    "Verificar cualquier modificación oficial del calendario o del orden del debate.",
+    "Mantener null en vivienda, inflación, participación y agendas territoriales sin registro acreditado."
   ]
 }

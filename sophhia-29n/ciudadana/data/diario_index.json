@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-29",
+  "ultima_actualizacion": "2026-12-30",
   "entradas": [
+    {
+      "codigo": "D-085",
+      "fecha": "2026-12-30",
+      "titulo": "Feijóo ya tiene fecha de investidura, pero Vox mantiene abierta la fórmula de Gobierno",
+      "url": "diario/2026-12-30.html",
+      "estado": "Interpretación y codificación D-085 pendientes IH"
+    },
     {
       "codigo": "D-084",
       "fecha": "2026-12-29",
