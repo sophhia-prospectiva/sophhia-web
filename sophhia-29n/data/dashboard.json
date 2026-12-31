@@ -1,24 +1,24 @@
 {
-  "version": "v0.105-D085",
-  "updated": "2026-12-30",
+  "version": "v0.106-D086",
+  "updated": "2026-12-31",
   "title": "Dashboard SOPHHIA 29-N",
   "subtitle": "Corte 29 de diciembre de 2026 · 09:30 CET · jornada ordinaria",
   "contract": "CP-29N-F0 v0.1 + Anexo A",
   "protocol": "P001 + P001-E001",
-  "current_entry": "D-085",
+  "current_entry": "D-086",
   "mode": "Modo A · Aproximación heurística estructurada",
   "recalibration": "No",
-  "system_state": "D-085 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "system_state": "D-086 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "dominant_scenario": "Mayoría PP-Vox",
   "dominant_scenario_origin": "Hipótesis heredada de A-000; sin nueva probabilidad",
   "main_uncertainty": "La fórmula de colaboración PP–Vox sigue abierta pese a la fecha oficial de investidura.",
   "watch_variable": "Relación PP‑Vox; Bloqueo; Compatibilidad programática-territorial",
   "social_axis": "Constitución de las Cortes, consultas e investidura bajo seguimiento documental.",
   "current_bullets": [
-    "Feijóo ya tiene fecha de investidura, pero Vox mantiene abierta la fórmula de Gobierno",
-    "La investidura se celebrará los días 12 y 13 de enero; el voto de Vox está garantizado.",
+    "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
+    "La investidura continúa fijada para los días 12 y 13 de enero; el voto de Vox está garantizado.",
     "No se acredita una coalición ni un pacto de legislatura cerrado.",
-    "La negociación programática continúa y se conservan los tres escenarios de cooperación.",
+    "La negociación programática continúa bajo discreción y se conservan los tres escenarios de cooperación.",
     "No hay nueva encuesta nacional primaria admisible al corte; null se mantiene donde no existe registro."
   ],
   "path": [
@@ -480,6 +480,13 @@
       "title": "Feijóo ya tiene fecha de investidura, pero Vox mantiene abierta la fórmula de Gobierno",
       "recalibration": "No",
       "retrospective": false
+    },
+    {
+      "id": "D-086",
+      "date": "2026-12-31",
+      "title": "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
+      "recalibration": "No",
+      "retrospective": false
     }
   ],
   "scenarios": [
@@ -611,7 +618,7 @@
       }
     ]
   },
-  "current_reading": "Al corte de las 09:30, la investidura de Feijóo está convocada para los días 12 y 13 de enero. Vox garantiza su voto afirmativo, pero PP y Vox aún no han cerrado si habrá coalición, pacto de legislatura o apoyo externo ley a ley; el acuerdo programático y la composición del Ejecutivo siguen abiertos.",
+  "current_reading": "Al corte de las 09:30, la investidura continúa convocada para los días 12 y 13 de enero. El apoyo de Vox está garantizado, pero la negociación del programa y de la composición del Gobierno sigue abierta y se desarrolla con discreción durante las fiestas.",
   "explorer": {
     "status": "incorporado como pieza experimental",
     "code": "FE.5-29N-001",
@@ -634,47 +641,47 @@
     "last_review": "2026-12-21",
     "new_national_polls": 0
   },
-  "human_validation": "Interpretación y codificación D-085 pendientes de validación humana",
+  "human_validation": "Interpretación y codificación D-086 pendientes de validación humana",
   "micmac_review": "REV-F2-003 abierta; sin pesos nuevos",
   "rectification": "REG-RECT-29N-20261016-001",
   "human_validation_record": null,
   "qualitative_signals": [
     {
-      "id": "D085-F01",
+      "id": "D086-F01",
       "tipo": "Confirmatoria",
-      "tema": "Fecha oficial de investidura",
-      "alcance": "El Congreso fija el debate para el 12 y 13 de enero, después del encargo del Rey a Feijóo.",
+      "tema": "Calendario de investidura vigente",
+      "alcance": "La sesión continúa convocada para el 12 y 13 de enero.",
       "fuentes": [
-        "R85-01",
-        "R85-02"
+        "R86-01",
+        "R86-02"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D085-F02",
+      "id": "D086-F02",
       "tipo": "Vigilancia",
       "tema": "Fórmula PP–Vox aún abierta",
-      "alcance": "Vox garantiza el voto afirmativo, pero mantiene abiertas la coalición, el pacto de legislatura y el apoyo externo ley a ley.",
+      "alcance": "Vox mantiene el apoyo, pero la entrada en el Gobierno y el tipo de acuerdo siguen sin cerrarse públicamente.",
       "fuentes": [
-        "R85-01",
-        "R85-03"
+        "R86-01",
+        "R86-03"
       ],
       "validacion": "pendiente_IH"
     },
     {
-      "id": "D085-F03",
+      "id": "D086-F03",
       "tipo": "Vigilancia",
-      "tema": "Programa y política exterior",
-      "alcance": "Las conversaciones programáticas continúan sin texto público cerrado; persisten diferencias sobre la fórmula del Gobierno y la política exterior.",
+      "tema": "Negociación bajo discreción",
+      "alcance": "Las conversaciones programáticas continúan durante las fiestas sin texto público cerrado.",
       "fuentes": [
-        "R85-01"
+        "R86-01"
       ],
       "validacion": "pendiente_IH"
     }
   ],
   "publication_verification": {
-    "entry": "D-085",
-    "date": "2026-12-30",
+    "entry": "D-086",
+    "date": "2026-12-31",
     "status": "pendiente de verificación de despliegue"
   }
 }

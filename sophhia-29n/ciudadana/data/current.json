@@ -9,52 +9,52 @@
     "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
   ],
   "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
-  "codigo": "D-085",
-  "fecha": "2026-12-30",
-  "fecha_legible": "30 de diciembre de 2026",
+  "codigo": "D-086",
+  "fecha": "2026-12-31",
+  "fecha_legible": "31 de diciembre de 2026",
   "hora_corte": "09:30 CET",
   "timezone": "Europe/Madrid",
-  "titulo": "Feijóo ya tiene fecha de investidura, pero Vox mantiene abierta la fórmula de Gobierno",
+  "titulo": "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
   "recalibracion": false,
   "micmac_modificada": false,
-  "validacion": "Interpretación y codificación D-085 pendientes de validación humana",
+  "validacion": "Interpretación y codificación D-086 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "D-085 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
-  "resumen": "Al corte de las 09:30, la investidura de Feijóo está convocada para los días 12 y 13 de enero. Vox garantiza su voto afirmativo, pero PP y Vox aún no han cerrado si habrá coalición, pacto de legislatura o apoyo externo ley a ley; el acuerdo programático y la composición del Ejecutivo siguen abiertos.",
-  "resumen_ciudadana": "La investidura de Feijóo ya tiene fechas oficiales: 12 y 13 de enero. Vox asegura que votará a favor, pero todavía no está decidido si entrará en el Gobierno ni qué acuerdo programático sostendrá la legislatura.",
-  "senal_principal": "Feijóo ya tiene fecha de investidura, pero Vox mantiene abierta la fórmula de Gobierno",
+  "estado_publicacion": "D-086 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "resumen": "Al corte de las 09:30, la investidura continúa convocada para los días 12 y 13 de enero. El apoyo de Vox está garantizado, pero la negociación del programa y de la composición del Gobierno sigue abierta y se desarrolla con discreción durante las fiestas.",
+  "resumen_ciudadana": "La fecha oficial de investidura se mantiene: 12 y 13 de enero. Vox apoyará a Feijóo, pero todavía no se ha cerrado si entrará en el Gobierno ni qué acuerdo programático sostendrá la legislatura.",
+  "senal_principal": "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
   "variable_vigilancia": "Vivienda=null; Inflación/coste de vida=null; Fragmentación izquierda=null; Relación PP‑Vox=3; Participación=null; Bloqueo=2.",
   "variable_territorial": "Agenda nacionalista catalana=null; Agenda nacionalista vasca=null; Veto/bisagra territorial=2; Compatibilidad programática-territorial=3; Agendas territoriales complementarias=null.",
-  "decision": "D-085 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
-  "url": "diario/2026-12-30.html",
+  "decision": "D-086 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-12-31.html",
   "fuentes_temporales": [
     {
-      "id": "R85-01",
-      "titulo": "Feijóo pone fecha a su investidura mientras Abascal deja en el aire el acuerdo de Gobierno",
-      "url": "https://elpais.com/espana/2026-12-29/feijoo-pone-fecha-a-su-investidura-para-el-12-y-13-de-enero-y-mantiene-su-apuesta-de-gobernar-en-coalicion-con-vox.html",
-      "publicacion": "2026-12-29 17:17 CET",
+      "id": "R86-01",
+      "titulo": "Feijóo aprovecha las fiestas para acelerar la negociación bajo el radar con Vox",
+      "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
+      "publicacion": "2026-12-31 05:30 CET",
       "admisible_al_corte": true
     },
     {
-      "id": "R85-02",
-      "titulo": "Álvarez de Toledo fija el debate de investidura de Feijóo para los días 12 y 13 de enero",
-      "url": "https://www.europapress.es/nacional/noticia-alvarez-toledo-fija-debate-investidura-feijoo-dias-12-13-enero-20261229170431.html",
-      "publicacion": "2026-12-29 17:06 CET",
+      "id": "R86-02",
+      "titulo": "Feijóo y Abascal aseguran la investidura sin atar la entrada de Vox en el Gobierno",
+      "url": "https://efe.com/espana/2026-12-30/feijoo-abascal-aseguran-la-investidura/",
+      "publicacion": "2026-12-30 17:00 CET",
       "admisible_al_corte": true
     },
     {
-      "id": "R85-03",
-      "titulo": "Feijóo acepta el encargo del Rey y propone la investidura la semana del 11 de enero",
-      "url": "https://www.rtve.es/noticias/20261229/feijoo-rey-investidura-propone-celebrarla-semana-11-enero-vox-gobierno/17377691.shtml",
-      "publicacion": "2026-12-29 15:38 CET",
+      "id": "R86-03",
+      "titulo": "Feijóo se someterá a la votación de investidura aunque Vox no tiene prisa para cerrar un acuerdo",
+      "url": "https://elpais.com/expres/2026-12-30/feijoo-se-sometera-a-la-votacion-de-investidura-tras-el-encargo-del-rey-aunque-vox-no-tiene-prisa-para-cerrar-un-acuerdo.html",
+      "publicacion": "2026-12-30 05:55 CET",
       "admisible_al_corte": true
     }
   ],
-  "sync_version": "sync-D-085-2026-12-30",
+  "sync_version": "sync-D-086-2026-12-31",
   "ventana_novedades": [
-    "Feijóo ya tiene fecha de investidura, pero Vox mantiene abierta la fórmula de Gobierno"
+    "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción"
   ],
-  "anterior": "D-084",
+  "anterior": "D-085",
   "demoscopia": {
     "estudios_de_voto_incorporados_hoy": 0,
     "estudios_en_historico": 33,
@@ -74,7 +74,7 @@
       "Pulso electoral · sin encuesta primaria nueva",
       "Polling Forecast · EM-Analytics, publicación secundaria sin ficha primaria completa accesible"
     ],
-    "fecha_revision": "2026-12-30",
+    "fecha_revision": "2026-12-31",
     "hora_revision": "09:30 CET",
     "nuevas_encuestas_nacionales_admitidas": 0,
     "exclusiones": [
@@ -85,16 +85,16 @@
   "codificacion": {
     "metodo": "REG-SERIES-29N-001",
     "version_regla": "1.0",
-    "estado": "codificacion_D-085_pendiente_IH",
-    "ultima_fecha_codificada": "2026-12-30",
+    "estado": "codificacion_D-086_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-31",
     "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. Sin recalibración."
   },
-  "corte_iso": "2026-12-30T09:30:00+01:00",
+  "corte_iso": "2026-12-31T09:30:00+01:00",
   "zona_corte": "CET",
   "cambios": [
-    "Feijóo ya tiene fecha de investidura, pero Vox mantiene abierta la fórmula de Gobierno",
-    "La fecha del debate de investidura queda fijada oficialmente para el 12 y 13 de enero.",
-    "El voto favorable de Vox no resuelve la fórmula del Gobierno ni el alcance del pacto programático."
+    "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
+    "La fecha del debate de investidura se mantiene oficialmente para el 12 y 13 de enero.",
+    "El apoyo de Vox no resuelve la fórmula del Gobierno ni el alcance del pacto programático."
   ],
   "senales": [
     {
@@ -155,7 +155,7 @@
   "incertidumbres": [
     "No consta un acuerdo público cerrado sobre la entrada de Vox en el Gobierno.",
     "Las tres fórmulas de relación PP–Vox siguen abiertas: coalición, pacto de legislatura o apoyo externo ley a ley.",
-    "La garantía de investidura no equivale todavía a una composición de Ejecutivo ni a un programa de Gobierno acordado.",
+    "La discreción de las conversaciones impide atribuir un programa o composición de Ejecutivo no publicados.",
     "Las codificaciones de esta jornada permanecen pendientes de validación humana."
   ],
   "proximas_comprobaciones": [

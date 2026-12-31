@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-30",
+  "ultima_actualizacion": "2026-12-31",
   "entradas": [
+    {
+      "codigo": "D-086",
+      "fecha": "2026-12-31",
+      "titulo": "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
+      "url": "diario/2026-12-31.html",
+      "estado": "Interpretación y codificación D-086 pendientes IH"
+    },
     {
       "codigo": "D-085",
       "fecha": "2026-12-30",

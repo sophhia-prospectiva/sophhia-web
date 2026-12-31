@@ -1,0 +1,167 @@
+{
+  "contrato": "CP-29N-F0 v0.1 + Anexo A",
+  "protocolo": "P001 + P001-E001",
+  "capa": "F2-MICMAC-001 v0.2",
+  "modo": "Modo A · Aproximación heurística estructurada",
+  "revision_abierta": true,
+  "protocolos_consultados": [
+    "P001-E001: texto disponible",
+    "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
+  ],
+  "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
+  "codigo": "D-086",
+  "fecha": "2026-12-31",
+  "fecha_legible": "31 de diciembre de 2026",
+  "hora_corte": "09:30 CET",
+  "timezone": "Europe/Madrid",
+  "titulo": "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
+  "recalibracion": false,
+  "micmac_modificada": false,
+  "validacion": "Interpretación y codificación D-086 pendientes de validación humana",
+  "decision_id": null,
+  "estado_publicacion": "D-086 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "resumen": "Al corte de las 09:30, la investidura continúa convocada para los días 12 y 13 de enero. El apoyo de Vox está garantizado, pero la negociación del programa y de la composición del Gobierno sigue abierta y se desarrolla con discreción durante las fiestas.",
+  "resumen_ciudadana": "La fecha oficial de investidura se mantiene: 12 y 13 de enero. Vox apoyará a Feijóo, pero todavía no se ha cerrado si entrará en el Gobierno ni qué acuerdo programático sostendrá la legislatura.",
+  "senal_principal": "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
+  "variable_vigilancia": "Vivienda=null; Inflación/coste de vida=null; Fragmentación izquierda=null; Relación PP‑Vox=3; Participación=null; Bloqueo=2.",
+  "variable_territorial": "Agenda nacionalista catalana=null; Agenda nacionalista vasca=null; Veto/bisagra territorial=2; Compatibilidad programática-territorial=3; Agendas territoriales complementarias=null.",
+  "decision": "D-086 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2026-12-31.html",
+  "fuentes_temporales": [
+    {
+      "id": "R86-01",
+      "titulo": "Feijóo aprovecha las fiestas para acelerar la negociación bajo el radar con Vox",
+      "url": "https://www.eldiario.es/politica/feijoo-aprovecha-fiestas-acelerar-negociacion-radar-vox-e-sumar-partido_1_13766784.html",
+      "publicacion": "2026-12-31 05:30 CET",
+      "admisible_al_corte": true
+    },
+    {
+      "id": "R86-02",
+      "titulo": "Feijóo y Abascal aseguran la investidura sin atar la entrada de Vox en el Gobierno",
+      "url": "https://efe.com/espana/2026-12-30/feijoo-abascal-aseguran-la-investidura/",
+      "publicacion": "2026-12-30 17:00 CET",
+      "admisible_al_corte": true
+    },
+    {
+      "id": "R86-03",
+      "titulo": "Feijóo se someterá a la votación de investidura aunque Vox no tiene prisa para cerrar un acuerdo",
+      "url": "https://elpais.com/expres/2026-12-30/feijoo-se-sometera-a-la-votacion-de-investidura-tras-el-encargo-del-rey-aunque-vox-no-tiene-prisa-para-cerrar-un-acuerdo.html",
+      "publicacion": "2026-12-30 05:55 CET",
+      "admisible_al_corte": true
+    }
+  ],
+  "sync_version": "sync-D-086-2026-12-31",
+  "ventana_novedades": [
+    "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción"
+  ],
+  "anterior": "D-085",
+  "demoscopia": {
+    "estudios_de_voto_incorporados_hoy": 0,
+    "estudios_en_historico": 33,
+    "casas_en_panel": 9,
+    "nuevas_estimaciones_nacionales_voto_verificadas": 0,
+    "nuevas_publicaciones_preferencias_gobierno": 0,
+    "ampliaciones_documentales_estudios_existentes": 0,
+    "ultima_incorporacion_cuantitativa_voto": "2026-11-23",
+    "resultado_busqueda": "No se incorpora una encuesta nacional primaria nueva con ficha completa y publicación temporalmente admisible al corte.",
+    "agregacion": "Sin agregación nueva; se conserva el histórico con sus fechas, autores y reservas.",
+    "limite": "Las estimaciones vigentes pertenecen a sus institutos. NC Report, Data10, Celeste Tel, CIS y el estudio del Senado mantienen reservas específicas.",
+    "documentos_excluidos_del_corte": [],
+    "documentos_no_incorporados_por_ficha_incompleta": [
+      "Sondeos internos citados sin ficha técnica pública completa"
+    ],
+    "modelos_secundarios_revisados": [
+      "Pulso electoral · sin encuesta primaria nueva",
+      "Polling Forecast · EM-Analytics, publicación secundaria sin ficha primaria completa accesible"
+    ],
+    "fecha_revision": "2026-12-31",
+    "hora_revision": "09:30 CET",
+    "nuevas_encuestas_nacionales_admitidas": 0,
+    "exclusiones": [
+      "Ikerfel · País Vasco · ámbito territorial",
+      "SyM Consulting · Comunitat Valenciana · ámbito territorial"
+    ]
+  },
+  "codificacion": {
+    "metodo": "REG-SERIES-29N-001",
+    "version_regla": "1.0",
+    "estado": "codificacion_D-086_pendiente_IH",
+    "ultima_fecha_codificada": "2026-12-31",
+    "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. Sin recalibración."
+  },
+  "corte_iso": "2026-12-31T09:30:00+01:00",
+  "zona_corte": "CET",
+  "cambios": [
+    "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
+    "La fecha del debate de investidura se mantiene oficialmente para el 12 y 13 de enero.",
+    "El apoyo de Vox no resuelve la fórmula del Gobierno ni el alcance del pacto programático."
+  ],
+  "senales": [
+    {
+      "id": "D083-F01",
+      "tipo": "Confirmatoria",
+      "tema": "La ronda de consultas queda convocada para hoy y mañana",
+      "alcance": "La agenda oficial fija seis audiencias el lunes 28 y las reuniones con Vox, PSOE y PP el martes 29. La primera cita estaba prevista a las 10:30; por tanto, al corte de las 09:30 ninguna audiencia del día había comenzado.",
+      "fuentes": [
+        "casareal_agenda_28_29",
+        "elpais_consultas_28_0530"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D083-F02",
+      "tipo": "Vigilancia",
+      "tema": "PP y Vox llegan a las consultas sin pacto programático ni fórmula de Gobierno cerrados",
+      "alcance": "Vox ha anunciado su apoyo a la investidura de Feijóo, pero al corte no existe pacto programático público, fecha oficial del Congreso ni decisión comunicada sobre una coalición. La investidura y la composición del Ejecutivo siguen siendo planos distintos.",
+      "fuentes": [
+        "elpais_consultas_28_0530"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D083-F03",
+      "tipo": "Confirmatoria",
+      "tema": "Cinco fuerzas no acudirán a la ronda",
+      "alcance": "ERC, Junts, EH Bildu, BNG y Adelante Andalucía han declinado acudir. La ausencia afecta a la representación institucional de la pluralidad territorial en las consultas, pero no equivale a un veto parlamentario ni anticipa el sentido de votaciones futuras.",
+      "fuentes": [
+        "antena3_consultas_28_0654"
+      ],
+      "validacion": "pendiente_IH"
+    },
+    {
+      "id": "D083-F04",
+      "tipo": "Vigilancia",
+      "tema": "La izquierda alternativa abre una fase de recomposición sin decisión orgánica común",
+      "alcance": "Frente Amplio obtuvo 10 diputados frente a los 31 logrados por Sumar en 2023. El espacio debate su estructura, la relación con el PSOE y el encaje con las fuerzas soberanistas; Compromís no se integrará en el grupo de Frente Amplio. No consta todavía una nueva arquitectura acordada.",
+      "fuentes": [
+        "elpais_izquierda_28_0530"
+      ],
+      "validacion": "pendiente_IH"
+    }
+  ],
+  "escenarios_lectura_documental": {
+    "id": "D-083-CTX",
+    "type": "context",
+    "origin": "D-040",
+    "text": "Se mantiene expresamente la lectura documental heredada de D-040: G1/G2/G4/G5 = 2/2/3/1. La convocatoria de consultas y el apoyo anunciado a la investidura no constituyen probabilidades SOPHHIA ni justifican recalibración. A-000, MICMAC, parámetros y DEC-IH permanecen intactos.",
+    "scenario_levels": {
+      "G1 · PP‑Vox coalición": 2,
+      "G2 · PP apoyo Vox": 2,
+      "G4 · Reconstrucción progresista": 3,
+      "G5 · Bloqueo/repetición": 1
+    }
+  },
+  "dimension_territorial": "La ronda incorpora UPN, Coalición Canaria, Municipalistas Primero Canarias, PNV y Compromís el día 28; ERC, Junts, EH Bildu, BNG y Adelante Andalucía no acudirán. Se codifica atención documental territorial sin inferir apoyos, vetos ni compatibilidades parlamentarias futuras.",
+  "incertidumbres": [
+    "No consta un acuerdo público cerrado sobre la entrada de Vox en el Gobierno.",
+    "Las tres fórmulas de relación PP–Vox siguen abiertas: coalición, pacto de legislatura o apoyo externo ley a ley.",
+    "La discreción de las conversaciones impide atribuir un programa o composición de Ejecutivo no publicados.",
+    "Las codificaciones de esta jornada permanecen pendientes de validación humana."
+  ],
+  "proximas_comprobaciones": [
+    "Comprobar la negociación programática y la fórmula de Gobierno antes del debate del 12 de enero.",
+    "Distinguir apoyo a la investidura, pacto de legislatura y coalición efectiva.",
+    "Verificar cualquier modificación oficial del calendario o del orden del debate.",
+    "Mantener null en vivienda, inflación, participación y agendas territoriales sin registro acreditado."
+  ]
+}
