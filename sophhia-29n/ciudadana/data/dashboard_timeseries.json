@@ -2,12 +2,12 @@
   "version": "v0.106-D086",
   "mode": "Jornada ordinaria D-084; pendiente IH.",
   "method": "REG-SERIES-29N-001",
-  "cutoff": "2026-12-31",
-  "current_entry": "D-086",
-  "last_numeric_date": "2026-12-31",
-  "updated": "2026-12-31",
-  "reconstruction_date": "2026-11-20",
-  "interpretation_cutoff": "2026-12-31T09:30:00+01:00",
+  "cutoff": "2027-01-01",
+  "current_entry": "D-087",
+  "last_numeric_date": "2027-01-01",
+  "updated": "2027-01-01",
+  "reconstruction_date": "2027-01-01",
+  "interpretation_cutoff": "2027-01-01T09:30:00+01:00",
   "missing_value_policy": "null = sin codificación sustentada; 0 sólo en recuentos y significa cero unidades codificadas en la ficha",
   "timeline": [
     {
@@ -638,6 +638,14 @@
       "retrospective": false,
       "cutoff": "2026-12-31T09:30:00+01:00",
       "elaborated_at": "2026-12-31T09:40:00+01:00"
+    },
+    {
+      "date": "2027-01-01",
+      "entry": "D-087",
+      "source_status": "rutina_ordinaria_codificacion_pendiente_IH",
+      "retrospective": false,
+      "cutoff": "2027-01-01T09:30:00+01:00",
+      "elaborated_at": "2027-01-01T09:40:00+01:00"
     }
   ],
   "scenarios": {
@@ -2681,7 +2689,7 @@
     "territorial": "ordinal_1_3",
     "signals": "counts"
   },
-  "validation": "Interpretación y codificación D-086 pendientes de validación humana",
+  "validation": "Interpretación y codificación D-087 pendientes de validación humana",
   "comparability_warning": "La nueva serie se reconstruye desde el 7 con la misma regla. No empalmar con las antiguas puntuaciones 0–100.",
   "note": "Rutina ordinaria al corte 09:30 CET. Sin recalibración de A-000, MICMAC, parámetros o DEC-IH.",
   "readings": {

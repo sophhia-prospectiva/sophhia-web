@@ -1,7 +1,14 @@
 {
   "titulo": "Archivo de la Bitácora SOPHHIA 29-N",
-  "ultima_actualizacion": "2026-12-31",
+  "ultima_actualizacion": "2027-01-01",
   "entradas": [
+    {
+      "codigo": "D-087",
+      "fecha": "2027-01-01",
+      "titulo": "La investidura mantiene su calendario y PP–Vox abre una ronda de contactos sin cerrar el Gobierno",
+      "url": "diario/2027-01-01.html",
+      "estado": "Interpretación y codificación D-087 pendientes IH"
+    },
     {
       "codigo": "D-086",
       "fecha": "2026-12-31",

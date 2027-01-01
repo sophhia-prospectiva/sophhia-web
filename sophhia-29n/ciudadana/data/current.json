@@ -9,24 +9,24 @@
     "P001-CWS-001: propuesta de control disponible; notas REV01 y REV02"
   ],
   "limite_protocolo": "No se ha localizado una copia íntegra autónoma de P001. La autorización de publicación procede del encargo actual; no se atribuye aprobación formal nueva a sus anexos.",
-  "codigo": "D-086",
-  "fecha": "2026-12-31",
-  "fecha_legible": "31 de diciembre de 2026",
+  "codigo": "D-087",
+  "fecha": "2027-01-01",
+  "fecha_legible": "1 de enero de 2027",
   "hora_corte": "09:30 CET",
   "timezone": "Europe/Madrid",
   "titulo": "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
   "recalibracion": false,
   "micmac_modificada": false,
-  "validacion": "Interpretación y codificación D-086 pendientes de validación humana",
+  "validacion": "Interpretación y codificación D-087 pendientes de validación humana",
   "decision_id": null,
-  "estado_publicacion": "D-086 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
+  "estado_publicacion": "D-087 publicada técnicamente; interpretación y codificación pendientes IH; sin recalibración.",
   "resumen": "Al corte de las 09:30, la investidura continúa convocada para los días 12 y 13 de enero. El apoyo de Vox está garantizado, pero la negociación del programa y de la composición del Gobierno sigue abierta y se desarrolla con discreción durante las fiestas.",
   "resumen_ciudadana": "La fecha oficial de investidura se mantiene: 12 y 13 de enero. Vox apoyará a Feijóo, pero todavía no se ha cerrado si entrará en el Gobierno ni qué acuerdo programático sostendrá la legislatura.",
   "senal_principal": "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
   "variable_vigilancia": "Vivienda=null; Inflación/coste de vida=null; Fragmentación izquierda=null; Relación PP‑Vox=3; Participación=null; Bloqueo=2.",
   "variable_territorial": "Agenda nacionalista catalana=null; Agenda nacionalista vasca=null; Veto/bisagra territorial=2; Compatibilidad programática-territorial=3; Agendas territoriales complementarias=null.",
-  "decision": "D-086 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
-  "url": "diario/2026-12-31.html",
+  "decision": "D-087 queda pendiente de validación humana. Las decisiones DEC-IH anteriores conservan exclusivamente su alcance original. La publicación técnica no valida interpretaciones ni codificaciones.",
+  "url": "diario/2027-01-01.html",
   "fuentes_temporales": [
     {
       "id": "R86-01",
@@ -50,7 +50,7 @@
       "admisible_al_corte": true
     }
   ],
-  "sync_version": "sync-D-086-2026-12-31",
+  "sync_version": "sync-D-087-2027-01-01",
   "ventana_novedades": [
     "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción"
   ],
@@ -89,7 +89,7 @@
     "ultima_fecha_codificada": "2026-12-31",
     "nota": "Valores calculados desde unidades documentales admisibles; escenarios conservados desde D-040. Null por ausencia revisada. Sin recalibración."
   },
-  "corte_iso": "2026-12-31T09:30:00+01:00",
+  "corte_iso": "2027-01-01T09:30:00+01:00",
   "zona_corte": "CET",
   "cambios": [
     "La fecha de investidura sigue firme y la negociación PP–Vox continúa bajo discreción",
